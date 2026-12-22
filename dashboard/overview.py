@@ -171,11 +171,11 @@ def render_overview(filtered_txns: pd.DataFrame, bundle: dict[str, Any]) -> None
             st.info("Run reports pipeline to populate reconciliation summary.")
 
     # Quick Exports
-    st.subheader("Download Filtered Data")
-    d1, d2, d3 = st.columns(3)
+    st.subheader("Download Filtered Data & Excel Dashboard")
+    d1, d2, d3, d4 = st.columns(4)
     with d1:
         st.download_button(
-            "Download Filtered Transactions (CSV)",
+            "Filtered Transactions (CSV)",
             data=to_csv_bytes(filtered_txns.head(50000)),
             file_name="filtered_transactions.csv",
             mime="text/csv",
@@ -184,7 +184,7 @@ def render_overview(filtered_txns: pd.DataFrame, bundle: dict[str, Any]) -> None
     with d2:
         if not bundle["txn_risk"].empty:
             st.download_button(
-                "Download Risk Classification Report (CSV)",
+                "Risk Classification (CSV)",
                 data=to_csv_bytes(bundle["txn_risk"]),
                 file_name="risk_classification_report.csv",
                 mime="text/csv",
@@ -193,9 +193,21 @@ def render_overview(filtered_txns: pd.DataFrame, bundle: dict[str, Any]) -> None
     with d3:
         if not bundle["dq_report"].empty:
             st.download_button(
-                "Download Data Quality Report (CSV)",
+                "Data Quality Report (CSV)",
                 data=to_csv_bytes(bundle["dq_report"]),
                 file_name="data_quality_report.csv",
                 mime="text/csv",
+                width="stretch",
+            )
+    with d4:
+        from config.settings import PATHS
+
+        xlsx_path = PATHS.output_dir / "Banking_Transaction_Dashboard.xlsx"
+        if xlsx_path.exists():
+            st.download_button(
+                "Excel Dashboard (.xlsx)",
+                data=xlsx_path.read_bytes(),
+                file_name="Banking_Transaction_Dashboard.xlsx",
+                mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
                 width="stretch",
             )
