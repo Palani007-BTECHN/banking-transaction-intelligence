@@ -1,0 +1,6 @@
+r01_threshold_inr,flagged_count,flagged_pct_of_txns,unique_accounts,assessment
+25000,2725,5.472,1613,Too noisy (high false positives)
+50000,752,1.51,639,Balanced investigative load
+100000,45,0.09,45,Balanced investigative load
+150000,43,0.086,43,Balanced investigative load
+250000,34,0.068,34,Balanced investigative load
