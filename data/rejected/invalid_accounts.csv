@@ -1,0 +1,9 @@
+account_id,customer_id,account_type,branch_name,account_open_date,account_status,available_balance,account_open_date_std,available_balance_num,rejection_reason
+ACC002493,,Current,Kochi Sector 18,2026-05-25,Active,144247.84,2026-05-25,144247.84,MISSING_CUSTOMER_REF
+ACC002494,,Savings,Mysuru Banjara Hills,2025-07-19,Blocked,21802.43,2025-07-19,21802.43,MISSING_CUSTOMER_REF
+ACC002495,,Current,Hyderabad Koramangala,2024-08-29,Active,211821.02,2024-08-29,211821.02,MISSING_CUSTOMER_REF
+ACC002496,,Savings,Mangaluru Andheri West,2025-01-11,Active,116085.36,2025-01-11,116085.36,MISSING_CUSTOMER_REF
+ACC002497,CUST99904,Savings,Nagpur Tech Park,2023-10-16,Inactive,9409.26,2023-10-16,9409.26,ORPHAN_CUSTOMER_REF
+ACC002498,CUST99905,Current,Pune MG Road,2022-03-22,Active,557032.85,2022-03-22,557032.85,ORPHAN_CUSTOMER_REF
+ACC002499,CUST99906,Savings,Vadodara Marine Drive,2021-12-11,Active,115352.93,2021-12-11,115352.93,ORPHAN_CUSTOMER_REF
+ACC002500,CUST99907,Savings,Mangaluru Andheri West,2021-11-16,Active,4425.57,2021-11-16,4425.57,ORPHAN_CUSTOMER_REF

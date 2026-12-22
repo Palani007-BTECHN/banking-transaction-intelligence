@@ -1,0 +1,5 @@
+dataset,input_records,valid_records,invalid_records,incomplete_records,duplicate_records,success_pct
+branches,25,25,0,0,0,100.0
+customers,2000,2000,0,0,0,100.0
+accounts,2500,2492,8,0,0,99.68
+transactions,49947,49797,75,57,18,99.7

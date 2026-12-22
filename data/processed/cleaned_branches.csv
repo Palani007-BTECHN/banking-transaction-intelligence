@@ -1,0 +1,26 @@
+branch_id,branch_name,city,state,branch_manager
+BR001,Mumbai Main Branch,Mumbai,Maharashtra,Arjun Shetty
+BR002,Pune MG Road,Pune,Maharashtra,Nandini Banerjee
+BR003,Nagpur Tech Park,Nagpur,Maharashtra,Isha Tiwari
+BR004,Delhi Civil Lines,Delhi,Delhi,Arjun Kapoor
+BR005,Noida Commercial Street,Noida,Uttar Pradesh,Karthik Reddy
+BR006,Lucknow Station Road,Lucknow,Uttar Pradesh,Neha Verma
+BR007,Kanpur Residency Road,Kanpur,Uttar Pradesh,Deepak Shetty
+BR008,Bengaluru Jubilee Hills,Bengaluru,Karnataka,Manoj Gowda
+BR009,Mysuru Banjara Hills,Mysuru,Karnataka,Sneha Iyer
+BR010,Mangaluru Andheri West,Mangaluru,Karnataka,Ashish Mukherjee
+BR011,Hyderabad Koramangala,Hyderabad,Telangana,Sneha Mehta
+BR012,Warangal Indiranagar,Warangal,Telangana,Rohan Thakur
+BR013,Chennai Anna Nagar,Chennai,Tamil Nadu,Sanjay Bansal
+BR014,Coimbatore T Nagar,Coimbatore,Tamil Nadu,Saanvi Mishra
+BR015,Madurai Salt Lake,Madurai,Tamil Nadu,Pooja Banerjee
+BR016,Kolkata Park Street,Kolkata,West Bengal,Kavya Singh
+BR017,Siliguri Navrangpura,Siliguri,West Bengal,Sai Krishnan
+BR018,Ahmedabad SG Highway,Ahmedabad,Gujarat,Bhavana Patel
+BR019,Surat Malviya Nagar,Surat,Gujarat,Pavithra Pandey
+BR020,Vadodara Marine Drive,Vadodara,Gujarat,Suresh Bansal
+BR021,Jaipur Koregaon Park,Jaipur,Rajasthan,Ishaan Shetty
+BR022,Udaipur Hitech City,Udaipur,Rajasthan,Rekha Mehta
+BR023,Kochi Sector 18,Kochi,Kerala,Vihaan Yadav
+BR024,Thiruvananthapuram Connaught Place,Thiruvananthapuram,Kerala,Isha Saxena
+BR025,Chandigarh Edappally,Chandigarh,Chandigarh,Tanvi Gowda

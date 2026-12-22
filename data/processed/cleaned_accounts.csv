@@ -1,0 +1,2493 @@
+account_id,customer_id,account_type,branch_name,account_open_date,account_status,available_balance
+ACC000001,CUST00001,Savings,Mangaluru Andheri West,2024-01-10,Active,33320.89
+ACC000002,CUST00002,Savings,Hyderabad Koramangala,2026-05-25,Active,52846.4
+ACC000003,CUST00003,Savings,Madurai Salt Lake,2025-10-18,Active,94138.62
+ACC000004,CUST00004,Savings,Mangaluru Andheri West,2021-09-10,Active,40346.58
+ACC000005,CUST00005,Current,Chandigarh Edappally,2024-03-18,Active,139173.19
+ACC000006,CUST00006,Current,Coimbatore T Nagar,2025-05-05,Active,116560.57
+ACC000007,CUST00007,Current,Jaipur Koregaon Park,2024-04-06,Active,44264.09
+ACC000008,CUST00008,Savings,Thiruvananthapuram Connaught Place,2025-08-23,Active,70464.54
+ACC000009,CUST00009,Savings,Thiruvananthapuram Connaught Place,2024-07-04,Active,84439.86
+ACC000010,CUST00010,Current,Bengaluru Jubilee Hills,2021-09-14,Active,845029.05
+ACC000011,CUST00011,Savings,Siliguri Navrangpura,2020-11-20,Active,37818.65
+ACC000012,CUST00012,Current,Lucknow Station Road,2024-03-30,Active,404248.38
+ACC000013,CUST00013,Savings,Coimbatore T Nagar,2026-06-05,Blocked,13967.76
+ACC000014,CUST00014,Savings,Pune MG Road,2022-02-11,Active,14756.47
+ACC000015,CUST00015,Current,Mysuru Banjara Hills,2023-03-20,Active,221170.7
+ACC000016,CUST00016,Current,Mysuru Banjara Hills,2024-05-30,Active,152268.65
+ACC000017,CUST00017,Current,Lucknow Station Road,2022-11-01,Active,762589.61
+ACC000018,CUST00018,Current,Jaipur Koregaon Park,2023-04-28,Active,201065.31
+ACC000019,CUST00019,Savings,Noida Commercial Street,2023-12-20,Inactive,32762.91
+ACC000020,CUST00020,Savings,Chennai Anna Nagar,2022-06-19,Active,59907.39
+ACC000021,CUST00021,Savings,Nagpur Tech Park,2022-12-06,Active,17145.93
+ACC000022,CUST00022,Savings,Madurai Salt Lake,2024-07-17,Active,67613.07
+ACC000023,CUST00023,Savings,Thiruvananthapuram Connaught Place,2022-06-06,Active,68416.36
+ACC000024,CUST00024,Savings,Nagpur Tech Park,2021-04-26,Active,54948.57
+ACC000025,CUST00025,Savings,Kanpur Residency Road,2025-02-28,Active,103715.14
+ACC000026,CUST00026,Current,Coimbatore T Nagar,2025-10-05,Active,95724.38
+ACC000027,CUST00027,Current,Chennai Anna Nagar,2022-09-12,Active,16751.18
+ACC000028,CUST00028,Current,Surat Malviya Nagar,2021-06-25,Active,202382.08
+ACC000029,CUST00029,Current,Madurai Salt Lake,2022-01-07,Active,470878.66
+ACC000030,CUST00030,Savings,Lucknow Station Road,2024-09-30,Active,40364.44
+ACC000031,CUST00031,Current,Siliguri Navrangpura,2023-07-28,Active,137233.45
+ACC000032,CUST00032,Savings,Surat Malviya Nagar,2026-05-11,Active,6225.52
+ACC000033,CUST00033,Savings,Nagpur Tech Park,2021-11-15,Active,24584.07
+ACC000034,CUST00034,Savings,Ahmedabad SG Highway,2023-12-11,Active,23518.94
+ACC000035,CUST00035,Savings,Siliguri Navrangpura,2024-05-04,Active,122080.06
+ACC000036,CUST00036,Savings,Chandigarh Edappally,2020-03-22,Active,74063.11
+ACC000037,CUST00037,Savings,Mangaluru Andheri West,2021-01-15,Active,77012.82
+ACC000038,CUST00038,Savings,Vadodara Marine Drive,2025-05-29,Active,73118.38
+ACC000039,CUST00039,Savings,Surat Malviya Nagar,2026-05-14,Active,11810.71
+ACC000040,CUST00040,Current,Siliguri Navrangpura,2024-02-12,Active,248959.31
+ACC000041,CUST00041,Savings,Mangaluru Andheri West,2022-06-07,Active,33655.27
+ACC000042,CUST00042,Savings,Kolkata Park Street,2026-01-15,Active,222543.21
+ACC000043,CUST00043,Current,Kolkata Park Street,2020-11-03,Active,236970.45
+ACC000044,CUST00044,Savings,Surat Malviya Nagar,2021-02-17,Active,100253.44
+ACC000045,CUST00045,Current,Chennai Anna Nagar,2024-01-24,Active,266016.5
+ACC000046,CUST00046,Savings,Madurai Salt Lake,2023-02-09,Active,30711.55
+ACC000047,CUST00047,Current,Warangal Indiranagar,2022-07-23,Active,637904.32
+ACC000048,CUST00048,Savings,Delhi Civil Lines,2020-11-21,Active,75389.71
+ACC000049,CUST00049,Savings,Warangal Indiranagar,2024-06-15,Active,47987.55
+ACC000050,CUST00050,Savings,Mangaluru Andheri West,2026-06-26,Active,92382.54
+ACC000051,CUST00051,Savings,Coimbatore T Nagar,2021-11-28,Inactive,96755.35
+ACC000052,CUST00052,Savings,Delhi Civil Lines,2020-07-17,Active,145626.63
+ACC000053,CUST00053,Current,Udaipur Hitech City,2024-09-15,Active,48967.18
+ACC000054,CUST00054,Savings,Bengaluru Jubilee Hills,2020-08-12,Active,62410.02
+ACC000055,CUST00055,Savings,Coimbatore T Nagar,2021-06-29,Active,29287.73
+ACC000056,CUST00056,Savings,Mangaluru Andheri West,2021-01-05,Active,48222.3
+ACC000057,CUST00057,Savings,Kolkata Park Street,2022-08-05,Active,29773.24
+ACC000058,CUST00058,Savings,Siliguri Navrangpura,2021-01-25,Active,38473.89
+ACC000059,CUST00059,Savings,Lucknow Station Road,2023-09-10,Active,67027.07
+ACC000060,CUST00060,Savings,Mumbai Main Branch,2025-05-25,Inactive,9871.25
+ACC000061,CUST00061,Savings,Kanpur Residency Road,2020-06-16,Inactive,8499.2
+ACC000062,CUST00062,Savings,Thiruvananthapuram Connaught Place,2023-08-31,Inactive,47034.22
+ACC000063,CUST00063,Current,Kolkata Park Street,2025-10-23,Active,228583.92
+ACC000064,CUST00064,Current,Warangal Indiranagar,2026-02-02,Active,283704.91
+ACC000065,CUST00065,Savings,Mysuru Banjara Hills,2023-11-30,Blocked,42910.49
+ACC000066,CUST00066,Savings,Bengaluru Jubilee Hills,2025-10-14,Blocked,46046.03
+ACC000067,CUST00067,Savings,Madurai Salt Lake,2024-07-13,Blocked,50611.28
+ACC000068,CUST00068,Savings,Mangaluru Andheri West,2026-01-18,Active,27164.69
+ACC000069,CUST00069,Current,Noida Commercial Street,2022-10-04,Active,89813.13
+ACC000070,CUST00070,Savings,Mumbai Main Branch,2025-01-31,Active,158284.66
+ACC000071,CUST00071,Savings,Chennai Anna Nagar,2024-07-15,Active,1047429.27
+ACC000072,CUST00072,Savings,Mangaluru Andheri West,2026-05-28,Active,33431.65
+ACC000073,CUST00073,Savings,Siliguri Navrangpura,2021-04-09,Active,8340.22
+ACC000074,CUST00074,Savings,Bengaluru Jubilee Hills,2024-03-19,Active,79074.96
+ACC000075,CUST00075,Current,Delhi Civil Lines,2022-09-12,Active,57628.62
+ACC000076,CUST00076,Savings,Nagpur Tech Park,2020-10-01,Active,27503.51
+ACC000077,CUST00077,Savings,Kanpur Residency Road,2026-03-07,Active,30170.89
+ACC000078,CUST00078,Current,Chandigarh Edappally,2024-06-16,Active,119366.08
+ACC000079,CUST00079,Savings,Kochi Sector 18,2021-01-08,Inactive,20751.44
+ACC000080,CUST00080,Savings,Ahmedabad SG Highway,2026-01-13,Active,25191.12
+ACC000081,CUST00081,Current,Bengaluru Jubilee Hills,2022-02-09,Active,161784.13
+ACC000082,CUST00082,Savings,Kolkata Park Street,2024-01-29,Active,6885.43
+ACC000083,CUST00083,Current,Delhi Civil Lines,2022-11-04,Active,344223.39
+ACC000084,CUST00084,Savings,Mysuru Banjara Hills,2026-01-11,Active,19833.23
+ACC000085,CUST00085,Savings,Pune MG Road,2022-04-28,Active,32381.41
+ACC000086,CUST00086,Savings,Vadodara Marine Drive,2022-02-07,Active,7015.6
+ACC000087,CUST00087,Savings,Nagpur Tech Park,2022-03-02,Active,110363.07
+ACC000088,CUST00088,Savings,Jaipur Koregaon Park,2023-05-09,Active,58507.2
+ACC000089,CUST00089,Savings,Nagpur Tech Park,2024-08-29,Inactive,37463.21
+ACC000090,CUST00090,Savings,Chandigarh Edappally,2021-07-18,Active,55644.72
+ACC000091,CUST00091,Savings,Jaipur Koregaon Park,2023-07-26,Active,47280.01
+ACC000092,CUST00092,Savings,Ahmedabad SG Highway,2021-10-14,Active,157592.24
+ACC000093,CUST00093,Savings,Surat Malviya Nagar,2021-03-25,Active,17096.02
+ACC000094,CUST00094,Savings,Madurai Salt Lake,2023-11-03,Active,68142.32
+ACC000095,CUST00095,Savings,Thiruvananthapuram Connaught Place,2023-08-10,Active,16981.21
+ACC000096,CUST00096,Current,Vadodara Marine Drive,2021-03-11,Active,128713.87
+ACC000097,CUST00097,Current,Kochi Sector 18,2025-02-16,Active,119729.74
+ACC000098,CUST00098,Current,Chandigarh Edappally,2023-01-04,Active,335410.8
+ACC000099,CUST00099,Current,Mysuru Banjara Hills,2025-10-30,Active,315621.77
+ACC000100,CUST00100,Savings,Mysuru Banjara Hills,2021-02-03,Active,13413.99
+ACC000101,CUST00101,Current,Warangal Indiranagar,2020-11-13,Active,262270.71
+ACC000102,CUST00102,Current,Hyderabad Koramangala,2025-12-17,Active,367664.87
+ACC000103,CUST00103,Current,Delhi Civil Lines,2020-08-13,Inactive,63814.69
+ACC000104,CUST00104,Savings,Mysuru Banjara Hills,2025-09-26,Active,56732.8
+ACC000105,CUST00105,Savings,Ahmedabad SG Highway,2020-03-17,Active,92920.87
+ACC000106,CUST00106,Savings,Nagpur Tech Park,2025-10-08,Active,368091.8
+ACC000107,CUST00107,Savings,Mysuru Banjara Hills,2021-01-14,Active,14095.35
+ACC000108,CUST00108,Savings,Siliguri Navrangpura,2021-07-08,Active,5080.99
+ACC000109,CUST00109,Savings,Mysuru Banjara Hills,2025-05-15,Active,126156.6
+ACC000110,CUST00110,Savings,Mumbai Main Branch,2024-12-01,Active,89136.84
+ACC000111,CUST00111,Savings,Udaipur Hitech City,2026-03-18,Blocked,33892.43
+ACC000112,CUST00112,Savings,Ahmedabad SG Highway,2025-12-11,Active,39246.68
+ACC000113,CUST00113,Savings,Mangaluru Andheri West,2025-11-29,Active,34811.0
+ACC000114,CUST00114,Savings,Madurai Salt Lake,2024-01-12,Active,112429.08
+ACC000115,CUST00115,Current,Siliguri Navrangpura,2022-01-10,Active,175572.11
+ACC000116,CUST00116,Savings,Delhi Civil Lines,2025-12-13,Blocked,33164.41
+ACC000117,CUST00117,Savings,Pune MG Road,2023-05-02,Blocked,110094.67
+ACC000118,CUST00118,Savings,Siliguri Navrangpura,2025-04-14,Blocked,12059.79
+ACC000119,CUST00119,Savings,Noida Commercial Street,2025-08-04,Active,48826.58
+ACC000120,CUST00120,Current,Pune MG Road,2024-10-26,Active,86205.93
+ACC000121,CUST00121,Savings,Pune MG Road,2020-08-17,Active,340045.6
+ACC000122,CUST00122,Savings,Warangal Indiranagar,2024-09-07,Active,24202.84
+ACC000123,CUST00123,Current,Lucknow Station Road,2023-03-06,Active,14236.58
+ACC000124,CUST00124,Savings,Bengaluru Jubilee Hills,2024-04-23,Active,9829.35
+ACC000125,CUST00125,Savings,Mangaluru Andheri West,2024-02-11,Active,54827.34
+ACC000126,CUST00126,Current,Thiruvananthapuram Connaught Place,2024-05-04,Inactive,78435.13
+ACC000127,CUST00127,Savings,Kolkata Park Street,2024-10-26,Active,23355.05
+ACC000128,CUST00128,Savings,Surat Malviya Nagar,2021-10-03,Inactive,10345.03
+ACC000129,CUST00129,Savings,Chennai Anna Nagar,2025-04-18,Active,24422.87
+ACC000130,CUST00130,Savings,Mumbai Main Branch,2023-06-15,Active,45014.77
+ACC000131,CUST00131,Savings,Mangaluru Andheri West,2026-01-07,Active,12418.84
+ACC000132,CUST00132,Savings,Noida Commercial Street,2021-07-05,Active,165029.26
+ACC000133,CUST00133,Savings,Udaipur Hitech City,2024-06-21,Active,33681.64
+ACC000134,CUST00134,Savings,Bengaluru Jubilee Hills,2025-05-14,Active,93191.72
+ACC000135,CUST00135,Current,Surat Malviya Nagar,2023-09-25,Active,60322.72
+ACC000136,CUST00136,Savings,Siliguri Navrangpura,2026-06-22,Active,88782.77
+ACC000137,CUST00137,Savings,Kolkata Park Street,2022-08-30,Active,38016.42
+ACC000138,CUST00138,Current,Warangal Indiranagar,2023-08-04,Active,1014303.56
+ACC000139,CUST00139,Savings,Lucknow Station Road,2025-12-05,Active,17762.54
+ACC000140,CUST00140,Current,Madurai Salt Lake,2021-05-12,Active,208207.31
+ACC000141,CUST00141,Savings,Madurai Salt Lake,2023-09-21,Active,55985.19
+ACC000142,CUST00142,Current,Udaipur Hitech City,2021-07-03,Active,43943.8
+ACC000143,CUST00143,Current,Hyderabad Koramangala,2024-03-28,Active,275384.15
+ACC000144,CUST00144,Current,Chennai Anna Nagar,2022-11-13,Active,142079.62
+ACC000145,CUST00145,Savings,Warangal Indiranagar,2026-03-02,Blocked,53859.73
+ACC000146,CUST00146,Savings,Kochi Sector 18,2023-06-07,Active,72014.93
+ACC000147,CUST00147,Savings,Udaipur Hitech City,2026-04-22,Inactive,21869.34
+ACC000148,CUST00148,Current,Chandigarh Edappally,2026-06-26,Active,83046.94
+ACC000149,CUST00149,Current,Warangal Indiranagar,2022-09-27,Active,109827.07
+ACC000150,CUST00150,Savings,Mysuru Banjara Hills,2023-05-17,Inactive,60121.15
+ACC000151,CUST00151,Savings,Jaipur Koregaon Park,2026-05-18,Active,81984.71
+ACC000152,CUST00152,Savings,Lucknow Station Road,2023-09-21,Inactive,13165.38
+ACC000153,CUST00153,Current,Nagpur Tech Park,2021-12-14,Inactive,204281.05
+ACC000154,CUST00154,Savings,Siliguri Navrangpura,2025-02-06,Inactive,3127.08
+ACC000155,CUST00155,Savings,Pune MG Road,2025-01-24,Active,113333.24
+ACC000156,CUST00156,Savings,Noida Commercial Street,2025-07-09,Active,54722.05
+ACC000157,CUST00157,Savings,Pune MG Road,2023-01-03,Active,181846.31
+ACC000158,CUST00158,Current,Delhi Civil Lines,2026-05-01,Active,69301.79
+ACC000159,CUST00159,Savings,Kolkata Park Street,2024-02-08,Inactive,73451.5
+ACC000160,CUST00160,Current,Jaipur Koregaon Park,2025-01-27,Active,365318.21
+ACC000161,CUST00161,Savings,Lucknow Station Road,2021-11-16,Blocked,21478.74
+ACC000162,CUST00162,Savings,Chennai Anna Nagar,2022-11-04,Active,24435.06
+ACC000163,CUST00163,Savings,Mysuru Banjara Hills,2021-07-11,Active,40662.86
+ACC000164,CUST00164,Savings,Chandigarh Edappally,2024-08-29,Active,33446.11
+ACC000165,CUST00165,Savings,Noida Commercial Street,2024-01-29,Active,93566.38
+ACC000166,CUST00166,Savings,Coimbatore T Nagar,2025-11-04,Active,26752.75
+ACC000167,CUST00167,Savings,Coimbatore T Nagar,2025-02-26,Active,160301.0
+ACC000168,CUST00168,Savings,Delhi Civil Lines,2026-05-24,Active,46788.77
+ACC000169,CUST00169,Savings,Kochi Sector 18,2024-07-20,Active,22396.79
+ACC000170,CUST00170,Current,Kolkata Park Street,2025-09-17,Active,78265.18
+ACC000171,CUST00171,Savings,Coimbatore T Nagar,2022-06-21,Active,13565.48
+ACC000172,CUST00172,Savings,Vadodara Marine Drive,2021-06-20,Active,29555.84
+ACC000173,CUST00173,Current,Chennai Anna Nagar,2023-10-02,Active,628732.21
+ACC000174,CUST00174,Savings,Siliguri Navrangpura,2021-02-11,Active,22568.32
+ACC000175,CUST00175,Savings,Udaipur Hitech City,2024-12-19,Active,90842.42
+ACC000176,CUST00176,Current,Warangal Indiranagar,2025-10-13,Active,814138.89
+ACC000177,CUST00177,Savings,Surat Malviya Nagar,2021-11-06,Active,14432.51
+ACC000178,CUST00178,Savings,Bengaluru Jubilee Hills,2025-01-25,Active,74734.14
+ACC000179,CUST00179,Savings,Ahmedabad SG Highway,2024-11-12,Active,24368.74
+ACC000180,CUST00180,Savings,Kolkata Park Street,2022-11-25,Active,9356.86
+ACC000181,CUST00181,Current,Ahmedabad SG Highway,2023-09-16,Active,101268.74
+ACC000182,CUST00182,Savings,Hyderabad Koramangala,2021-08-03,Active,391355.94
+ACC000183,CUST00183,Savings,Coimbatore T Nagar,2023-02-03,Active,33157.56
+ACC000184,CUST00184,Savings,Thiruvananthapuram Connaught Place,2023-07-14,Active,77726.49
+ACC000185,CUST00185,Savings,Hyderabad Koramangala,2025-09-25,Active,40712.44
+ACC000186,CUST00186,Savings,Madurai Salt Lake,2026-05-28,Active,72931.24
+ACC000187,CUST00187,Savings,Hyderabad Koramangala,2020-08-31,Active,17740.59
+ACC000188,CUST00188,Savings,Mangaluru Andheri West,2023-12-01,Active,248082.1
+ACC000189,CUST00189,Savings,Chennai Anna Nagar,2025-10-05,Active,57261.29
+ACC000190,CUST00190,Current,Coimbatore T Nagar,2022-09-23,Active,259908.96
+ACC000191,CUST00191,Savings,Vadodara Marine Drive,2026-04-09,Active,35088.68
+ACC000192,CUST00192,Savings,Thiruvananthapuram Connaught Place,2024-07-08,Active,49045.5
+ACC000193,CUST00193,Savings,Bengaluru Jubilee Hills,2022-08-16,Active,14404.62
+ACC000194,CUST00194,Current,Noida Commercial Street,2022-03-03,Active,304085.48
+ACC000195,CUST00195,Current,Thiruvananthapuram Connaught Place,2024-10-10,Active,445080.49
+ACC000196,CUST00196,Current,Ahmedabad SG Highway,2025-05-06,Inactive,91798.74
+ACC000197,CUST00197,Savings,Thiruvananthapuram Connaught Place,2023-07-04,Active,52808.09
+ACC000198,CUST00198,Current,Chennai Anna Nagar,2025-02-13,Active,226825.78
+ACC000199,CUST00199,Savings,Siliguri Navrangpura,2021-03-19,Active,71606.26
+ACC000200,CUST00200,Current,Mysuru Banjara Hills,2020-05-23,Active,57709.59
+ACC000201,CUST00201,Savings,Coimbatore T Nagar,2022-02-22,Blocked,41837.33
+ACC000202,CUST00202,Savings,Bengaluru Jubilee Hills,2021-09-03,Active,56817.38
+ACC000203,CUST00203,Savings,Warangal Indiranagar,2023-07-28,Active,11199.51
+ACC000204,CUST00204,Savings,Kanpur Residency Road,2022-09-23,Active,62705.94
+ACC000205,CUST00205,Savings,Noida Commercial Street,2020-05-24,Active,92345.08
+ACC000206,CUST00206,Savings,Mangaluru Andheri West,2023-01-18,Active,143543.14
+ACC000207,CUST00207,Savings,Lucknow Station Road,2021-10-17,Active,72148.84
+ACC000208,CUST00208,Savings,Mumbai Main Branch,2026-03-22,Inactive,97562.81
+ACC000209,CUST00209,Current,Bengaluru Jubilee Hills,2026-06-03,Active,93833.65
+ACC000210,CUST00210,Savings,Kochi Sector 18,2021-11-04,Active,58086.08
+ACC000211,CUST00211,Current,Mumbai Main Branch,2026-02-27,Active,107601.14
+ACC000212,CUST00212,Savings,Mumbai Main Branch,2021-01-01,Active,83959.3
+ACC000213,CUST00213,Savings,Nagpur Tech Park,2023-12-10,Active,89026.31
+ACC000214,CUST00214,Savings,Mumbai Main Branch,2022-10-07,Inactive,55064.65
+ACC000215,CUST00215,Savings,Kolkata Park Street,2025-12-11,Active,75500.15
+ACC000216,CUST00216,Savings,Warangal Indiranagar,2024-03-26,Active,80993.63
+ACC000217,CUST00217,Savings,Nagpur Tech Park,2022-05-26,Active,28654.66
+ACC000218,CUST00218,Current,Thiruvananthapuram Connaught Place,2021-07-25,Active,228214.07
+ACC000219,CUST00219,Savings,Mumbai Main Branch,2022-10-19,Active,410877.83
+ACC000220,CUST00220,Current,Hyderabad Koramangala,2022-08-19,Active,163378.28
+ACC000221,CUST00221,Savings,Kanpur Residency Road,2025-07-26,Active,47582.86
+ACC000222,CUST00222,Current,Chandigarh Edappally,2021-11-11,Active,462814.15
+ACC000223,CUST00223,Savings,Jaipur Koregaon Park,2025-01-19,Active,12640.13
+ACC000224,CUST00224,Current,Jaipur Koregaon Park,2021-11-12,Active,50634.82
+ACC000225,CUST00225,Savings,Kochi Sector 18,2024-02-06,Active,270569.1
+ACC000226,CUST00226,Savings,Coimbatore T Nagar,2023-02-09,Active,36918.7
+ACC000227,CUST00227,Savings,Udaipur Hitech City,2020-07-09,Active,28556.16
+ACC000228,CUST00228,Current,Vadodara Marine Drive,2026-06-18,Inactive,282583.5
+ACC000229,CUST00229,Savings,Noida Commercial Street,2021-10-12,Active,117455.42
+ACC000230,CUST00230,Savings,Surat Malviya Nagar,2021-10-27,Active,304724.74
+ACC000231,CUST00231,Savings,Kolkata Park Street,2024-12-12,Active,40046.76
+ACC000232,CUST00232,Savings,Hyderabad Koramangala,2021-07-21,Active,75060.53
+ACC000233,CUST00233,Savings,Pune MG Road,2026-02-24,Active,16298.89
+ACC000234,CUST00234,Savings,Nagpur Tech Park,2025-09-02,Active,78725.74
+ACC000235,CUST00235,Current,Madurai Salt Lake,2021-08-12,Active,121450.54
+ACC000236,CUST00236,Savings,Lucknow Station Road,2026-03-11,Active,54417.96
+ACC000237,CUST00237,Savings,Hyderabad Koramangala,2024-01-02,Active,94441.34
+ACC000238,CUST00238,Savings,Kolkata Park Street,2022-10-07,Active,119325.2
+ACC000239,CUST00239,Savings,Siliguri Navrangpura,2026-01-07,Active,64445.57
+ACC000240,CUST00240,Current,Kanpur Residency Road,2024-12-14,Active,170379.66
+ACC000241,CUST00241,Savings,Mumbai Main Branch,2022-04-01,Active,153528.81
+ACC000242,CUST00242,Savings,Kolkata Park Street,2026-06-22,Active,41592.58
+ACC000243,CUST00243,Savings,Mangaluru Andheri West,2022-10-12,Active,124012.0
+ACC000244,CUST00244,Savings,Ahmedabad SG Highway,2022-07-21,Active,196833.81
+ACC000245,CUST00245,Savings,Kolkata Park Street,2023-08-22,Blocked,97896.4
+ACC000246,CUST00246,Savings,Warangal Indiranagar,2025-12-09,Active,30210.72
+ACC000247,CUST00247,Savings,Pune MG Road,2022-07-10,Active,99333.34
+ACC000248,CUST00248,Current,Nagpur Tech Park,2023-05-05,Active,105515.39
+ACC000249,CUST00249,Savings,Madurai Salt Lake,2021-07-21,Active,87171.78
+ACC000250,CUST00250,Current,Madurai Salt Lake,2023-11-03,Active,315222.12
+ACC000251,CUST00251,Current,Nagpur Tech Park,2026-06-12,Active,220829.17
+ACC000252,CUST00252,Savings,Vadodara Marine Drive,2021-10-29,Active,50424.8
+ACC000253,CUST00253,Current,Mangaluru Andheri West,2026-05-21,Active,562401.89
+ACC000254,CUST00254,Savings,Madurai Salt Lake,2022-08-18,Active,35149.65
+ACC000255,CUST00255,Current,Madurai Salt Lake,2022-06-19,Active,1402827.34
+ACC000256,CUST00256,Savings,Lucknow Station Road,2024-12-08,Active,38866.32
+ACC000257,CUST00257,Savings,Nagpur Tech Park,2021-12-25,Active,50685.39
+ACC000258,CUST00258,Savings,Ahmedabad SG Highway,2023-11-17,Active,16806.85
+ACC000259,CUST00259,Savings,Mangaluru Andheri West,2023-06-01,Active,47313.11
+ACC000260,CUST00260,Savings,Kanpur Residency Road,2024-07-02,Active,27287.79
+ACC000261,CUST00261,Current,Udaipur Hitech City,2020-09-15,Active,180463.85
+ACC000262,CUST00262,Savings,Udaipur Hitech City,2025-03-19,Active,48681.27
+ACC000263,CUST00263,Savings,Nagpur Tech Park,2024-10-31,Active,46605.51
+ACC000264,CUST00264,Savings,Pune MG Road,2023-09-30,Active,98206.88
+ACC000265,CUST00265,Current,Mysuru Banjara Hills,2021-06-13,Active,249077.36
+ACC000266,CUST00266,Savings,Thiruvananthapuram Connaught Place,2022-02-20,Active,110529.56
+ACC000267,CUST00267,Current,Vadodara Marine Drive,2024-01-11,Active,83210.92
+ACC000268,CUST00268,Current,Mysuru Banjara Hills,2021-04-27,Active,221207.69
+ACC000269,CUST00269,Savings,Noida Commercial Street,2021-04-12,Active,18338.32
+ACC000270,CUST00270,Savings,Bengaluru Jubilee Hills,2025-10-31,Active,30677.47
+ACC000271,CUST00271,Current,Nagpur Tech Park,2022-08-26,Active,53719.17
+ACC000272,CUST00272,Current,Chennai Anna Nagar,2023-12-04,Active,87906.24
+ACC000273,CUST00273,Savings,Surat Malviya Nagar,2025-08-13,Active,8351.58
+ACC000274,CUST00274,Savings,Udaipur Hitech City,2025-07-06,Active,240328.56
+ACC000275,CUST00275,Savings,Hyderabad Koramangala,2020-08-15,Active,15780.35
+ACC000276,CUST00276,Current,Noida Commercial Street,2025-06-25,Active,364045.45
+ACC000277,CUST00277,Savings,Coimbatore T Nagar,2022-06-13,Active,40429.44
+ACC000278,CUST00278,Savings,Mysuru Banjara Hills,2022-06-04,Active,81889.37
+ACC000279,CUST00279,Current,Delhi Civil Lines,2023-08-08,Active,103153.57
+ACC000280,CUST00280,Current,Mumbai Main Branch,2026-03-07,Active,47138.48
+ACC000281,CUST00281,Current,Coimbatore T Nagar,2022-12-16,Active,108732.93
+ACC000282,CUST00282,Current,Pune MG Road,2026-04-17,Active,157489.36
+ACC000283,CUST00283,Savings,Madurai Salt Lake,2026-06-25,Active,170009.21
+ACC000284,CUST00284,Savings,Mumbai Main Branch,2025-11-02,Active,28456.96
+ACC000285,CUST00285,Savings,Kolkata Park Street,2025-03-22,Active,203142.65
+ACC000286,CUST00286,Savings,Hyderabad Koramangala,2024-11-06,Active,60722.05
+ACC000287,CUST00287,Savings,Noida Commercial Street,2025-01-01,Active,113129.86
+ACC000288,CUST00288,Savings,Vadodara Marine Drive,2021-05-28,Active,35788.38
+ACC000289,CUST00289,Savings,Coimbatore T Nagar,2023-10-31,Active,37971.48
+ACC000290,CUST00290,Current,Chandigarh Edappally,2021-02-07,Active,54400.11
+ACC000291,CUST00291,Savings,Chandigarh Edappally,2022-12-21,Active,89658.13
+ACC000292,CUST00292,Savings,Mangaluru Andheri West,2024-12-18,Active,58613.22
+ACC000293,CUST00293,Savings,Vadodara Marine Drive,2022-05-02,Active,44813.67
+ACC000294,CUST00294,Current,Jaipur Koregaon Park,2026-05-22,Active,381055.37
+ACC000295,CUST00295,Savings,Siliguri Navrangpura,2024-11-09,Active,143005.3
+ACC000296,CUST00296,Savings,Bengaluru Jubilee Hills,2022-02-21,Active,35947.79
+ACC000297,CUST00297,Savings,Chennai Anna Nagar,2023-02-16,Active,184764.43
+ACC000298,CUST00298,Current,Chennai Anna Nagar,2024-08-02,Active,48522.53
+ACC000299,CUST00299,Savings,Lucknow Station Road,2026-06-23,Active,36935.3
+ACC000300,CUST00300,Current,Bengaluru Jubilee Hills,2025-04-09,Inactive,577559.72
+ACC000301,CUST00301,Savings,Mysuru Banjara Hills,2022-06-15,Active,15473.57
+ACC000302,CUST00302,Savings,Warangal Indiranagar,2026-03-10,Active,31167.81
+ACC000303,CUST00303,Savings,Kanpur Residency Road,2025-07-27,Active,29532.71
+ACC000304,CUST00304,Current,Bengaluru Jubilee Hills,2024-08-07,Active,85831.86
+ACC000305,CUST00305,Savings,Coimbatore T Nagar,2024-07-19,Active,185985.99
+ACC000306,CUST00306,Savings,Chandigarh Edappally,2022-10-04,Active,36037.21
+ACC000307,CUST00307,Current,Kolkata Park Street,2022-08-26,Active,247328.68
+ACC000308,CUST00308,Savings,Thiruvananthapuram Connaught Place,2025-03-16,Active,64020.51
+ACC000309,CUST00309,Current,Delhi Civil Lines,2026-06-27,Active,797872.46
+ACC000310,CUST00310,Savings,Chennai Anna Nagar,2023-04-19,Active,49399.37
+ACC000311,CUST00311,Savings,Siliguri Navrangpura,2020-12-04,Active,186769.25
+ACC000312,CUST00312,Savings,Mysuru Banjara Hills,2023-09-23,Active,48911.88
+ACC000313,CUST00313,Savings,Udaipur Hitech City,2026-01-08,Active,31072.94
+ACC000314,CUST00314,Savings,Siliguri Navrangpura,2022-04-20,Active,188559.15
+ACC000315,CUST00315,Savings,Kochi Sector 18,2026-06-27,Active,63573.11
+ACC000316,CUST00316,Savings,Pune MG Road,2025-02-27,Active,32194.13
+ACC000317,CUST00317,Savings,Mysuru Banjara Hills,2023-09-16,Active,9942.24
+ACC000318,CUST00318,Current,Jaipur Koregaon Park,2025-11-10,Active,206194.36
+ACC000319,CUST00319,Current,Chandigarh Edappally,2026-03-30,Active,11971.33
+ACC000320,CUST00320,Savings,Noida Commercial Street,2024-10-04,Active,13426.79
+ACC000321,CUST00321,Savings,Jaipur Koregaon Park,2021-01-28,Active,68395.24
+ACC000322,CUST00322,Savings,Noida Commercial Street,2022-03-30,Active,147287.61
+ACC000323,CUST00323,Savings,Kanpur Residency Road,2020-09-10,Active,40900.37
+ACC000324,CUST00324,Savings,Warangal Indiranagar,2022-05-06,Active,38169.5
+ACC000325,CUST00325,Savings,Udaipur Hitech City,2021-06-21,Blocked,73202.91
+ACC000326,CUST00326,Savings,Bengaluru Jubilee Hills,2023-02-25,Active,14903.39
+ACC000327,CUST00327,Savings,Siliguri Navrangpura,2025-04-25,Active,73057.12
+ACC000328,CUST00328,Savings,Bengaluru Jubilee Hills,2023-12-17,Active,59513.56
+ACC000329,CUST00329,Savings,Chennai Anna Nagar,2021-09-18,Active,43839.27
+ACC000330,CUST00330,Savings,Delhi Civil Lines,2024-12-23,Active,10222.23
+ACC000331,CUST00331,Savings,Pune MG Road,2025-10-17,Active,7391.43
+ACC000332,CUST00332,Savings,Chandigarh Edappally,2026-06-15,Active,139754.58
+ACC000333,CUST00333,Savings,Vadodara Marine Drive,2025-11-02,Active,158276.83
+ACC000334,CUST00334,Current,Lucknow Station Road,2024-01-15,Active,1243964.98
+ACC000335,CUST00335,Savings,Bengaluru Jubilee Hills,2025-02-05,Active,15951.89
+ACC000336,CUST00336,Savings,Chandigarh Edappally,2023-01-02,Active,16506.57
+ACC000337,CUST00337,Current,Madurai Salt Lake,2024-01-12,Active,439605.73
+ACC000338,CUST00338,Savings,Chennai Anna Nagar,2022-06-21,Active,8241.44
+ACC000339,CUST00339,Savings,Noida Commercial Street,2022-12-20,Active,62859.59
+ACC000340,CUST00340,Current,Mangaluru Andheri West,2023-08-30,Active,167463.64
+ACC000341,CUST00341,Savings,Hyderabad Koramangala,2020-06-05,Active,269637.81
+ACC000342,CUST00342,Savings,Vadodara Marine Drive,2025-04-27,Active,41382.88
+ACC000343,CUST00343,Savings,Chandigarh Edappally,2024-01-23,Active,85321.33
+ACC000344,CUST00344,Savings,Kanpur Residency Road,2023-05-23,Active,21600.32
+ACC000345,CUST00345,Savings,Mumbai Main Branch,2022-03-14,Active,83857.28
+ACC000346,CUST00346,Current,Chennai Anna Nagar,2023-07-11,Active,109147.45
+ACC000347,CUST00347,Savings,Madurai Salt Lake,2022-11-12,Active,79883.45
+ACC000348,CUST00348,Current,Hyderabad Koramangala,2023-02-03,Active,307979.4
+ACC000349,CUST00349,Savings,Chandigarh Edappally,2025-10-19,Active,114613.76
+ACC000350,CUST00350,Savings,Delhi Civil Lines,2021-01-22,Active,48956.53
+ACC000351,CUST00351,Savings,Lucknow Station Road,2026-02-11,Inactive,12743.68
+ACC000352,CUST00352,Savings,Kolkata Park Street,2021-05-12,Active,133461.26
+ACC000353,CUST00353,Savings,Pune MG Road,2022-04-27,Active,4467.64
+ACC000354,CUST00354,Savings,Nagpur Tech Park,2026-05-12,Active,258947.38
+ACC000355,CUST00355,Savings,Kolkata Park Street,2023-09-03,Active,146491.13
+ACC000356,CUST00356,Current,Warangal Indiranagar,2026-02-24,Active,299252.2
+ACC000357,CUST00357,Savings,Kanpur Residency Road,2021-10-31,Active,131411.62
+ACC000358,CUST00358,Savings,Ahmedabad SG Highway,2024-03-01,Active,45310.38
+ACC000359,CUST00359,Current,Chandigarh Edappally,2024-02-19,Active,128620.64
+ACC000360,CUST00360,Savings,Warangal Indiranagar,2025-08-22,Active,13846.73
+ACC000361,CUST00361,Current,Nagpur Tech Park,2023-06-24,Active,190846.72
+ACC000362,CUST00362,Savings,Mangaluru Andheri West,2026-06-11,Active,75974.38
+ACC000363,CUST00363,Savings,Mangaluru Andheri West,2021-04-17,Active,165971.92
+ACC000364,CUST00364,Savings,Kanpur Residency Road,2025-03-19,Active,17288.35
+ACC000365,CUST00365,Savings,Kolkata Park Street,2025-05-24,Active,49357.84
+ACC000366,CUST00366,Savings,Jaipur Koregaon Park,2026-06-11,Active,192024.9
+ACC000367,CUST00367,Savings,Delhi Civil Lines,2026-03-19,Active,16504.02
+ACC000368,CUST00368,Current,Nagpur Tech Park,2026-01-30,Active,14276.09
+ACC000369,CUST00369,Savings,Hyderabad Koramangala,2025-08-11,Active,34465.25
+ACC000370,CUST00370,Current,Mumbai Main Branch,2023-09-16,Active,193227.02
+ACC000371,CUST00371,Savings,Siliguri Navrangpura,2026-05-01,Active,58455.84
+ACC000372,CUST00372,Savings,Mysuru Banjara Hills,2024-09-15,Active,80732.74
+ACC000373,CUST00373,Current,Kanpur Residency Road,2023-11-04,Active,189069.29
+ACC000374,CUST00374,Savings,Noida Commercial Street,2026-02-06,Active,101323.32
+ACC000375,CUST00375,Savings,Lucknow Station Road,2022-09-03,Active,28677.78
+ACC000376,CUST00376,Current,Noida Commercial Street,2021-10-17,Active,198299.16
+ACC000377,CUST00377,Savings,Kolkata Park Street,2023-03-10,Blocked,73010.22
+ACC000378,CUST00378,Savings,Mangaluru Andheri West,2025-11-02,Active,76433.19
+ACC000379,CUST00379,Current,Bengaluru Jubilee Hills,2022-11-04,Active,159622.82
+ACC000380,CUST00380,Current,Kolkata Park Street,2023-12-29,Active,514480.38
+ACC000381,CUST00381,Savings,Surat Malviya Nagar,2024-12-09,Inactive,206332.11
+ACC000382,CUST00382,Current,Pune MG Road,2023-10-28,Active,294197.38
+ACC000383,CUST00383,Current,Coimbatore T Nagar,2021-01-30,Active,61442.84
+ACC000384,CUST00384,Savings,Jaipur Koregaon Park,2024-01-10,Active,37893.9
+ACC000385,CUST00385,Savings,Chennai Anna Nagar,2026-06-13,Active,28338.06
+ACC000386,CUST00386,Current,Thiruvananthapuram Connaught Place,2026-05-24,Active,53798.55
+ACC000387,CUST00387,Savings,Hyderabad Koramangala,2020-08-07,Active,29096.61
+ACC000388,CUST00388,Savings,Thiruvananthapuram Connaught Place,2024-12-06,Active,32063.12
+ACC000389,CUST00389,Savings,Kolkata Park Street,2026-05-08,Inactive,57009.29
+ACC000390,CUST00390,Savings,Noida Commercial Street,2026-06-19,Active,13375.75
+ACC000391,CUST00391,Savings,Vadodara Marine Drive,2021-06-11,Active,107988.47
+ACC000392,CUST00392,Savings,Ahmedabad SG Highway,2024-09-24,Active,21388.11
+ACC000393,CUST00393,Savings,Lucknow Station Road,2026-05-18,Active,22460.89
+ACC000394,CUST00394,Savings,Pune MG Road,2021-09-14,Active,18428.54
+ACC000395,CUST00395,Savings,Delhi Civil Lines,2025-01-06,Active,86284.06
+ACC000396,CUST00396,Savings,Ahmedabad SG Highway,2022-12-24,Active,31725.09
+ACC000397,CUST00397,Current,Mangaluru Andheri West,2024-04-11,Active,162208.56
+ACC000398,CUST00398,Savings,Mumbai Main Branch,2023-07-10,Active,122507.17
+ACC000399,CUST00399,Current,Surat Malviya Nagar,2022-07-28,Active,326410.49
+ACC000400,CUST00400,Savings,Nagpur Tech Park,2025-05-06,Active,62031.39
+ACC000401,CUST00401,Current,Lucknow Station Road,2026-03-22,Active,288039.96
+ACC000402,CUST00402,Current,Ahmedabad SG Highway,2026-06-22,Active,647863.37
+ACC000403,CUST00403,Savings,Warangal Indiranagar,2023-06-07,Blocked,37108.5
+ACC000404,CUST00404,Savings,Bengaluru Jubilee Hills,2024-07-04,Active,143792.16
+ACC000405,CUST00405,Current,Lucknow Station Road,2021-06-05,Active,220471.34
+ACC000406,CUST00406,Current,Vadodara Marine Drive,2025-01-14,Active,591756.82
+ACC000407,CUST00407,Savings,Surat Malviya Nagar,2024-03-30,Active,31857.52
+ACC000408,CUST00408,Savings,Mumbai Main Branch,2021-05-15,Active,84042.18
+ACC000409,CUST00409,Savings,Hyderabad Koramangala,2026-01-11,Active,29234.45
+ACC000410,CUST00410,Savings,Chennai Anna Nagar,2021-11-24,Active,36963.92
+ACC000411,CUST00411,Savings,Jaipur Koregaon Park,2021-03-06,Active,17938.65
+ACC000412,CUST00412,Savings,Warangal Indiranagar,2021-10-30,Active,271928.89
+ACC000413,CUST00413,Savings,Delhi Civil Lines,2024-02-29,Active,2208.12
+ACC000414,CUST00414,Current,Madurai Salt Lake,2023-05-19,Active,426575.86
+ACC000415,CUST00415,Current,Madurai Salt Lake,2026-01-20,Active,43336.1
+ACC000416,CUST00416,Savings,Noida Commercial Street,2022-01-12,Active,47484.7
+ACC000417,CUST00417,Savings,Coimbatore T Nagar,2020-04-15,Active,23573.08
+ACC000418,CUST00418,Savings,Udaipur Hitech City,2020-11-16,Active,73928.31
+ACC000419,CUST00419,Savings,Thiruvananthapuram Connaught Place,2026-04-24,Active,76563.36
+ACC000420,CUST00420,Savings,Warangal Indiranagar,2024-10-05,Active,57758.09
+ACC000421,CUST00421,Savings,Jaipur Koregaon Park,2026-05-23,Blocked,47953.41
+ACC000422,CUST00422,Savings,Surat Malviya Nagar,2025-11-10,Active,168120.89
+ACC000423,CUST00423,Savings,Coimbatore T Nagar,2024-04-14,Active,92935.66
+ACC000424,CUST00424,Savings,Warangal Indiranagar,2021-11-28,Active,105590.35
+ACC000425,CUST00425,Savings,Bengaluru Jubilee Hills,2025-09-23,Active,51002.88
+ACC000426,CUST00426,Savings,Chandigarh Edappally,2021-12-12,Active,7131.63
+ACC000427,CUST00427,Savings,Chandigarh Edappally,2022-03-15,Active,40701.27
+ACC000428,CUST00428,Current,Kanpur Residency Road,2021-11-24,Active,542348.94
+ACC000429,CUST00429,Current,Noida Commercial Street,2023-06-06,Active,151431.79
+ACC000430,CUST00430,Savings,Udaipur Hitech City,2024-05-04,Active,187509.3
+ACC000431,CUST00431,Savings,Madurai Salt Lake,2022-07-14,Active,101331.61
+ACC000432,CUST00432,Savings,Kanpur Residency Road,2023-08-08,Active,10367.58
+ACC000433,CUST00433,Savings,Hyderabad Koramangala,2021-05-12,Active,132790.81
+ACC000434,CUST00434,Savings,Jaipur Koregaon Park,2022-06-12,Active,70688.79
+ACC000435,CUST00435,Savings,Udaipur Hitech City,2022-12-31,Active,42361.55
+ACC000436,CUST00436,Savings,Thiruvananthapuram Connaught Place,2022-12-20,Active,22866.34
+ACC000437,CUST00437,Current,Nagpur Tech Park,2022-08-18,Active,216557.96
+ACC000438,CUST00438,Current,Surat Malviya Nagar,2026-06-27,Active,399258.75
+ACC000439,CUST00439,Savings,Kochi Sector 18,2023-07-08,Active,385238.51
+ACC000440,CUST00440,Current,Udaipur Hitech City,2020-10-22,Active,27937.44
+ACC000441,CUST00441,Savings,Chennai Anna Nagar,2023-10-29,Active,31333.58
+ACC000442,CUST00442,Current,Ahmedabad SG Highway,2020-12-10,Active,74675.16
+ACC000443,CUST00443,Savings,Nagpur Tech Park,2025-01-26,Active,57297.97
+ACC000444,CUST00444,Savings,Noida Commercial Street,2022-01-22,Active,42326.8
+ACC000445,CUST00445,Savings,Surat Malviya Nagar,2024-11-25,Active,221981.68
+ACC000446,CUST00446,Current,Surat Malviya Nagar,2022-07-29,Active,64420.03
+ACC000447,CUST00447,Savings,Pune MG Road,2024-05-06,Active,30323.19
+ACC000448,CUST00448,Savings,Mumbai Main Branch,2025-02-21,Active,26121.54
+ACC000449,CUST00449,Savings,Chandigarh Edappally,2026-06-27,Active,25649.84
+ACC000450,CUST00450,Current,Mysuru Banjara Hills,2024-08-15,Active,138628.6
+ACC000451,CUST00451,Savings,Warangal Indiranagar,2022-04-26,Active,41543.79
+ACC000452,CUST00452,Savings,Lucknow Station Road,2023-04-16,Active,111955.77
+ACC000453,CUST00453,Savings,Thiruvananthapuram Connaught Place,2023-12-08,Active,97023.66
+ACC000454,CUST00454,Savings,Jaipur Koregaon Park,2020-07-22,Inactive,45997.51
+ACC000455,CUST00455,Savings,Lucknow Station Road,2021-09-20,Inactive,21600.3
+ACC000456,CUST00456,Savings,Thiruvananthapuram Connaught Place,2020-11-12,Active,48211.94
+ACC000457,CUST00457,Savings,Pune MG Road,2021-04-03,Active,13867.04
+ACC000458,CUST00458,Current,Noida Commercial Street,2024-12-16,Active,38956.33
+ACC000459,CUST00459,Current,Noida Commercial Street,2026-06-17,Active,39403.58
+ACC000460,CUST00460,Savings,Surat Malviya Nagar,2020-10-13,Active,40185.72
+ACC000461,CUST00461,Savings,Siliguri Navrangpura,2021-06-10,Active,76056.73
+ACC000462,CUST00462,Savings,Lucknow Station Road,2023-07-02,Active,16156.77
+ACC000463,CUST00463,Savings,Kanpur Residency Road,2026-06-06,Active,16285.17
+ACC000464,CUST00464,Savings,Kochi Sector 18,2021-07-27,Active,19341.01
+ACC000465,CUST00465,Savings,Kolkata Park Street,2023-04-26,Active,125894.17
+ACC000466,CUST00466,Current,Warangal Indiranagar,2022-08-03,Active,57370.85
+ACC000467,CUST00467,Current,Thiruvananthapuram Connaught Place,2026-01-29,Inactive,75991.71
+ACC000468,CUST00468,Savings,Lucknow Station Road,2022-07-29,Inactive,75908.65
+ACC000469,CUST00469,Savings,Coimbatore T Nagar,2025-09-22,Active,170076.96
+ACC000470,CUST00470,Savings,Kochi Sector 18,2024-06-14,Active,230674.35
+ACC000471,CUST00471,Savings,Delhi Civil Lines,2025-04-20,Active,256082.03
+ACC000472,CUST00472,Current,Kolkata Park Street,2026-05-24,Active,84777.91
+ACC000473,CUST00473,Savings,Surat Malviya Nagar,2022-01-07,Active,57539.92
+ACC000474,CUST00474,Savings,Kolkata Park Street,2024-06-06,Active,33896.29
+ACC000475,CUST00475,Savings,Delhi Civil Lines,2025-02-11,Active,47075.04
+ACC000476,CUST00476,Current,Kanpur Residency Road,2022-07-30,Active,68982.79
+ACC000477,CUST00477,Savings,Vadodara Marine Drive,2025-08-06,Active,8634.2
+ACC000478,CUST00478,Savings,Vadodara Marine Drive,2021-08-26,Active,38704.9
+ACC000479,CUST00479,Savings,Nagpur Tech Park,2023-02-08,Active,23924.39
+ACC000480,CUST00480,Current,Chennai Anna Nagar,2024-06-23,Active,457448.14
+ACC000481,CUST00481,Current,Surat Malviya Nagar,2022-09-01,Blocked,245640.6
+ACC000482,CUST00482,Savings,Mangaluru Andheri West,2021-12-29,Active,31801.09
+ACC000483,CUST00483,Savings,Vadodara Marine Drive,2026-03-11,Active,33433.6
+ACC000484,CUST00484,Savings,Chennai Anna Nagar,2025-05-14,Active,89963.73
+ACC000485,CUST00485,Current,Jaipur Koregaon Park,2023-07-22,Inactive,219348.17
+ACC000486,CUST00486,Savings,Delhi Civil Lines,2023-05-19,Active,18465.5
+ACC000487,CUST00487,Current,Kochi Sector 18,2023-07-09,Active,899535.41
+ACC000488,CUST00488,Current,Kochi Sector 18,2025-10-06,Active,83682.73
+ACC000489,CUST00489,Savings,Thiruvananthapuram Connaught Place,2025-12-03,Active,28848.62
+ACC000490,CUST00490,Savings,Hyderabad Koramangala,2026-05-18,Active,31545.8
+ACC000491,CUST00491,Current,Kochi Sector 18,2026-05-17,Active,112907.79
+ACC000492,CUST00492,Savings,Hyderabad Koramangala,2024-05-04,Active,33047.92
+ACC000493,CUST00493,Savings,Chandigarh Edappally,2020-06-04,Active,49277.16
+ACC000494,CUST00494,Savings,Kolkata Park Street,2026-06-04,Active,89655.58
+ACC000495,CUST00495,Savings,Mangaluru Andheri West,2025-08-11,Active,38935.5
+ACC000496,CUST00496,Savings,Lucknow Station Road,2020-12-15,Active,211999.57
+ACC000497,CUST00497,Savings,Hyderabad Koramangala,2020-06-14,Active,100218.62
+ACC000498,CUST00498,Savings,Nagpur Tech Park,2025-04-01,Active,135707.9
+ACC000499,CUST00499,Savings,Vadodara Marine Drive,2023-07-04,Inactive,25061.9
+ACC000500,CUST00500,Savings,Udaipur Hitech City,2022-04-20,Active,45313.27
+ACC000501,CUST00501,Current,Ahmedabad SG Highway,2025-08-09,Active,172412.83
+ACC000502,CUST00502,Savings,Hyderabad Koramangala,2025-12-18,Active,54328.64
+ACC000503,CUST00503,Current,Noida Commercial Street,2025-11-23,Active,481327.24
+ACC000504,CUST00504,Current,Kochi Sector 18,2021-12-25,Active,392602.6
+ACC000505,CUST00505,Current,Mysuru Banjara Hills,2026-05-31,Active,334320.03
+ACC000506,CUST00506,Savings,Mysuru Banjara Hills,2024-08-09,Active,59930.12
+ACC000507,CUST00507,Savings,Noida Commercial Street,2022-09-04,Active,119165.57
+ACC000508,CUST00508,Savings,Surat Malviya Nagar,2020-12-13,Active,98259.11
+ACC000509,CUST00509,Savings,Nagpur Tech Park,2026-06-21,Active,81060.0
+ACC000510,CUST00510,Savings,Thiruvananthapuram Connaught Place,2021-12-17,Active,80980.06
+ACC000511,CUST00511,Savings,Thiruvananthapuram Connaught Place,2026-04-28,Inactive,28613.97
+ACC000512,CUST00512,Current,Udaipur Hitech City,2026-02-07,Active,40015.6
+ACC000513,CUST00513,Savings,Siliguri Navrangpura,2026-06-29,Active,227763.65
+ACC000514,CUST00514,Savings,Jaipur Koregaon Park,2024-01-30,Active,96121.57
+ACC000515,CUST00515,Current,Siliguri Navrangpura,2026-05-28,Active,128375.26
+ACC000516,CUST00516,Savings,Chennai Anna Nagar,2022-03-07,Active,37762.02
+ACC000517,CUST00517,Savings,Coimbatore T Nagar,2023-01-13,Active,121242.1
+ACC000518,CUST00518,Current,Kanpur Residency Road,2024-01-17,Active,179120.54
+ACC000519,CUST00519,Savings,Lucknow Station Road,2022-10-22,Active,73371.18
+ACC000520,CUST00520,Savings,Mangaluru Andheri West,2022-10-13,Active,44974.6
+ACC000521,CUST00521,Savings,Chandigarh Edappally,2026-04-02,Active,9685.44
+ACC000522,CUST00522,Savings,Hyderabad Koramangala,2026-06-29,Active,84977.28
+ACC000523,CUST00523,Savings,Bengaluru Jubilee Hills,2025-04-27,Active,28033.97
+ACC000524,CUST00524,Savings,Mumbai Main Branch,2026-06-11,Active,250923.31
+ACC000525,CUST00525,Savings,Vadodara Marine Drive,2023-01-05,Active,47532.17
+ACC000526,CUST00526,Savings,Jaipur Koregaon Park,2025-11-27,Active,40274.45
+ACC000527,CUST00527,Savings,Kolkata Park Street,2023-10-25,Active,109081.54
+ACC000528,CUST00528,Savings,Hyderabad Koramangala,2022-01-20,Active,108817.44
+ACC000529,CUST00529,Savings,Siliguri Navrangpura,2021-04-30,Active,175759.39
+ACC000530,CUST00530,Current,Jaipur Koregaon Park,2025-05-31,Active,105125.89
+ACC000531,CUST00531,Current,Chennai Anna Nagar,2021-04-16,Active,1859830.58
+ACC000532,CUST00532,Savings,Kanpur Residency Road,2021-02-14,Blocked,50997.39
+ACC000533,CUST00533,Savings,Mangaluru Andheri West,2021-05-19,Active,30646.1
+ACC000534,CUST00534,Savings,Jaipur Koregaon Park,2021-01-15,Blocked,15660.22
+ACC000535,CUST00535,Savings,Mumbai Main Branch,2020-08-28,Active,22855.77
+ACC000536,CUST00536,Savings,Kanpur Residency Road,2023-08-05,Active,207550.4
+ACC000537,CUST00537,Savings,Chandigarh Edappally,2024-10-27,Active,22858.72
+ACC000538,CUST00538,Savings,Ahmedabad SG Highway,2026-06-20,Active,130667.66
+ACC000539,CUST00539,Savings,Kanpur Residency Road,2025-08-20,Active,15386.76
+ACC000540,CUST00540,Savings,Mysuru Banjara Hills,2026-03-28,Active,8191.38
+ACC000541,CUST00541,Savings,Madurai Salt Lake,2025-05-20,Active,80435.6
+ACC000542,CUST00542,Savings,Delhi Civil Lines,2022-07-06,Active,10310.05
+ACC000543,CUST00543,Savings,Coimbatore T Nagar,2024-07-04,Active,63493.11
+ACC000544,CUST00544,Current,Kolkata Park Street,2026-04-02,Active,219089.12
+ACC000545,CUST00545,Savings,Madurai Salt Lake,2024-08-30,Active,98635.34
+ACC000546,CUST00546,Current,Madurai Salt Lake,2021-08-31,Active,147609.58
+ACC000547,CUST00547,Savings,Lucknow Station Road,2021-07-22,Active,48522.97
+ACC000548,CUST00548,Savings,Surat Malviya Nagar,2026-05-03,Inactive,68247.4
+ACC000549,CUST00549,Savings,Chandigarh Edappally,2024-01-04,Active,60840.5
+ACC000550,CUST00550,Savings,Lucknow Station Road,2026-03-15,Active,11774.49
+ACC000551,CUST00551,Savings,Nagpur Tech Park,2020-10-04,Inactive,86898.45
+ACC000552,CUST00552,Savings,Madurai Salt Lake,2023-02-19,Active,32271.0
+ACC000553,CUST00553,Current,Kochi Sector 18,2025-04-05,Active,3854408.2
+ACC000554,CUST00554,Current,Mumbai Main Branch,2023-02-28,Active,127122.54
+ACC000555,CUST00555,Savings,Chennai Anna Nagar,2021-06-27,Active,32571.66
+ACC000556,CUST00556,Savings,Warangal Indiranagar,2022-05-07,Active,52582.29
+ACC000557,CUST00557,Savings,Coimbatore T Nagar,2020-10-20,Active,81858.53
+ACC000558,CUST00558,Savings,Lucknow Station Road,2026-02-14,Active,18543.12
+ACC000559,CUST00559,Savings,Ahmedabad SG Highway,2020-11-13,Active,28685.97
+ACC000560,CUST00560,Savings,Thiruvananthapuram Connaught Place,2021-09-12,Active,75626.29
+ACC000561,CUST00561,Savings,Mangaluru Andheri West,2020-08-15,Active,8147.77
+ACC000562,CUST00562,Savings,Mysuru Banjara Hills,2024-03-08,Active,7492.62
+ACC000563,CUST00563,Current,Chandigarh Edappally,2025-11-22,Active,226664.04
+ACC000564,CUST00564,Savings,Vadodara Marine Drive,2022-03-01,Inactive,8927.32
+ACC000565,CUST00565,Savings,Mysuru Banjara Hills,2021-05-09,Active,346248.54
+ACC000566,CUST00566,Savings,Pune MG Road,2023-10-26,Inactive,76854.78
+ACC000567,CUST00567,Savings,Jaipur Koregaon Park,2022-09-15,Active,24062.9
+ACC000568,CUST00568,Savings,Mumbai Main Branch,2024-07-09,Active,52739.3
+ACC000569,CUST00569,Current,Kochi Sector 18,2020-12-26,Active,828566.47
+ACC000570,CUST00570,Savings,Mangaluru Andheri West,2022-06-03,Active,69078.22
+ACC000571,CUST00571,Savings,Coimbatore T Nagar,2024-02-19,Active,46376.55
+ACC000572,CUST00572,Current,Kolkata Park Street,2025-04-10,Active,122090.18
+ACC000573,CUST00573,Current,Nagpur Tech Park,2025-03-02,Active,67723.62
+ACC000574,CUST00574,Savings,Pune MG Road,2021-11-23,Active,293691.22
+ACC000575,CUST00575,Savings,Kolkata Park Street,2024-02-24,Active,112128.96
+ACC000576,CUST00576,Current,Pune MG Road,2022-05-19,Active,204455.6
+ACC000577,CUST00577,Savings,Madurai Salt Lake,2023-01-07,Active,61289.14
+ACC000578,CUST00578,Savings,Coimbatore T Nagar,2021-07-28,Active,40580.87
+ACC000579,CUST00579,Savings,Noida Commercial Street,2026-06-15,Active,18561.95
+ACC000580,CUST00580,Savings,Pune MG Road,2025-05-26,Active,34048.01
+ACC000581,CUST00581,Savings,Pune MG Road,2020-12-17,Active,104371.8
+ACC000582,CUST00582,Savings,Kolkata Park Street,2026-05-31,Active,89731.79
+ACC000583,CUST00583,Savings,Udaipur Hitech City,2025-09-29,Active,37737.0
+ACC000584,CUST00584,Savings,Warangal Indiranagar,2025-12-25,Active,39000.41
+ACC000585,CUST00585,Savings,Ahmedabad SG Highway,2021-06-10,Active,162233.02
+ACC000586,CUST00586,Savings,Warangal Indiranagar,2024-01-28,Active,42582.74
+ACC000587,CUST00587,Savings,Kolkata Park Street,2024-11-14,Active,18264.02
+ACC000588,CUST00588,Savings,Hyderabad Koramangala,2022-05-21,Active,49036.25
+ACC000589,CUST00589,Savings,Delhi Civil Lines,2025-12-11,Active,97519.06
+ACC000590,CUST00590,Savings,Jaipur Koregaon Park,2023-07-14,Active,29670.05
+ACC000591,CUST00591,Savings,Siliguri Navrangpura,2021-07-16,Active,46165.09
+ACC000592,CUST00592,Current,Delhi Civil Lines,2022-08-21,Active,442025.78
+ACC000593,CUST00593,Savings,Noida Commercial Street,2024-11-19,Active,52172.99
+ACC000594,CUST00594,Savings,Hyderabad Koramangala,2023-08-16,Active,111582.2
+ACC000595,CUST00595,Savings,Thiruvananthapuram Connaught Place,2021-06-20,Inactive,22625.43
+ACC000596,CUST00596,Current,Surat Malviya Nagar,2024-11-02,Active,56052.45
+ACC000597,CUST00597,Savings,Kanpur Residency Road,2021-12-19,Active,29185.01
+ACC000598,CUST00598,Current,Nagpur Tech Park,2021-11-02,Active,88112.89
+ACC000599,CUST00599,Savings,Nagpur Tech Park,2022-09-03,Active,82737.91
+ACC000600,CUST00600,Savings,Mumbai Main Branch,2021-09-13,Active,25122.79
+ACC000601,CUST00601,Savings,Hyderabad Koramangala,2026-06-04,Active,211647.22
+ACC000602,CUST00602,Savings,Kolkata Park Street,2020-11-20,Active,133321.55
+ACC000603,CUST00603,Current,Madurai Salt Lake,2026-01-14,Active,148605.03
+ACC000604,CUST00604,Savings,Chandigarh Edappally,2025-02-23,Active,49959.58
+ACC000605,CUST00605,Current,Udaipur Hitech City,2026-06-20,Active,266288.01
+ACC000606,CUST00606,Savings,Vadodara Marine Drive,2021-02-20,Blocked,73058.23
+ACC000607,CUST00607,Savings,Chandigarh Edappally,2024-06-28,Active,19177.53
+ACC000608,CUST00608,Savings,Mysuru Banjara Hills,2026-05-20,Active,68934.29
+ACC000609,CUST00609,Savings,Coimbatore T Nagar,2022-06-04,Blocked,253566.2
+ACC000610,CUST00610,Current,Mangaluru Andheri West,2021-07-19,Active,38116.78
+ACC000611,CUST00611,Savings,Vadodara Marine Drive,2022-08-26,Active,9226.48
+ACC000612,CUST00612,Savings,Bengaluru Jubilee Hills,2023-02-22,Active,14564.45
+ACC000613,CUST00613,Current,Surat Malviya Nagar,2023-11-29,Active,391228.32
+ACC000614,CUST00614,Savings,Bengaluru Jubilee Hills,2024-12-29,Active,28673.7
+ACC000615,CUST00615,Savings,Ahmedabad SG Highway,2026-05-16,Active,9570.5
+ACC000616,CUST00616,Savings,Pune MG Road,2021-11-10,Active,34124.51
+ACC000617,CUST00617,Savings,Noida Commercial Street,2026-03-06,Active,24647.46
+ACC000618,CUST00618,Savings,Jaipur Koregaon Park,2021-12-02,Active,415337.64
+ACC000619,CUST00619,Savings,Mumbai Main Branch,2020-11-28,Active,130235.79
+ACC000620,CUST00620,Savings,Vadodara Marine Drive,2023-03-29,Active,13712.95
+ACC000621,CUST00621,Current,Bengaluru Jubilee Hills,2021-11-20,Active,715360.71
+ACC000622,CUST00622,Savings,Udaipur Hitech City,2023-09-26,Active,8497.91
+ACC000623,CUST00623,Current,Udaipur Hitech City,2026-06-29,Active,202729.33
+ACC000624,CUST00624,Savings,Madurai Salt Lake,2025-02-11,Active,58997.48
+ACC000625,CUST00625,Current,Pune MG Road,2026-03-06,Active,2466161.43
+ACC000626,CUST00626,Savings,Hyderabad Koramangala,2024-12-16,Inactive,100937.7
+ACC000627,CUST00627,Savings,Siliguri Navrangpura,2026-04-14,Active,164078.61
+ACC000628,CUST00628,Savings,Ahmedabad SG Highway,2024-08-21,Inactive,24783.61
+ACC000629,CUST00629,Savings,Ahmedabad SG Highway,2024-04-08,Active,30593.75
+ACC000630,CUST00630,Savings,Kochi Sector 18,2022-10-27,Active,50884.95
+ACC000631,CUST00631,Savings,Noida Commercial Street,2022-07-09,Active,32058.59
+ACC000632,CUST00632,Current,Pune MG Road,2023-09-18,Active,112544.11
+ACC000633,CUST00633,Savings,Lucknow Station Road,2021-05-12,Active,44478.37
+ACC000634,CUST00634,Savings,Warangal Indiranagar,2022-01-18,Active,113748.91
+ACC000635,CUST00635,Savings,Mumbai Main Branch,2022-07-27,Active,33979.28
+ACC000636,CUST00636,Savings,Kolkata Park Street,2021-04-28,Active,23671.19
+ACC000637,CUST00637,Current,Udaipur Hitech City,2023-10-12,Active,170296.82
+ACC000638,CUST00638,Current,Coimbatore T Nagar,2021-01-24,Active,16096.99
+ACC000639,CUST00639,Savings,Udaipur Hitech City,2025-06-03,Active,233015.72
+ACC000640,CUST00640,Current,Mysuru Banjara Hills,2024-09-02,Active,35072.28
+ACC000641,CUST00641,Current,Ahmedabad SG Highway,2025-11-17,Active,183552.83
+ACC000642,CUST00642,Current,Siliguri Navrangpura,2024-10-10,Active,1294533.42
+ACC000643,CUST00643,Savings,Nagpur Tech Park,2020-07-07,Active,74085.3
+ACC000644,CUST00644,Savings,Mangaluru Andheri West,2021-09-10,Active,182400.27
+ACC000645,CUST00645,Savings,Kochi Sector 18,2021-02-10,Active,63161.63
+ACC000646,CUST00646,Savings,Noida Commercial Street,2025-07-27,Active,99790.98
+ACC000647,CUST00647,Savings,Mysuru Banjara Hills,2025-05-20,Active,148681.3
+ACC000648,CUST00648,Current,Kolkata Park Street,2020-04-08,Active,45638.13
+ACC000649,CUST00649,Current,Kochi Sector 18,2022-01-02,Active,1142559.99
+ACC000650,CUST00650,Savings,Nagpur Tech Park,2022-11-29,Active,327554.06
+ACC000651,CUST00651,Savings,Ahmedabad SG Highway,2024-10-08,Active,83993.62
+ACC000652,CUST00652,Current,Warangal Indiranagar,2023-05-30,Active,305793.38
+ACC000653,CUST00653,Savings,Nagpur Tech Park,2022-01-01,Active,32492.42
+ACC000654,CUST00654,Savings,Surat Malviya Nagar,2026-01-20,Active,180560.47
+ACC000655,CUST00655,Current,Kolkata Park Street,2025-08-04,Active,511196.61
+ACC000656,CUST00656,Current,Mangaluru Andheri West,2022-01-29,Active,658153.25
+ACC000657,CUST00657,Savings,Madurai Salt Lake,2026-05-13,Active,36542.48
+ACC000658,CUST00658,Savings,Mangaluru Andheri West,2021-11-10,Active,38236.22
+ACC000659,CUST00659,Savings,Mysuru Banjara Hills,2025-10-22,Inactive,16677.35
+ACC000660,CUST00660,Savings,Thiruvananthapuram Connaught Place,2021-10-12,Active,13517.7
+ACC000661,CUST00661,Savings,Mysuru Banjara Hills,2020-04-16,Active,29681.97
+ACC000662,CUST00662,Savings,Nagpur Tech Park,2025-06-15,Active,26335.08
+ACC000663,CUST00663,Savings,Pune MG Road,2024-06-13,Active,161077.33
+ACC000664,CUST00664,Savings,Jaipur Koregaon Park,2023-06-26,Active,35211.07
+ACC000665,CUST00665,Savings,Noida Commercial Street,2026-06-13,Inactive,169340.28
+ACC000666,CUST00666,Savings,Mysuru Banjara Hills,2020-12-15,Active,107966.04
+ACC000667,CUST00667,Savings,Hyderabad Koramangala,2026-03-04,Active,28443.56
+ACC000668,CUST00668,Current,Pune MG Road,2022-10-19,Active,45455.76
+ACC000669,CUST00669,Savings,Mangaluru Andheri West,2024-08-30,Blocked,41287.99
+ACC000670,CUST00670,Savings,Pune MG Road,2021-07-31,Active,263560.77
+ACC000671,CUST00671,Savings,Pune MG Road,2023-05-23,Active,29447.37
+ACC000672,CUST00672,Savings,Lucknow Station Road,2021-09-15,Active,130137.03
+ACC000673,CUST00673,Savings,Kochi Sector 18,2022-02-07,Inactive,56299.19
+ACC000674,CUST00674,Savings,Delhi Civil Lines,2021-05-25,Active,43608.66
+ACC000675,CUST00675,Savings,Hyderabad Koramangala,2023-11-14,Active,13333.34
+ACC000676,CUST00676,Current,Bengaluru Jubilee Hills,2022-08-01,Active,236696.7
+ACC000677,CUST00677,Savings,Siliguri Navrangpura,2024-06-16,Active,11062.28
+ACC000678,CUST00678,Savings,Kolkata Park Street,2026-03-21,Active,25835.66
+ACC000679,CUST00679,Current,Siliguri Navrangpura,2024-11-20,Active,447175.99
+ACC000680,CUST00680,Current,Siliguri Navrangpura,2025-01-23,Active,307749.84
+ACC000681,CUST00681,Current,Madurai Salt Lake,2026-06-25,Active,398132.33
+ACC000682,CUST00682,Savings,Chennai Anna Nagar,2024-03-28,Active,12442.83
+ACC000683,CUST00683,Savings,Delhi Civil Lines,2020-11-09,Active,130347.35
+ACC000684,CUST00684,Savings,Noida Commercial Street,2026-05-17,Active,98022.76
+ACC000685,CUST00685,Savings,Jaipur Koregaon Park,2025-10-31,Blocked,35950.85
+ACC000686,CUST00686,Savings,Ahmedabad SG Highway,2025-08-12,Active,26798.91
+ACC000687,CUST00687,Savings,Jaipur Koregaon Park,2021-11-09,Active,18632.91
+ACC000688,CUST00688,Savings,Warangal Indiranagar,2023-10-14,Active,132286.16
+ACC000689,CUST00689,Current,Noida Commercial Street,2020-07-16,Active,91937.93
+ACC000690,CUST00690,Current,Hyderabad Koramangala,2024-08-05,Active,113424.24
+ACC000691,CUST00691,Current,Udaipur Hitech City,2025-08-13,Blocked,81515.93
+ACC000692,CUST00692,Savings,Chennai Anna Nagar,2024-10-13,Active,121609.55
+ACC000693,CUST00693,Current,Nagpur Tech Park,2020-03-02,Active,141348.92
+ACC000694,CUST00694,Savings,Vadodara Marine Drive,2024-02-23,Active,131126.24
+ACC000695,CUST00695,Savings,Nagpur Tech Park,2022-10-08,Active,131703.69
+ACC000696,CUST00696,Savings,Warangal Indiranagar,2025-11-13,Active,95111.35
+ACC000697,CUST00697,Savings,Hyderabad Koramangala,2025-05-11,Active,80427.94
+ACC000698,CUST00698,Savings,Warangal Indiranagar,2024-02-20,Active,35935.78
+ACC000699,CUST00699,Current,Mumbai Main Branch,2023-02-27,Active,237174.36
+ACC000700,CUST00700,Current,Warangal Indiranagar,2023-11-07,Active,1013039.11
+ACC000701,CUST00701,Savings,Hyderabad Koramangala,2020-04-09,Active,33179.76
+ACC000702,CUST00702,Savings,Chandigarh Edappally,2025-11-03,Active,85659.14
+ACC000703,CUST00703,Current,Thiruvananthapuram Connaught Place,2022-01-21,Active,1485897.21
+ACC000704,CUST00704,Current,Vadodara Marine Drive,2026-04-29,Active,94782.98
+ACC000705,CUST00705,Savings,Kanpur Residency Road,2025-04-10,Active,58496.15
+ACC000706,CUST00706,Savings,Surat Malviya Nagar,2024-12-02,Inactive,78411.0
+ACC000707,CUST00707,Savings,Mysuru Banjara Hills,2025-11-14,Active,52384.33
+ACC000708,CUST00708,Savings,Pune MG Road,2023-09-02,Active,56647.73
+ACC000709,CUST00709,Current,Chennai Anna Nagar,2026-01-12,Active,351551.22
+ACC000710,CUST00710,Savings,Mangaluru Andheri West,2025-09-25,Active,18943.15
+ACC000711,CUST00711,Current,Siliguri Navrangpura,2026-06-28,Active,205827.89
+ACC000712,CUST00712,Savings,Warangal Indiranagar,2022-11-25,Active,42140.27
+ACC000713,CUST00713,Savings,Noida Commercial Street,2026-06-18,Inactive,14319.1
+ACC000714,CUST00714,Savings,Delhi Civil Lines,2024-03-30,Active,130440.98
+ACC000715,CUST00715,Savings,Mangaluru Andheri West,2024-04-14,Active,82290.38
+ACC000716,CUST00716,Savings,Lucknow Station Road,2025-02-04,Active,117348.59
+ACC000717,CUST00717,Current,Kolkata Park Street,2022-05-06,Active,101741.4
+ACC000718,CUST00718,Savings,Chandigarh Edappally,2022-03-31,Active,28812.88
+ACC000719,CUST00719,Savings,Pune MG Road,2023-08-03,Inactive,92729.66
+ACC000720,CUST00720,Savings,Siliguri Navrangpura,2023-11-18,Active,56080.72
+ACC000721,CUST00721,Savings,Bengaluru Jubilee Hills,2022-08-22,Active,80541.03
+ACC000722,CUST00722,Current,Bengaluru Jubilee Hills,2021-11-03,Active,103113.53
+ACC000723,CUST00723,Savings,Surat Malviya Nagar,2024-04-22,Active,22008.59
+ACC000724,CUST00724,Savings,Hyderabad Koramangala,2024-07-21,Active,78429.74
+ACC000725,CUST00725,Savings,Siliguri Navrangpura,2023-09-06,Active,65176.86
+ACC000726,CUST00726,Savings,Vadodara Marine Drive,2023-11-11,Active,16722.04
+ACC000727,CUST00727,Current,Siliguri Navrangpura,2021-06-12,Active,426944.31
+ACC000728,CUST00728,Savings,Delhi Civil Lines,2021-04-14,Active,44156.0
+ACC000729,CUST00729,Savings,Mysuru Banjara Hills,2022-07-06,Active,36105.36
+ACC000730,CUST00730,Savings,Surat Malviya Nagar,2023-02-05,Blocked,213132.41
+ACC000731,CUST00731,Savings,Ahmedabad SG Highway,2021-01-24,Blocked,119085.71
+ACC000732,CUST00732,Savings,Thiruvananthapuram Connaught Place,2024-06-30,Active,42410.38
+ACC000733,CUST00733,Savings,Lucknow Station Road,2024-01-28,Active,133426.79
+ACC000734,CUST00734,Current,Ahmedabad SG Highway,2026-03-12,Active,182864.69
+ACC000735,CUST00735,Savings,Coimbatore T Nagar,2025-02-06,Active,109685.4
+ACC000736,CUST00736,Savings,Coimbatore T Nagar,2024-10-06,Active,57208.71
+ACC000737,CUST00737,Savings,Hyderabad Koramangala,2022-12-04,Active,27058.7
+ACC000738,CUST00738,Savings,Mangaluru Andheri West,2025-12-27,Active,34337.5
+ACC000739,CUST00739,Savings,Kanpur Residency Road,2023-05-21,Active,306100.63
+ACC000740,CUST00740,Savings,Hyderabad Koramangala,2026-06-09,Inactive,14454.76
+ACC000741,CUST00741,Savings,Kolkata Park Street,2026-03-31,Active,50100.38
+ACC000742,CUST00742,Savings,Hyderabad Koramangala,2022-05-11,Active,25551.82
+ACC000743,CUST00743,Savings,Nagpur Tech Park,2024-07-15,Active,38667.11
+ACC000744,CUST00744,Savings,Jaipur Koregaon Park,2024-01-15,Active,45721.0
+ACC000745,CUST00745,Savings,Kanpur Residency Road,2022-05-28,Active,323499.05
+ACC000746,CUST00746,Savings,Nagpur Tech Park,2025-08-04,Inactive,12297.51
+ACC000747,CUST00747,Savings,Bengaluru Jubilee Hills,2026-05-04,Inactive,27399.78
+ACC000748,CUST00748,Savings,Mumbai Main Branch,2024-05-08,Inactive,81188.72
+ACC000749,CUST00749,Current,Mangaluru Andheri West,2022-05-22,Inactive,68926.71
+ACC000750,CUST00750,Savings,Chandigarh Edappally,2026-03-11,Active,29431.33
+ACC000751,CUST00751,Current,Kanpur Residency Road,2023-01-12,Active,168261.88
+ACC000752,CUST00752,Savings,Jaipur Koregaon Park,2022-03-14,Active,85574.3
+ACC000753,CUST00753,Current,Vadodara Marine Drive,2024-11-08,Active,71105.88
+ACC000754,CUST00754,Savings,Mangaluru Andheri West,2024-12-05,Active,19594.65
+ACC000755,CUST00755,Savings,Madurai Salt Lake,2022-03-24,Active,43646.38
+ACC000756,CUST00756,Savings,Thiruvananthapuram Connaught Place,2025-08-22,Blocked,41769.52
+ACC000757,CUST00757,Current,Chandigarh Edappally,2023-11-26,Active,67627.41
+ACC000758,CUST00758,Savings,Mumbai Main Branch,2022-09-05,Active,39568.01
+ACC000759,CUST00759,Savings,Noida Commercial Street,2021-11-29,Active,50736.04
+ACC000760,CUST00760,Current,Mysuru Banjara Hills,2022-08-05,Active,128295.59
+ACC000761,CUST00761,Savings,Mumbai Main Branch,2022-01-16,Active,237366.32
+ACC000762,CUST00762,Savings,Vadodara Marine Drive,2022-11-03,Blocked,19787.74
+ACC000763,CUST00763,Savings,Kolkata Park Street,2020-05-17,Active,13861.24
+ACC000764,CUST00764,Current,Delhi Civil Lines,2023-11-04,Active,351093.73
+ACC000765,CUST00765,Savings,Vadodara Marine Drive,2023-12-23,Inactive,47460.44
+ACC000766,CUST00766,Savings,Chennai Anna Nagar,2022-06-23,Active,78320.81
+ACC000767,CUST00767,Savings,Kanpur Residency Road,2022-09-09,Active,190913.62
+ACC000768,CUST00768,Current,Chennai Anna Nagar,2023-08-25,Active,1133154.52
+ACC000769,CUST00769,Current,Surat Malviya Nagar,2024-12-30,Active,193318.58
+ACC000770,CUST00770,Savings,Warangal Indiranagar,2025-02-26,Active,34116.54
+ACC000771,CUST00771,Savings,Mangaluru Andheri West,2026-06-10,Active,50277.8
+ACC000772,CUST00772,Current,Pune MG Road,2022-11-27,Active,111993.58
+ACC000773,CUST00773,Savings,Lucknow Station Road,2020-09-25,Active,56800.13
+ACC000774,CUST00774,Savings,Lucknow Station Road,2020-11-21,Active,381052.54
+ACC000775,CUST00775,Savings,Hyderabad Koramangala,2025-12-19,Inactive,133813.36
+ACC000776,CUST00776,Savings,Thiruvananthapuram Connaught Place,2021-07-15,Active,48535.87
+ACC000777,CUST00777,Savings,Kanpur Residency Road,2020-12-05,Active,21868.1
+ACC000778,CUST00778,Current,Noida Commercial Street,2026-02-10,Active,71377.69
+ACC000779,CUST00779,Savings,Jaipur Koregaon Park,2024-01-01,Active,30255.23
+ACC000780,CUST00780,Current,Kochi Sector 18,2026-05-02,Active,142255.78
+ACC000781,CUST00781,Current,Nagpur Tech Park,2024-07-05,Active,58186.92
+ACC000782,CUST00782,Current,Pune MG Road,2025-08-15,Active,509614.08
+ACC000783,CUST00783,Savings,Thiruvananthapuram Connaught Place,2022-03-21,Active,14253.89
+ACC000784,CUST00784,Savings,Surat Malviya Nagar,2022-06-09,Active,16611.19
+ACC000785,CUST00785,Savings,Bengaluru Jubilee Hills,2023-12-03,Active,25614.08
+ACC000786,CUST00786,Savings,Nagpur Tech Park,2024-04-18,Active,3184.47
+ACC000787,CUST00787,Savings,Jaipur Koregaon Park,2022-07-03,Active,14081.63
+ACC000788,CUST00788,Savings,Coimbatore T Nagar,2022-09-26,Active,30100.58
+ACC000789,CUST00789,Current,Chandigarh Edappally,2021-10-25,Active,852649.84
+ACC000790,CUST00790,Savings,Kolkata Park Street,2024-07-18,Active,39208.4
+ACC000791,CUST00791,Savings,Thiruvananthapuram Connaught Place,2022-11-28,Active,34129.34
+ACC000792,CUST00792,Savings,Coimbatore T Nagar,2023-12-01,Active,49435.84
+ACC000793,CUST00793,Savings,Mangaluru Andheri West,2024-07-20,Active,23495.72
+ACC000794,CUST00794,Savings,Mumbai Main Branch,2021-03-12,Active,49024.95
+ACC000795,CUST00795,Current,Udaipur Hitech City,2023-06-21,Active,152493.53
+ACC000796,CUST00796,Savings,Siliguri Navrangpura,2023-12-12,Active,84077.54
+ACC000797,CUST00797,Current,Mysuru Banjara Hills,2024-09-18,Active,74033.02
+ACC000798,CUST00798,Current,Chennai Anna Nagar,2026-06-22,Active,129482.03
+ACC000799,CUST00799,Savings,Madurai Salt Lake,2025-11-30,Active,33116.69
+ACC000800,CUST00800,Savings,Pune MG Road,2023-06-19,Active,71673.9
+ACC000801,CUST00801,Savings,Jaipur Koregaon Park,2022-07-06,Active,53107.15
+ACC000802,CUST00802,Savings,Kolkata Park Street,2022-08-31,Active,322373.85
+ACC000803,CUST00803,Savings,Chennai Anna Nagar,2023-09-15,Active,68214.9
+ACC000804,CUST00804,Savings,Warangal Indiranagar,2023-10-27,Active,7781.34
+ACC000805,CUST00805,Savings,Thiruvananthapuram Connaught Place,2025-03-05,Active,149565.45
+ACC000806,CUST00806,Savings,Mangaluru Andheri West,2026-03-25,Active,51393.04
+ACC000807,CUST00807,Savings,Nagpur Tech Park,2023-10-31,Active,41100.23
+ACC000808,CUST00808,Savings,Mumbai Main Branch,2023-09-28,Active,110121.7
+ACC000809,CUST00809,Savings,Mangaluru Andheri West,2023-08-10,Active,25397.66
+ACC000810,CUST00810,Current,Siliguri Navrangpura,2023-03-21,Active,945260.37
+ACC000811,CUST00811,Savings,Pune MG Road,2024-12-03,Active,6819.35
+ACC000812,CUST00812,Savings,Udaipur Hitech City,2021-09-11,Active,41282.98
+ACC000813,CUST00813,Current,Mysuru Banjara Hills,2021-11-13,Active,179396.35
+ACC000814,CUST00814,Savings,Delhi Civil Lines,2021-04-14,Active,260841.11
+ACC000815,CUST00815,Savings,Mangaluru Andheri West,2023-11-05,Active,233439.16
+ACC000816,CUST00816,Savings,Madurai Salt Lake,2026-02-17,Active,53104.77
+ACC000817,CUST00817,Savings,Noida Commercial Street,2026-04-14,Active,21223.79
+ACC000818,CUST00818,Savings,Siliguri Navrangpura,2026-05-30,Active,66029.88
+ACC000819,CUST00819,Savings,Pune MG Road,2025-10-24,Active,214666.51
+ACC000820,CUST00820,Savings,Coimbatore T Nagar,2026-02-23,Active,149226.15
+ACC000821,CUST00821,Savings,Warangal Indiranagar,2024-09-25,Active,305270.16
+ACC000822,CUST00822,Savings,Vadodara Marine Drive,2026-06-17,Active,187244.07
+ACC000823,CUST00823,Current,Noida Commercial Street,2024-03-15,Active,2458124.45
+ACC000824,CUST00824,Current,Noida Commercial Street,2021-09-13,Active,159534.08
+ACC000825,CUST00825,Savings,Udaipur Hitech City,2022-05-11,Active,61469.15
+ACC000826,CUST00826,Savings,Thiruvananthapuram Connaught Place,2021-07-13,Active,60261.91
+ACC000827,CUST00827,Savings,Ahmedabad SG Highway,2021-11-30,Active,28732.81
+ACC000828,CUST00828,Savings,Hyderabad Koramangala,2025-06-16,Active,55496.97
+ACC000829,CUST00829,Savings,Siliguri Navrangpura,2024-11-19,Active,17650.14
+ACC000830,CUST00830,Savings,Siliguri Navrangpura,2022-03-27,Active,72214.75
+ACC000831,CUST00831,Savings,Kochi Sector 18,2021-12-21,Active,68067.82
+ACC000832,CUST00832,Savings,Chandigarh Edappally,2021-07-05,Active,65594.6
+ACC000833,CUST00833,Savings,Mangaluru Andheri West,2024-01-03,Active,137634.94
+ACC000834,CUST00834,Savings,Chennai Anna Nagar,2021-01-16,Active,15240.24
+ACC000835,CUST00835,Savings,Mysuru Banjara Hills,2025-03-26,Active,24547.79
+ACC000836,CUST00836,Current,Kolkata Park Street,2020-10-23,Active,123853.63
+ACC000837,CUST00837,Savings,Thiruvananthapuram Connaught Place,2024-12-28,Active,60601.57
+ACC000838,CUST00838,Savings,Delhi Civil Lines,2021-10-28,Active,116881.95
+ACC000839,CUST00839,Current,Mysuru Banjara Hills,2021-07-02,Inactive,409191.2
+ACC000840,CUST00840,Current,Lucknow Station Road,2024-11-07,Active,634677.65
+ACC000841,CUST00841,Savings,Kolkata Park Street,2022-11-14,Active,25663.97
+ACC000842,CUST00842,Current,Kanpur Residency Road,2025-08-10,Active,108662.81
+ACC000843,CUST00843,Savings,Mysuru Banjara Hills,2025-04-17,Active,24655.39
+ACC000844,CUST00844,Savings,Kochi Sector 18,2022-01-09,Active,38929.91
+ACC000845,CUST00845,Savings,Noida Commercial Street,2021-10-01,Active,32953.46
+ACC000846,CUST00846,Current,Noida Commercial Street,2022-06-18,Active,45315.37
+ACC000847,CUST00847,Savings,Thiruvananthapuram Connaught Place,2026-02-21,Active,42233.18
+ACC000848,CUST00848,Savings,Kochi Sector 18,2021-07-26,Active,13228.54
+ACC000849,CUST00849,Savings,Bengaluru Jubilee Hills,2022-03-27,Active,20676.45
+ACC000850,CUST00850,Current,Vadodara Marine Drive,2023-12-05,Active,192081.27
+ACC000851,CUST00851,Savings,Thiruvananthapuram Connaught Place,2022-01-20,Active,118843.84
+ACC000852,CUST00852,Savings,Coimbatore T Nagar,2025-06-22,Active,148294.52
+ACC000853,CUST00853,Current,Thiruvananthapuram Connaught Place,2021-10-09,Active,232646.62
+ACC000854,CUST00854,Savings,Warangal Indiranagar,2023-01-15,Active,66870.23
+ACC000855,CUST00855,Savings,Ahmedabad SG Highway,2021-11-09,Active,51594.37
+ACC000856,CUST00856,Current,Mysuru Banjara Hills,2025-11-15,Active,131075.52
+ACC000857,CUST00857,Savings,Thiruvananthapuram Connaught Place,2022-12-12,Active,44837.76
+ACC000858,CUST00858,Savings,Noida Commercial Street,2026-05-26,Active,73875.61
+ACC000859,CUST00859,Savings,Mumbai Main Branch,2022-07-31,Active,153751.86
+ACC000860,CUST00860,Savings,Surat Malviya Nagar,2026-05-02,Active,33439.2
+ACC000861,CUST00861,Savings,Kochi Sector 18,2021-05-15,Active,139621.9
+ACC000862,CUST00862,Savings,Jaipur Koregaon Park,2026-01-25,Active,65596.03
+ACC000863,CUST00863,Savings,Nagpur Tech Park,2026-03-03,Active,123742.08
+ACC000864,CUST00864,Savings,Surat Malviya Nagar,2023-05-15,Active,36811.09
+ACC000865,CUST00865,Current,Kanpur Residency Road,2023-09-29,Active,71353.4
+ACC000866,CUST00866,Savings,Noida Commercial Street,2022-03-17,Inactive,14429.97
+ACC000867,CUST00867,Savings,Kochi Sector 18,2025-12-28,Active,40342.04
+ACC000868,CUST00868,Savings,Pune MG Road,2023-10-03,Active,5668.35
+ACC000869,CUST00869,Savings,Chandigarh Edappally,2023-11-11,Active,29041.24
+ACC000870,CUST00870,Savings,Vadodara Marine Drive,2022-12-28,Active,13272.94
+ACC000871,CUST00871,Savings,Kochi Sector 18,2022-02-24,Active,6316.69
+ACC000872,CUST00872,Savings,Mangaluru Andheri West,2025-05-17,Active,22746.01
+ACC000873,CUST00873,Current,Kanpur Residency Road,2023-06-06,Active,250292.5
+ACC000874,CUST00874,Savings,Lucknow Station Road,2026-03-14,Active,156761.62
+ACC000875,CUST00875,Savings,Mumbai Main Branch,2021-01-25,Active,147235.91
+ACC000876,CUST00876,Savings,Mangaluru Andheri West,2023-04-04,Active,9704.82
+ACC000877,CUST00877,Savings,Kanpur Residency Road,2021-09-05,Active,32955.51
+ACC000878,CUST00878,Current,Kochi Sector 18,2025-01-01,Active,159364.99
+ACC000879,CUST00879,Current,Vadodara Marine Drive,2023-08-21,Active,683773.98
+ACC000880,CUST00880,Savings,Jaipur Koregaon Park,2022-05-08,Active,19345.62
+ACC000881,CUST00881,Savings,Coimbatore T Nagar,2024-01-09,Active,190628.97
+ACC000882,CUST00882,Current,Chandigarh Edappally,2022-06-16,Active,54268.1
+ACC000883,CUST00883,Savings,Mangaluru Andheri West,2025-08-22,Active,23086.51
+ACC000884,CUST00884,Savings,Noida Commercial Street,2021-05-30,Active,71466.01
+ACC000885,CUST00885,Current,Jaipur Koregaon Park,2025-03-14,Active,124278.83
+ACC000886,CUST00886,Savings,Siliguri Navrangpura,2021-07-18,Active,78915.4
+ACC000887,CUST00887,Savings,Lucknow Station Road,2024-09-09,Active,4440.25
+ACC000888,CUST00888,Current,Mysuru Banjara Hills,2023-01-09,Active,51866.03
+ACC000889,CUST00889,Savings,Lucknow Station Road,2020-09-10,Active,95514.63
+ACC000890,CUST00890,Savings,Pune MG Road,2025-01-03,Active,26229.11
+ACC000891,CUST00891,Savings,Lucknow Station Road,2022-05-06,Active,39975.23
+ACC000892,CUST00892,Current,Chandigarh Edappally,2021-08-25,Active,146005.71
+ACC000893,CUST00893,Savings,Nagpur Tech Park,2025-11-19,Active,53900.13
+ACC000894,CUST00894,Savings,Mumbai Main Branch,2026-05-21,Active,81661.21
+ACC000895,CUST00895,Savings,Udaipur Hitech City,2021-05-11,Active,19861.93
+ACC000896,CUST00896,Savings,Pune MG Road,2022-03-01,Active,30186.59
+ACC000897,CUST00897,Savings,Siliguri Navrangpura,2025-03-20,Active,80814.18
+ACC000898,CUST00898,Savings,Madurai Salt Lake,2025-05-19,Active,39253.91
+ACC000899,CUST00899,Savings,Hyderabad Koramangala,2024-09-09,Active,26214.56
+ACC000900,CUST00900,Current,Vadodara Marine Drive,2022-03-04,Active,19886.07
+ACC000901,CUST00901,Savings,Pune MG Road,2026-06-09,Active,203385.14
+ACC000902,CUST00902,Savings,Madurai Salt Lake,2021-05-08,Active,13282.87
+ACC000903,CUST00903,Savings,Mumbai Main Branch,2021-10-16,Active,32572.69
+ACC000904,CUST00904,Savings,Madurai Salt Lake,2023-05-29,Active,60737.69
+ACC000905,CUST00905,Savings,Vadodara Marine Drive,2024-06-14,Active,58313.72
+ACC000906,CUST00906,Savings,Chandigarh Edappally,2026-04-22,Active,57868.32
+ACC000907,CUST00907,Savings,Warangal Indiranagar,2020-07-23,Active,17883.64
+ACC000908,CUST00908,Current,Kanpur Residency Road,2021-02-15,Active,255790.0
+ACC000909,CUST00909,Savings,Udaipur Hitech City,2026-06-27,Active,7576.27
+ACC000910,CUST00910,Savings,Bengaluru Jubilee Hills,2022-08-10,Active,21944.61
+ACC000911,CUST00911,Current,Mangaluru Andheri West,2026-01-08,Active,292958.03
+ACC000912,CUST00912,Current,Kochi Sector 18,2025-01-16,Active,28578.34
+ACC000913,CUST00913,Savings,Vadodara Marine Drive,2023-03-26,Active,160615.41
+ACC000914,CUST00914,Savings,Lucknow Station Road,2023-06-14,Active,76750.45
+ACC000915,CUST00915,Savings,Nagpur Tech Park,2023-06-02,Active,14866.29
+ACC000916,CUST00916,Current,Jaipur Koregaon Park,2022-02-27,Active,101832.79
+ACC000917,CUST00917,Current,Pune MG Road,2026-03-06,Active,66331.33
+ACC000918,CUST00918,Savings,Delhi Civil Lines,2021-06-30,Active,85009.59
+ACC000919,CUST00919,Savings,Chandigarh Edappally,2024-01-11,Active,49808.89
+ACC000920,CUST00920,Current,Kolkata Park Street,2023-10-25,Active,58921.5
+ACC000921,CUST00921,Current,Pune MG Road,2022-08-17,Active,71748.3
+ACC000922,CUST00922,Savings,Hyderabad Koramangala,2023-12-17,Active,79522.29
+ACC000923,CUST00923,Savings,Mysuru Banjara Hills,2021-01-23,Active,678841.39
+ACC000924,CUST00924,Savings,Kanpur Residency Road,2023-07-21,Active,23106.06
+ACC000925,CUST00925,Savings,Bengaluru Jubilee Hills,2021-04-03,Active,126473.19
+ACC000926,CUST00926,Savings,Vadodara Marine Drive,2024-12-11,Active,30378.53
+ACC000927,CUST00927,Savings,Lucknow Station Road,2023-03-17,Active,43867.12
+ACC000928,CUST00928,Savings,Delhi Civil Lines,2024-04-28,Active,44671.19
+ACC000929,CUST00929,Savings,Delhi Civil Lines,2021-02-11,Active,282133.96
+ACC000930,CUST00930,Savings,Vadodara Marine Drive,2020-12-06,Active,170068.23
+ACC000931,CUST00931,Savings,Coimbatore T Nagar,2022-08-21,Active,21142.93
+ACC000932,CUST00932,Current,Madurai Salt Lake,2021-07-20,Active,178077.5
+ACC000933,CUST00933,Savings,Udaipur Hitech City,2023-05-27,Active,137411.49
+ACC000934,CUST00934,Savings,Nagpur Tech Park,2023-06-04,Active,30878.9
+ACC000935,CUST00935,Current,Nagpur Tech Park,2025-06-28,Active,321285.1
+ACC000936,CUST00936,Savings,Mumbai Main Branch,2023-10-05,Active,17337.07
+ACC000937,CUST00937,Current,Udaipur Hitech City,2026-04-10,Inactive,672870.82
+ACC000938,CUST00938,Savings,Kanpur Residency Road,2023-10-17,Active,98638.28
+ACC000939,CUST00939,Savings,Pune MG Road,2020-11-16,Active,36403.3
+ACC000940,CUST00940,Savings,Coimbatore T Nagar,2026-01-21,Active,31939.42
+ACC000941,CUST00941,Savings,Kanpur Residency Road,2025-12-19,Active,110251.27
+ACC000942,CUST00942,Savings,Kochi Sector 18,2024-04-13,Inactive,58641.85
+ACC000943,CUST00943,Savings,Kanpur Residency Road,2021-01-09,Active,75170.4
+ACC000944,CUST00944,Savings,Hyderabad Koramangala,2022-12-29,Active,83963.9
+ACC000945,CUST00945,Savings,Vadodara Marine Drive,2024-03-26,Active,20571.54
+ACC000946,CUST00946,Current,Noida Commercial Street,2021-05-16,Active,397508.22
+ACC000947,CUST00947,Savings,Chandigarh Edappally,2025-12-17,Inactive,2500000.0
+ACC000948,CUST00948,Savings,Warangal Indiranagar,2026-02-27,Active,21913.93
+ACC000949,CUST00949,Savings,Mumbai Main Branch,2023-01-27,Active,123863.63
+ACC000950,CUST00950,Savings,Siliguri Navrangpura,2026-01-31,Active,16824.13
+ACC000951,CUST00951,Savings,Noida Commercial Street,2022-02-10,Active,30363.62
+ACC000952,CUST00952,Current,Ahmedabad SG Highway,2021-05-22,Active,133701.94
+ACC000953,CUST00953,Current,Mangaluru Andheri West,2025-02-24,Active,199889.89
+ACC000954,CUST00954,Savings,Delhi Civil Lines,2023-07-31,Active,72217.21
+ACC000955,CUST00955,Savings,Hyderabad Koramangala,2023-08-27,Active,44931.28
+ACC000956,CUST00956,Current,Mysuru Banjara Hills,2023-12-05,Active,63310.79
+ACC000957,CUST00957,Savings,Noida Commercial Street,2025-09-17,Active,8321.05
+ACC000958,CUST00958,Current,Kanpur Residency Road,2023-08-26,Active,575420.47
+ACC000959,CUST00959,Current,Kolkata Park Street,2023-06-16,Blocked,367950.0
+ACC000960,CUST00960,Current,Jaipur Koregaon Park,2022-05-25,Active,10149.54
+ACC000961,CUST00961,Savings,Chandigarh Edappally,2026-06-22,Active,15446.62
+ACC000962,CUST00962,Savings,Madurai Salt Lake,2024-12-08,Active,80386.52
+ACC000963,CUST00963,Current,Bengaluru Jubilee Hills,2023-10-29,Active,187701.69
+ACC000964,CUST00964,Current,Chennai Anna Nagar,2023-07-10,Blocked,48446.1
+ACC000965,CUST00965,Savings,Delhi Civil Lines,2026-01-06,Active,348688.93
+ACC000966,CUST00966,Savings,Siliguri Navrangpura,2020-09-22,Active,135981.08
+ACC000967,CUST00967,Savings,Surat Malviya Nagar,2021-01-16,Active,273806.27
+ACC000968,CUST00968,Savings,Kanpur Residency Road,2026-05-09,Active,46768.33
+ACC000969,CUST00969,Savings,Hyderabad Koramangala,2022-06-14,Active,59651.74
+ACC000970,CUST00970,Current,Vadodara Marine Drive,2025-11-24,Active,27086.42
+ACC000971,CUST00971,Savings,Siliguri Navrangpura,2022-01-13,Active,84399.11
+ACC000972,CUST00972,Savings,Chennai Anna Nagar,2020-07-16,Active,24459.04
+ACC000973,CUST00973,Savings,Mangaluru Andheri West,2023-03-07,Active,60435.75
+ACC000974,CUST00974,Savings,Kochi Sector 18,2021-10-24,Active,94096.17
+ACC000975,CUST00975,Savings,Warangal Indiranagar,2021-04-03,Active,26119.67
+ACC000976,CUST00976,Savings,Nagpur Tech Park,2022-10-23,Active,446688.22
+ACC000977,CUST00977,Savings,Kanpur Residency Road,2024-09-14,Active,301658.37
+ACC000978,CUST00978,Savings,Vadodara Marine Drive,2025-02-19,Active,33364.54
+ACC000979,CUST00979,Current,Mumbai Main Branch,2020-12-04,Active,131204.38
+ACC000980,CUST00980,Current,Hyderabad Koramangala,2020-04-18,Inactive,99264.34
+ACC000981,CUST00981,Current,Thiruvananthapuram Connaught Place,2020-12-15,Active,2132948.4
+ACC000982,CUST00982,Current,Thiruvananthapuram Connaught Place,2026-05-12,Active,230699.45
+ACC000983,CUST00983,Savings,Siliguri Navrangpura,2023-10-31,Active,8687.62
+ACC000984,CUST00984,Current,Chandigarh Edappally,2025-05-21,Active,218137.02
+ACC000985,CUST00985,Savings,Siliguri Navrangpura,2022-04-08,Active,20766.26
+ACC000986,CUST00986,Current,Vadodara Marine Drive,2024-02-16,Active,54369.6
+ACC000987,CUST00987,Savings,Jaipur Koregaon Park,2022-06-27,Active,22984.42
+ACC000988,CUST00988,Savings,Mysuru Banjara Hills,2023-11-26,Active,42990.43
+ACC000989,CUST00989,Savings,Surat Malviya Nagar,2023-02-05,Active,39756.42
+ACC000990,CUST00990,Savings,Kochi Sector 18,2025-11-10,Active,16636.69
+ACC000991,CUST00991,Current,Chennai Anna Nagar,2026-06-24,Active,643476.74
+ACC000992,CUST00992,Savings,Lucknow Station Road,2025-05-12,Active,60740.42
+ACC000993,CUST00993,Savings,Chandigarh Edappally,2024-08-20,Active,79953.21
+ACC000994,CUST00994,Savings,Surat Malviya Nagar,2025-07-22,Active,36378.77
+ACC000995,CUST00995,Savings,Chandigarh Edappally,2026-06-28,Active,164877.38
+ACC000996,CUST00996,Savings,Nagpur Tech Park,2024-01-08,Active,17534.57
+ACC000997,CUST00997,Savings,Kochi Sector 18,2026-04-28,Active,49457.54
+ACC000998,CUST00998,Savings,Kochi Sector 18,2022-12-01,Active,49180.14
+ACC000999,CUST00999,Savings,Pune MG Road,2026-05-30,Active,720541.44
+ACC001000,CUST01000,Savings,Mumbai Main Branch,2023-05-14,Active,209368.9
+ACC001001,CUST01001,Savings,Thiruvananthapuram Connaught Place,2024-11-30,Active,12673.45
+ACC001002,CUST01002,Savings,Kanpur Residency Road,2022-05-24,Active,161144.39
+ACC001003,CUST01003,Savings,Mumbai Main Branch,2022-12-01,Active,76905.5
+ACC001004,CUST01004,Savings,Chennai Anna Nagar,2024-01-28,Active,44195.52
+ACC001005,CUST01005,Savings,Kolkata Park Street,2023-09-12,Active,37363.6
+ACC001006,CUST01006,Savings,Noida Commercial Street,2023-06-11,Inactive,22502.18
+ACC001007,CUST01007,Current,Madurai Salt Lake,2023-08-17,Active,42454.31
+ACC001008,CUST01008,Savings,Kolkata Park Street,2025-04-12,Active,25705.3
+ACC001009,CUST01009,Current,Lucknow Station Road,2022-08-18,Active,482139.77
+ACC001010,CUST01010,Current,Mumbai Main Branch,2023-08-13,Active,33087.17
+ACC001011,CUST01011,Savings,Kochi Sector 18,2026-06-28,Active,40463.22
+ACC001012,CUST01012,Savings,Mysuru Banjara Hills,2022-02-23,Active,36475.94
+ACC001013,CUST01013,Current,Bengaluru Jubilee Hills,2025-05-15,Active,431032.28
+ACC001014,CUST01014,Savings,Surat Malviya Nagar,2025-11-05,Blocked,36116.95
+ACC001015,CUST01015,Savings,Thiruvananthapuram Connaught Place,2025-12-14,Active,146387.45
+ACC001016,CUST01016,Savings,Kochi Sector 18,2025-11-15,Active,22007.81
+ACC001017,CUST01017,Savings,Chandigarh Edappally,2021-07-20,Active,140356.16
+ACC001018,CUST01018,Savings,Madurai Salt Lake,2026-06-25,Active,30430.17
+ACC001019,CUST01019,Savings,Lucknow Station Road,2021-11-08,Active,138023.82
+ACC001020,CUST01020,Savings,Mumbai Main Branch,2024-03-29,Active,84624.49
+ACC001021,CUST01021,Savings,Mumbai Main Branch,2023-08-22,Active,38427.21
+ACC001022,CUST01022,Savings,Bengaluru Jubilee Hills,2021-11-15,Active,61785.02
+ACC001023,CUST01023,Savings,Surat Malviya Nagar,2020-05-06,Active,23275.09
+ACC001024,CUST01024,Current,Coimbatore T Nagar,2022-11-11,Active,233620.35
+ACC001025,CUST01025,Savings,Kochi Sector 18,2023-04-19,Active,37747.3
+ACC001026,CUST01026,Current,Noida Commercial Street,2025-10-01,Active,357145.08
+ACC001027,CUST01027,Savings,Noida Commercial Street,2021-05-31,Active,19231.48
+ACC001028,CUST01028,Current,Kanpur Residency Road,2021-01-29,Active,856470.6
+ACC001029,CUST01029,Savings,Chennai Anna Nagar,2023-10-15,Active,44699.24
+ACC001030,CUST01030,Savings,Siliguri Navrangpura,2022-01-05,Active,26479.77
+ACC001031,CUST01031,Savings,Mysuru Banjara Hills,2024-12-11,Active,40948.38
+ACC001032,CUST01032,Savings,Kochi Sector 18,2020-06-11,Active,743519.59
+ACC001033,CUST01033,Savings,Vadodara Marine Drive,2022-01-15,Active,35153.13
+ACC001034,CUST01034,Savings,Udaipur Hitech City,2021-11-01,Active,89523.4
+ACC001035,CUST01035,Savings,Coimbatore T Nagar,2026-06-14,Active,73397.19
+ACC001036,CUST01036,Savings,Jaipur Koregaon Park,2025-09-24,Active,42741.38
+ACC001037,CUST01037,Savings,Kolkata Park Street,2023-07-26,Active,117285.02
+ACC001038,CUST01038,Savings,Bengaluru Jubilee Hills,2022-11-27,Active,38261.96
+ACC001039,CUST01039,Savings,Chennai Anna Nagar,2021-03-12,Active,42697.39
+ACC001040,CUST01040,Savings,Kochi Sector 18,2022-02-05,Inactive,32835.75
+ACC001041,CUST01041,Savings,Kochi Sector 18,2023-01-29,Active,20196.18
+ACC001042,CUST01042,Current,Madurai Salt Lake,2020-08-14,Active,52012.74
+ACC001043,CUST01043,Savings,Nagpur Tech Park,2025-08-31,Active,122648.06
+ACC001044,CUST01044,Savings,Ahmedabad SG Highway,2023-02-26,Active,40097.74
+ACC001045,CUST01045,Current,Warangal Indiranagar,2025-01-29,Active,158623.78
+ACC001046,CUST01046,Savings,Thiruvananthapuram Connaught Place,2024-07-06,Active,61260.42
+ACC001047,CUST01047,Savings,Mysuru Banjara Hills,2024-09-21,Active,75814.16
+ACC001048,CUST01048,Savings,Udaipur Hitech City,2026-02-11,Active,15399.99
+ACC001049,CUST01049,Savings,Jaipur Koregaon Park,2023-08-29,Active,93111.48
+ACC001050,CUST01050,Current,Bengaluru Jubilee Hills,2025-03-11,Active,625242.08
+ACC001051,CUST01051,Savings,Udaipur Hitech City,2021-08-02,Active,84416.16
+ACC001052,CUST01052,Savings,Chennai Anna Nagar,2025-09-30,Active,46438.28
+ACC001053,CUST01053,Savings,Chandigarh Edappally,2025-05-31,Active,8552.97
+ACC001054,CUST01054,Savings,Siliguri Navrangpura,2023-08-23,Active,234147.15
+ACC001055,CUST01055,Savings,Coimbatore T Nagar,2025-02-26,Active,118837.65
+ACC001056,CUST01056,Savings,Siliguri Navrangpura,2025-01-20,Inactive,16464.36
+ACC001057,CUST01057,Current,Delhi Civil Lines,2023-09-28,Active,553684.42
+ACC001058,CUST01058,Savings,Udaipur Hitech City,2026-05-31,Inactive,375774.63
+ACC001059,CUST01059,Current,Lucknow Station Road,2025-03-16,Active,393991.47
+ACC001060,CUST01060,Savings,Lucknow Station Road,2026-05-25,Inactive,229309.08
+ACC001061,CUST01061,Savings,Udaipur Hitech City,2021-07-31,Active,31515.38
+ACC001062,CUST01062,Savings,Ahmedabad SG Highway,2022-03-14,Active,14704.57
+ACC001063,CUST01063,Current,Coimbatore T Nagar,2021-04-12,Active,112706.63
+ACC001064,CUST01064,Current,Madurai Salt Lake,2022-01-04,Active,468958.9
+ACC001065,CUST01065,Savings,Madurai Salt Lake,2021-06-30,Active,57530.69
+ACC001066,CUST01066,Current,Mangaluru Andheri West,2022-05-13,Active,181674.22
+ACC001067,CUST01067,Savings,Kolkata Park Street,2022-05-04,Active,16023.03
+ACC001068,CUST01068,Current,Vadodara Marine Drive,2026-02-20,Active,83098.61
+ACC001069,CUST01069,Savings,Chandigarh Edappally,2024-01-04,Active,71883.39
+ACC001070,CUST01070,Savings,Lucknow Station Road,2021-03-26,Inactive,53037.05
+ACC001071,CUST01071,Current,Kochi Sector 18,2024-01-26,Active,144652.77
+ACC001072,CUST01072,Savings,Hyderabad Koramangala,2023-05-29,Active,42691.74
+ACC001073,CUST01073,Savings,Delhi Civil Lines,2026-06-11,Active,7273.85
+ACC001074,CUST01074,Savings,Jaipur Koregaon Park,2022-10-04,Active,102191.8
+ACC001075,CUST01075,Current,Siliguri Navrangpura,2020-11-04,Active,214986.3
+ACC001076,CUST01076,Savings,Vadodara Marine Drive,2023-03-14,Active,43440.39
+ACC001077,CUST01077,Savings,Kanpur Residency Road,2020-08-13,Active,24456.76
+ACC001078,CUST01078,Savings,Chennai Anna Nagar,2021-11-23,Active,28156.5
+ACC001079,CUST01079,Savings,Warangal Indiranagar,2022-01-28,Active,49432.91
+ACC001080,CUST01080,Savings,Ahmedabad SG Highway,2024-08-12,Active,44963.77
+ACC001081,CUST01081,Current,Warangal Indiranagar,2026-06-16,Active,69509.32
+ACC001082,CUST01082,Current,Mysuru Banjara Hills,2025-09-30,Active,676226.39
+ACC001083,CUST01083,Savings,Coimbatore T Nagar,2023-11-01,Active,37397.9
+ACC001084,CUST01084,Savings,Mysuru Banjara Hills,2021-03-21,Active,78187.75
+ACC001085,CUST01085,Savings,Siliguri Navrangpura,2024-01-19,Active,105286.82
+ACC001086,CUST01086,Savings,Madurai Salt Lake,2022-07-01,Active,32524.93
+ACC001087,CUST01087,Current,Udaipur Hitech City,2020-06-21,Active,187883.49
+ACC001088,CUST01088,Savings,Vadodara Marine Drive,2026-03-05,Active,38961.03
+ACC001089,CUST01089,Savings,Pune MG Road,2026-05-19,Active,26963.67
+ACC001090,CUST01090,Savings,Lucknow Station Road,2023-06-19,Active,31901.39
+ACC001091,CUST01091,Savings,Madurai Salt Lake,2022-01-18,Active,135145.74
+ACC001092,CUST01092,Savings,Surat Malviya Nagar,2022-05-23,Active,6987.64
+ACC001093,CUST01093,Savings,Jaipur Koregaon Park,2025-01-30,Active,33199.07
+ACC001094,CUST01094,Savings,Nagpur Tech Park,2026-04-08,Active,30700.66
+ACC001095,CUST01095,Savings,Siliguri Navrangpura,2022-05-05,Active,81588.98
+ACC001096,CUST01096,Savings,Surat Malviya Nagar,2024-07-24,Active,39412.64
+ACC001097,CUST01097,Current,Noida Commercial Street,2021-02-05,Active,96245.18
+ACC001098,CUST01098,Savings,Chennai Anna Nagar,2021-07-06,Active,68462.72
+ACC001099,CUST01099,Savings,Coimbatore T Nagar,2023-02-28,Active,294610.18
+ACC001100,CUST01100,Savings,Udaipur Hitech City,2026-05-17,Active,50154.06
+ACC001101,CUST01101,Savings,Thiruvananthapuram Connaught Place,2026-06-11,Active,20752.87
+ACC001102,CUST01102,Savings,Bengaluru Jubilee Hills,2023-10-31,Active,8567.43
+ACC001103,CUST01103,Current,Udaipur Hitech City,2023-08-31,Active,99901.13
+ACC001104,CUST01104,Savings,Chandigarh Edappally,2020-09-16,Active,67420.27
+ACC001105,CUST01105,Savings,Chennai Anna Nagar,2021-08-24,Active,24568.74
+ACC001106,CUST01106,Current,Kolkata Park Street,2021-04-14,Active,93335.03
+ACC001107,CUST01107,Savings,Coimbatore T Nagar,2025-12-14,Active,9599.99
+ACC001108,CUST01108,Savings,Kolkata Park Street,2020-12-11,Active,69492.52
+ACC001109,CUST01109,Savings,Mysuru Banjara Hills,2023-05-09,Active,55649.48
+ACC001110,CUST01110,Current,Udaipur Hitech City,2022-12-08,Active,206792.74
+ACC001111,CUST01111,Savings,Thiruvananthapuram Connaught Place,2026-06-02,Active,25933.48
+ACC001112,CUST01112,Savings,Madurai Salt Lake,2022-09-03,Active,19718.25
+ACC001113,CUST01113,Current,Nagpur Tech Park,2021-10-26,Active,344011.01
+ACC001114,CUST01114,Savings,Noida Commercial Street,2021-08-21,Active,62257.34
+ACC001115,CUST01115,Current,Coimbatore T Nagar,2022-06-28,Active,310927.66
+ACC001116,CUST01116,Current,Madurai Salt Lake,2025-12-16,Active,149630.19
+ACC001117,CUST01117,Savings,Ahmedabad SG Highway,2021-07-28,Active,104394.31
+ACC001118,CUST01118,Savings,Lucknow Station Road,2022-03-09,Active,56998.84
+ACC001119,CUST01119,Current,Surat Malviya Nagar,2022-06-10,Active,54951.86
+ACC001120,CUST01120,Savings,Coimbatore T Nagar,2025-03-14,Active,31592.18
+ACC001121,CUST01121,Current,Kanpur Residency Road,2026-06-21,Active,127529.04
+ACC001122,CUST01122,Savings,Mysuru Banjara Hills,2022-07-21,Active,56525.38
+ACC001123,CUST01123,Savings,Nagpur Tech Park,2021-12-12,Active,17379.51
+ACC001124,CUST01124,Savings,Noida Commercial Street,2024-11-24,Active,26959.59
+ACC001125,CUST01125,Savings,Surat Malviya Nagar,2026-04-16,Active,97340.23
+ACC001126,CUST01126,Savings,Vadodara Marine Drive,2024-01-12,Inactive,57488.64
+ACC001127,CUST01127,Savings,Vadodara Marine Drive,2020-12-17,Active,71563.99
+ACC001128,CUST01128,Savings,Nagpur Tech Park,2024-01-19,Blocked,96654.35
+ACC001129,CUST01129,Savings,Mumbai Main Branch,2022-07-12,Active,11765.0
+ACC001130,CUST01130,Savings,Madurai Salt Lake,2020-07-12,Active,159171.39
+ACC001131,CUST01131,Savings,Noida Commercial Street,2023-01-14,Active,44670.33
+ACC001132,CUST01132,Current,Thiruvananthapuram Connaught Place,2022-02-10,Active,587680.74
+ACC001133,CUST01133,Savings,Udaipur Hitech City,2022-08-16,Active,9541.02
+ACC001134,CUST01134,Savings,Hyderabad Koramangala,2026-04-10,Active,58084.16
+ACC001135,CUST01135,Savings,Ahmedabad SG Highway,2021-08-06,Active,58165.52
+ACC001136,CUST01136,Savings,Chennai Anna Nagar,2021-11-17,Active,39476.29
+ACC001137,CUST01137,Savings,Lucknow Station Road,2026-03-21,Blocked,15290.65
+ACC001138,CUST01138,Savings,Delhi Civil Lines,2024-11-15,Active,61695.11
+ACC001139,CUST01139,Current,Mangaluru Andheri West,2025-01-27,Active,292250.38
+ACC001140,CUST01140,Current,Mangaluru Andheri West,2022-12-30,Inactive,49932.11
+ACC001141,CUST01141,Savings,Udaipur Hitech City,2024-05-27,Active,21394.31
+ACC001142,CUST01142,Current,Jaipur Koregaon Park,2022-08-10,Active,70743.29
+ACC001143,CUST01143,Savings,Kanpur Residency Road,2023-10-18,Active,20922.59
+ACC001144,CUST01144,Savings,Kochi Sector 18,2025-08-02,Active,82728.64
+ACC001145,CUST01145,Savings,Coimbatore T Nagar,2024-02-25,Active,98420.58
+ACC001146,CUST01146,Savings,Kochi Sector 18,2024-01-01,Active,102336.6
+ACC001147,CUST01147,Savings,Bengaluru Jubilee Hills,2022-08-20,Active,19788.57
+ACC001148,CUST01148,Savings,Lucknow Station Road,2024-08-03,Active,17525.3
+ACC001149,CUST01149,Savings,Chandigarh Edappally,2022-01-31,Active,39623.84
+ACC001150,CUST01150,Savings,Kolkata Park Street,2023-02-24,Active,372005.6
+ACC001151,CUST01151,Savings,Kochi Sector 18,2021-11-27,Active,57129.54
+ACC001152,CUST01152,Savings,Thiruvananthapuram Connaught Place,2025-01-16,Active,47895.92
+ACC001153,CUST01153,Savings,Kanpur Residency Road,2021-10-21,Active,115968.26
+ACC001154,CUST01154,Savings,Chennai Anna Nagar,2026-06-28,Active,12124.88
+ACC001155,CUST01155,Savings,Coimbatore T Nagar,2025-02-22,Active,80975.69
+ACC001156,CUST01156,Current,Jaipur Koregaon Park,2021-05-18,Active,144261.61
+ACC001157,CUST01157,Savings,Delhi Civil Lines,2022-11-19,Active,225026.4
+ACC001158,CUST01158,Current,Siliguri Navrangpura,2020-05-08,Active,160199.0
+ACC001159,CUST01159,Savings,Madurai Salt Lake,2021-03-06,Active,186754.73
+ACC001160,CUST01160,Savings,Siliguri Navrangpura,2021-06-29,Active,73665.05
+ACC001161,CUST01161,Savings,Noida Commercial Street,2024-03-03,Active,47544.04
+ACC001162,CUST01162,Current,Mysuru Banjara Hills,2024-07-27,Blocked,963444.49
+ACC001163,CUST01163,Savings,Chennai Anna Nagar,2026-05-02,Active,28721.16
+ACC001164,CUST01164,Savings,Lucknow Station Road,2024-05-01,Active,106888.66
+ACC001165,CUST01165,Current,Surat Malviya Nagar,2025-06-01,Active,157706.29
+ACC001166,CUST01166,Savings,Thiruvananthapuram Connaught Place,2022-04-18,Active,110395.47
+ACC001167,CUST01167,Savings,Pune MG Road,2022-12-17,Active,37019.04
+ACC001168,CUST01168,Savings,Udaipur Hitech City,2023-12-15,Active,61674.49
+ACC001169,CUST01169,Savings,Kanpur Residency Road,2021-03-08,Active,72355.8
+ACC001170,CUST01170,Savings,Thiruvananthapuram Connaught Place,2023-06-21,Active,112898.48
+ACC001171,CUST01171,Savings,Pune MG Road,2023-04-04,Active,75774.0
+ACC001172,CUST01172,Current,Nagpur Tech Park,2020-11-14,Active,687204.59
+ACC001173,CUST01173,Current,Lucknow Station Road,2026-01-05,Active,60635.84
+ACC001174,CUST01174,Savings,Pune MG Road,2020-07-15,Active,41381.27
+ACC001175,CUST01175,Savings,Kolkata Park Street,2020-08-11,Active,12488.02
+ACC001176,CUST01176,Current,Mysuru Banjara Hills,2026-06-22,Active,237039.53
+ACC001177,CUST01177,Savings,Madurai Salt Lake,2023-03-23,Active,53875.57
+ACC001178,CUST01178,Savings,Chandigarh Edappally,2020-07-11,Inactive,35166.8
+ACC001179,CUST01179,Current,Vadodara Marine Drive,2023-12-30,Active,218187.44
+ACC001180,CUST01180,Savings,Jaipur Koregaon Park,2021-07-29,Active,9837.12
+ACC001181,CUST01181,Savings,Noida Commercial Street,2023-07-06,Active,174172.01
+ACC001182,CUST01182,Savings,Kolkata Park Street,2021-10-24,Active,288976.39
+ACC001183,CUST01183,Current,Coimbatore T Nagar,2025-03-21,Active,73622.84
+ACC001184,CUST01184,Current,Kanpur Residency Road,2026-06-02,Active,138285.1
+ACC001185,CUST01185,Savings,Mysuru Banjara Hills,2021-02-04,Active,35987.71
+ACC001186,CUST01186,Savings,Chennai Anna Nagar,2026-05-03,Active,55236.03
+ACC001187,CUST01187,Savings,Lucknow Station Road,2020-09-17,Active,84997.01
+ACC001188,CUST01188,Savings,Udaipur Hitech City,2026-06-21,Inactive,19899.73
+ACC001189,CUST01189,Savings,Hyderabad Koramangala,2024-04-11,Active,37737.23
+ACC001190,CUST01190,Savings,Kolkata Park Street,2026-05-31,Active,30160.28
+ACC001191,CUST01191,Savings,Madurai Salt Lake,2021-05-24,Active,22757.86
+ACC001192,CUST01192,Current,Kochi Sector 18,2021-07-23,Active,113336.97
+ACC001193,CUST01193,Savings,Kochi Sector 18,2021-06-07,Active,9976.13
+ACC001194,CUST01194,Current,Coimbatore T Nagar,2022-07-01,Active,694569.36
+ACC001195,CUST01195,Current,Nagpur Tech Park,2024-08-05,Active,36874.55
+ACC001196,CUST01196,Savings,Jaipur Koregaon Park,2023-09-02,Active,22509.26
+ACC001197,CUST01197,Savings,Lucknow Station Road,2021-05-06,Active,28243.23
+ACC001198,CUST01198,Savings,Surat Malviya Nagar,2026-06-08,Active,34471.31
+ACC001199,CUST01199,Savings,Kochi Sector 18,2026-06-17,Active,51794.45
+ACC001200,CUST01200,Savings,Thiruvananthapuram Connaught Place,2025-07-17,Blocked,57330.18
+ACC001201,CUST01201,Savings,Chandigarh Edappally,2026-02-26,Active,24980.67
+ACC001202,CUST01202,Savings,Thiruvananthapuram Connaught Place,2026-05-24,Active,20878.27
+ACC001203,CUST01203,Savings,Kolkata Park Street,2025-07-21,Active,8250.3
+ACC001204,CUST01204,Savings,Mumbai Main Branch,2026-06-23,Active,289349.77
+ACC001205,CUST01205,Savings,Mysuru Banjara Hills,2021-04-27,Active,28199.39
+ACC001206,CUST01206,Current,Jaipur Koregaon Park,2025-01-03,Active,32123.44
+ACC001207,CUST01207,Current,Kolkata Park Street,2026-04-18,Active,1022079.57
+ACC001208,CUST01208,Current,Nagpur Tech Park,2023-04-11,Active,730778.46
+ACC001209,CUST01209,Savings,Udaipur Hitech City,2023-12-12,Active,43717.32
+ACC001210,CUST01210,Savings,Thiruvananthapuram Connaught Place,2020-09-01,Active,95639.66
+ACC001211,CUST01211,Savings,Delhi Civil Lines,2025-06-25,Active,27459.05
+ACC001212,CUST01212,Savings,Thiruvananthapuram Connaught Place,2023-08-25,Active,61856.36
+ACC001213,CUST01213,Current,Ahmedabad SG Highway,2024-09-18,Active,250554.59
+ACC001214,CUST01214,Savings,Surat Malviya Nagar,2025-09-12,Active,7969.44
+ACC001215,CUST01215,Savings,Surat Malviya Nagar,2026-05-14,Active,198268.65
+ACC001216,CUST01216,Savings,Surat Malviya Nagar,2022-03-25,Active,93170.42
+ACC001217,CUST01217,Savings,Kochi Sector 18,2024-02-10,Active,518789.09
+ACC001218,CUST01218,Current,Coimbatore T Nagar,2021-07-31,Active,166599.35
+ACC001219,CUST01219,Savings,Chandigarh Edappally,2023-10-02,Active,23208.15
+ACC001220,CUST01220,Current,Hyderabad Koramangala,2025-09-12,Active,117491.5
+ACC001221,CUST01221,Savings,Lucknow Station Road,2022-04-08,Active,199638.75
+ACC001222,CUST01222,Savings,Siliguri Navrangpura,2025-10-23,Active,14094.25
+ACC001223,CUST01223,Savings,Mysuru Banjara Hills,2020-07-10,Active,36349.1
+ACC001224,CUST01224,Current,Thiruvananthapuram Connaught Place,2020-03-27,Active,268833.48
+ACC001225,CUST01225,Savings,Noida Commercial Street,2023-12-17,Inactive,29044.2
+ACC001226,CUST01226,Savings,Kanpur Residency Road,2026-05-24,Active,13210.03
+ACC001227,CUST01227,Savings,Kolkata Park Street,2025-07-31,Active,234192.73
+ACC001228,CUST01228,Current,Mysuru Banjara Hills,2022-02-22,Active,85157.96
+ACC001229,CUST01229,Current,Jaipur Koregaon Park,2020-07-24,Active,105077.9
+ACC001230,CUST01230,Current,Kolkata Park Street,2024-06-10,Inactive,293801.48
+ACC001231,CUST01231,Savings,Jaipur Koregaon Park,2023-09-19,Active,41461.74
+ACC001232,CUST01232,Savings,Lucknow Station Road,2026-06-23,Active,148292.66
+ACC001233,CUST01233,Savings,Coimbatore T Nagar,2025-11-18,Active,71929.93
+ACC001234,CUST01234,Savings,Kochi Sector 18,2023-12-09,Active,46757.67
+ACC001235,CUST01235,Savings,Delhi Civil Lines,2026-05-06,Active,11250.87
+ACC001236,CUST01236,Current,Kochi Sector 18,2024-11-29,Active,269185.12
+ACC001237,CUST01237,Savings,Pune MG Road,2026-05-16,Active,295840.16
+ACC001238,CUST01238,Savings,Siliguri Navrangpura,2025-07-13,Inactive,21808.12
+ACC001239,CUST01239,Savings,Pune MG Road,2021-11-13,Active,213474.99
+ACC001240,CUST01240,Savings,Kanpur Residency Road,2026-05-31,Blocked,26792.61
+ACC001241,CUST01241,Savings,Udaipur Hitech City,2021-07-19,Active,188318.6
+ACC001242,CUST01242,Current,Kolkata Park Street,2025-05-07,Active,180186.25
+ACC001243,CUST01243,Savings,Delhi Civil Lines,2025-11-16,Active,33354.66
+ACC001244,CUST01244,Savings,Mumbai Main Branch,2025-11-19,Active,101122.38
+ACC001245,CUST01245,Savings,Delhi Civil Lines,2025-08-05,Active,97618.66
+ACC001246,CUST01246,Current,Hyderabad Koramangala,2023-12-10,Active,140495.67
+ACC001247,CUST01247,Savings,Hyderabad Koramangala,2021-05-27,Active,33986.24
+ACC001248,CUST01248,Savings,Kochi Sector 18,2023-12-18,Active,26265.17
+ACC001249,CUST01249,Savings,Surat Malviya Nagar,2024-04-27,Active,28184.5
+ACC001250,CUST01250,Savings,Bengaluru Jubilee Hills,2025-08-28,Active,151834.55
+ACC001251,CUST01251,Savings,Udaipur Hitech City,2025-03-16,Active,15735.56
+ACC001252,CUST01252,Current,Thiruvananthapuram Connaught Place,2026-03-27,Active,325089.99
+ACC001253,CUST01253,Current,Jaipur Koregaon Park,2023-10-28,Active,164848.03
+ACC001254,CUST01254,Savings,Surat Malviya Nagar,2022-06-09,Active,147818.07
+ACC001255,CUST01255,Savings,Siliguri Navrangpura,2021-08-30,Active,32924.63
+ACC001256,CUST01256,Savings,Mumbai Main Branch,2026-06-02,Active,17292.13
+ACC001257,CUST01257,Savings,Delhi Civil Lines,2023-04-12,Active,25998.46
+ACC001258,CUST01258,Current,Chandigarh Edappally,2023-02-15,Active,224380.61
+ACC001259,CUST01259,Savings,Coimbatore T Nagar,2021-02-16,Active,10650.79
+ACC001260,CUST01260,Savings,Thiruvananthapuram Connaught Place,2023-12-24,Active,47333.77
+ACC001261,CUST01261,Current,Madurai Salt Lake,2023-09-27,Blocked,260160.28
+ACC001262,CUST01262,Current,Noida Commercial Street,2024-08-31,Active,219730.21
+ACC001263,CUST01263,Savings,Mangaluru Andheri West,2023-09-14,Active,13107.26
+ACC001264,CUST01264,Savings,Ahmedabad SG Highway,2022-01-05,Active,30904.37
+ACC001265,CUST01265,Current,Nagpur Tech Park,2023-08-01,Active,334905.06
+ACC001266,CUST01266,Current,Lucknow Station Road,2026-02-22,Active,310604.98
+ACC001267,CUST01267,Savings,Delhi Civil Lines,2026-06-19,Active,28705.24
+ACC001268,CUST01268,Savings,Mysuru Banjara Hills,2020-02-19,Active,55684.73
+ACC001269,CUST01269,Savings,Delhi Civil Lines,2025-02-13,Active,13862.74
+ACC001270,CUST01270,Savings,Chandigarh Edappally,2022-10-10,Active,50907.88
+ACC001271,CUST01271,Savings,Vadodara Marine Drive,2025-08-22,Active,22490.03
+ACC001272,CUST01272,Savings,Mysuru Banjara Hills,2022-04-07,Active,16111.21
+ACC001273,CUST01273,Savings,Siliguri Navrangpura,2026-06-26,Active,13418.97
+ACC001274,CUST01274,Savings,Kochi Sector 18,2021-08-10,Active,63623.64
+ACC001275,CUST01275,Savings,Udaipur Hitech City,2020-06-03,Active,420044.04
+ACC001276,CUST01276,Savings,Surat Malviya Nagar,2020-04-19,Active,22311.73
+ACC001277,CUST01277,Savings,Coimbatore T Nagar,2020-08-09,Active,44093.9
+ACC001278,CUST01278,Savings,Hyderabad Koramangala,2022-03-10,Active,17291.53
+ACC001279,CUST01279,Savings,Ahmedabad SG Highway,2025-01-22,Active,60485.12
+ACC001280,CUST01280,Savings,Ahmedabad SG Highway,2021-05-31,Active,93667.5
+ACC001281,CUST01281,Current,Mysuru Banjara Hills,2025-01-01,Active,1167808.25
+ACC001282,CUST01282,Savings,Siliguri Navrangpura,2023-06-06,Active,31309.22
+ACC001283,CUST01283,Savings,Kochi Sector 18,2020-10-20,Active,184972.99
+ACC001284,CUST01284,Current,Kanpur Residency Road,2022-03-31,Active,212814.09
+ACC001285,CUST01285,Savings,Mangaluru Andheri West,2024-10-05,Active,37961.08
+ACC001286,CUST01286,Savings,Delhi Civil Lines,2021-06-27,Active,180303.1
+ACC001287,CUST01287,Savings,Noida Commercial Street,2020-11-10,Active,10621.56
+ACC001288,CUST01288,Savings,Chennai Anna Nagar,2026-06-16,Active,69275.58
+ACC001289,CUST01289,Savings,Nagpur Tech Park,2025-06-30,Active,28541.16
+ACC001290,CUST01290,Current,Coimbatore T Nagar,2022-02-11,Active,144414.03
+ACC001291,CUST01291,Savings,Delhi Civil Lines,2024-01-23,Active,20659.18
+ACC001292,CUST01292,Savings,Mumbai Main Branch,2025-12-20,Active,111691.42
+ACC001293,CUST01293,Current,Jaipur Koregaon Park,2024-08-21,Active,498340.73
+ACC001294,CUST01294,Current,Noida Commercial Street,2025-10-11,Active,303601.95
+ACC001295,CUST01295,Savings,Kochi Sector 18,2021-07-08,Active,56419.9
+ACC001296,CUST01296,Current,Kolkata Park Street,2022-09-30,Active,62383.68
+ACC001297,CUST01297,Savings,Hyderabad Koramangala,2022-11-24,Active,53186.95
+ACC001298,CUST01298,Savings,Kanpur Residency Road,2021-01-17,Active,77126.41
+ACC001299,CUST01299,Savings,Chandigarh Edappally,2024-11-19,Active,96276.28
+ACC001300,CUST01300,Savings,Jaipur Koregaon Park,2025-01-21,Active,136393.0
+ACC001301,CUST01301,Savings,Kanpur Residency Road,2020-08-04,Active,251319.41
+ACC001302,CUST01302,Savings,Surat Malviya Nagar,2024-01-20,Active,49905.9
+ACC001303,CUST01303,Savings,Kanpur Residency Road,2021-08-03,Active,30850.29
+ACC001304,CUST01304,Current,Noida Commercial Street,2023-02-06,Active,318870.73
+ACC001305,CUST01305,Savings,Thiruvananthapuram Connaught Place,2024-04-29,Active,23181.99
+ACC001306,CUST01306,Savings,Kochi Sector 18,2022-03-11,Blocked,127958.05
+ACC001307,CUST01307,Current,Coimbatore T Nagar,2021-08-26,Active,65520.25
+ACC001308,CUST01308,Savings,Nagpur Tech Park,2024-10-13,Active,18918.71
+ACC001309,CUST01309,Current,Mysuru Banjara Hills,2024-06-07,Active,178237.82
+ACC001310,CUST01310,Savings,Vadodara Marine Drive,2023-11-21,Active,35334.36
+ACC001311,CUST01311,Current,Vadodara Marine Drive,2026-05-18,Active,171439.83
+ACC001312,CUST01312,Savings,Mangaluru Andheri West,2025-10-21,Active,85672.71
+ACC001313,CUST01313,Savings,Bengaluru Jubilee Hills,2022-09-18,Active,34009.95
+ACC001314,CUST01314,Savings,Siliguri Navrangpura,2022-08-05,Active,329453.13
+ACC001315,CUST01315,Savings,Hyderabad Koramangala,2020-07-11,Active,31846.1
+ACC001316,CUST01316,Savings,Nagpur Tech Park,2021-11-14,Active,134318.05
+ACC001317,CUST01317,Current,Pune MG Road,2023-02-26,Active,783690.35
+ACC001318,CUST01318,Savings,Lucknow Station Road,2022-04-19,Active,26934.16
+ACC001319,CUST01319,Current,Chandigarh Edappally,2023-11-14,Active,147890.07
+ACC001320,CUST01320,Savings,Pune MG Road,2022-10-07,Inactive,82652.3
+ACC001321,CUST01321,Savings,Delhi Civil Lines,2026-06-16,Active,12933.34
+ACC001322,CUST01322,Savings,Chandigarh Edappally,2026-06-28,Active,49650.17
+ACC001323,CUST01323,Savings,Mysuru Banjara Hills,2021-02-05,Active,43178.47
+ACC001324,CUST01324,Current,Warangal Indiranagar,2025-09-22,Inactive,289175.72
+ACC001325,CUST01325,Savings,Pune MG Road,2026-06-26,Blocked,169165.94
+ACC001326,CUST01326,Savings,Jaipur Koregaon Park,2021-05-02,Active,29169.02
+ACC001327,CUST01327,Savings,Nagpur Tech Park,2026-01-25,Active,82584.08
+ACC001328,CUST01328,Savings,Hyderabad Koramangala,2025-11-24,Active,27228.7
+ACC001329,CUST01329,Savings,Hyderabad Koramangala,2020-09-22,Active,149617.72
+ACC001330,CUST01330,Current,Thiruvananthapuram Connaught Place,2025-07-11,Active,523710.41
+ACC001331,CUST01331,Savings,Udaipur Hitech City,2025-05-11,Active,74770.45
+ACC001332,CUST01332,Savings,Lucknow Station Road,2023-07-09,Active,69640.14
+ACC001333,CUST01333,Savings,Thiruvananthapuram Connaught Place,2023-07-01,Active,34678.18
+ACC001334,CUST01334,Savings,Hyderabad Koramangala,2023-06-02,Active,27419.2
+ACC001335,CUST01335,Savings,Nagpur Tech Park,2024-03-18,Blocked,24283.84
+ACC001336,CUST01336,Savings,Madurai Salt Lake,2025-12-08,Active,61116.47
+ACC001337,CUST01337,Savings,Chandigarh Edappally,2023-01-08,Active,106421.12
+ACC001338,CUST01338,Savings,Chennai Anna Nagar,2024-01-18,Active,57945.69
+ACC001339,CUST01339,Current,Coimbatore T Nagar,2021-04-16,Active,128925.97
+ACC001340,CUST01340,Savings,Thiruvananthapuram Connaught Place,2020-08-01,Active,131169.15
+ACC001341,CUST01341,Current,Bengaluru Jubilee Hills,2021-05-19,Active,128592.0
+ACC001342,CUST01342,Savings,Chennai Anna Nagar,2026-03-14,Active,118907.51
+ACC001343,CUST01343,Current,Bengaluru Jubilee Hills,2022-12-13,Active,54523.08
+ACC001344,CUST01344,Savings,Hyderabad Koramangala,2021-10-26,Active,39904.02
+ACC001345,CUST01345,Savings,Kanpur Residency Road,2023-11-19,Inactive,49081.2
+ACC001346,CUST01346,Savings,Mysuru Banjara Hills,2021-02-27,Active,121181.15
+ACC001347,CUST01347,Savings,Udaipur Hitech City,2026-06-29,Active,12492.13
+ACC001348,CUST01348,Savings,Mumbai Main Branch,2022-06-22,Active,38788.33
+ACC001349,CUST01349,Savings,Siliguri Navrangpura,2023-04-04,Active,57832.42
+ACC001350,CUST01350,Savings,Mysuru Banjara Hills,2026-03-23,Active,53726.78
+ACC001351,CUST01351,Savings,Delhi Civil Lines,2025-06-28,Active,199048.39
+ACC001352,CUST01352,Savings,Vadodara Marine Drive,2021-03-19,Active,104383.84
+ACC001353,CUST01353,Current,Pune MG Road,2024-07-11,Active,218895.33
+ACC001354,CUST01354,Savings,Mangaluru Andheri West,2026-03-09,Active,82499.44
+ACC001355,CUST01355,Savings,Madurai Salt Lake,2021-05-14,Blocked,42427.72
+ACC001356,CUST01356,Savings,Mangaluru Andheri West,2024-11-01,Active,50761.26
+ACC001357,CUST01357,Savings,Warangal Indiranagar,2026-06-01,Active,19084.15
+ACC001358,CUST01358,Current,Coimbatore T Nagar,2022-06-25,Active,275503.38
+ACC001359,CUST01359,Savings,Chandigarh Edappally,2020-11-20,Active,70096.8
+ACC001360,CUST01360,Current,Kolkata Park Street,2021-08-09,Active,28219.0
+ACC001361,CUST01361,Current,Jaipur Koregaon Park,2026-04-11,Active,62653.56
+ACC001362,CUST01362,Savings,Kanpur Residency Road,2023-08-28,Active,14094.87
+ACC001363,CUST01363,Savings,Coimbatore T Nagar,2025-07-05,Active,178404.02
+ACC001364,CUST01364,Savings,Noida Commercial Street,2023-06-02,Active,5953.53
+ACC001365,CUST01365,Current,Nagpur Tech Park,2023-09-09,Active,270544.12
+ACC001366,CUST01366,Savings,Mumbai Main Branch,2021-11-11,Active,69236.91
+ACC001367,CUST01367,Savings,Mangaluru Andheri West,2024-03-16,Active,50098.86
+ACC001368,CUST01368,Savings,Vadodara Marine Drive,2023-05-04,Active,73932.22
+ACC001369,CUST01369,Savings,Thiruvananthapuram Connaught Place,2021-11-24,Active,24062.25
+ACC001370,CUST01370,Current,Udaipur Hitech City,2021-07-01,Active,148997.12
+ACC001371,CUST01371,Current,Noida Commercial Street,2025-04-28,Active,783093.92
+ACC001372,CUST01372,Savings,Nagpur Tech Park,2022-08-15,Active,47384.65
+ACC001373,CUST01373,Savings,Siliguri Navrangpura,2025-11-29,Active,12234.53
+ACC001374,CUST01374,Savings,Chennai Anna Nagar,2022-07-15,Active,164210.84
+ACC001375,CUST01375,Savings,Mangaluru Andheri West,2024-08-10,Active,27865.91
+ACC001376,CUST01376,Savings,Warangal Indiranagar,2024-11-10,Active,17961.5
+ACC001377,CUST01377,Current,Nagpur Tech Park,2021-07-18,Active,249431.2
+ACC001378,CUST01378,Savings,Ahmedabad SG Highway,2020-11-26,Active,58568.35
+ACC001379,CUST01379,Current,Chennai Anna Nagar,2022-01-30,Active,123790.35
+ACC001380,CUST01380,Current,Chandigarh Edappally,2020-11-12,Active,500312.5
+ACC001381,CUST01381,Savings,Coimbatore T Nagar,2026-01-05,Active,242650.62
+ACC001382,CUST01382,Savings,Kolkata Park Street,2025-04-28,Active,28196.65
+ACC001383,CUST01383,Current,Siliguri Navrangpura,2025-12-27,Active,191515.1
+ACC001384,CUST01384,Savings,Kochi Sector 18,2022-12-16,Active,6582.17
+ACC001385,CUST01385,Current,Surat Malviya Nagar,2022-09-11,Active,175561.31
+ACC001386,CUST01386,Savings,Chandigarh Edappally,2021-06-19,Active,45437.08
+ACC001387,CUST01387,Savings,Coimbatore T Nagar,2022-04-12,Active,67000.55
+ACC001388,CUST01388,Savings,Kolkata Park Street,2021-12-12,Active,127056.25
+ACC001389,CUST01389,Savings,Kanpur Residency Road,2026-06-25,Active,128951.77
+ACC001390,CUST01390,Savings,Lucknow Station Road,2023-08-06,Active,64404.06
+ACC001391,CUST01391,Current,Mysuru Banjara Hills,2021-06-12,Active,99518.37
+ACC001392,CUST01392,Savings,Nagpur Tech Park,2021-02-10,Active,19534.83
+ACC001393,CUST01393,Savings,Delhi Civil Lines,2021-12-10,Active,7544.02
+ACC001394,CUST01394,Current,Chennai Anna Nagar,2022-06-14,Active,260419.66
+ACC001395,CUST01395,Current,Ahmedabad SG Highway,2024-06-07,Active,187479.54
+ACC001396,CUST01396,Savings,Vadodara Marine Drive,2021-07-09,Active,30069.72
+ACC001397,CUST01397,Savings,Madurai Salt Lake,2021-10-16,Active,28916.27
+ACC001398,CUST01398,Current,Mangaluru Andheri West,2025-04-19,Active,331918.2
+ACC001399,CUST01399,Savings,Surat Malviya Nagar,2024-09-11,Active,12078.58
+ACC001400,CUST01400,Current,Vadodara Marine Drive,2021-01-04,Active,559562.46
+ACC001401,CUST01401,Savings,Kolkata Park Street,2024-03-06,Active,23251.5
+ACC001402,CUST01402,Current,Bengaluru Jubilee Hills,2023-11-16,Active,279280.4
+ACC001403,CUST01403,Savings,Chandigarh Edappally,2020-10-29,Active,139491.01
+ACC001404,CUST01404,Savings,Vadodara Marine Drive,2025-01-19,Active,119244.22
+ACC001405,CUST01405,Savings,Bengaluru Jubilee Hills,2026-04-22,Active,44286.32
+ACC001406,CUST01406,Savings,Chennai Anna Nagar,2026-01-19,Active,106236.61
+ACC001407,CUST01407,Current,Udaipur Hitech City,2021-08-26,Inactive,600034.89
+ACC001408,CUST01408,Current,Chandigarh Edappally,2022-06-25,Active,420927.15
+ACC001409,CUST01409,Savings,Warangal Indiranagar,2020-05-09,Active,64325.33
+ACC001410,CUST01410,Current,Ahmedabad SG Highway,2024-06-16,Active,71646.72
+ACC001411,CUST01411,Current,Madurai Salt Lake,2026-06-21,Active,513218.29
+ACC001412,CUST01412,Savings,Jaipur Koregaon Park,2022-03-04,Active,41551.89
+ACC001413,CUST01413,Savings,Thiruvananthapuram Connaught Place,2022-04-25,Active,141146.66
+ACC001414,CUST01414,Current,Jaipur Koregaon Park,2022-04-01,Active,105992.54
+ACC001415,CUST01415,Savings,Madurai Salt Lake,2026-05-17,Active,8294.97
+ACC001416,CUST01416,Current,Mangaluru Andheri West,2022-05-18,Active,177784.87
+ACC001417,CUST01417,Savings,Mangaluru Andheri West,2021-09-02,Active,129088.7
+ACC001418,CUST01418,Savings,Hyderabad Koramangala,2023-09-18,Active,18094.31
+ACC001419,CUST01419,Savings,Bengaluru Jubilee Hills,2025-03-23,Active,65933.27
+ACC001420,CUST01420,Current,Siliguri Navrangpura,2025-03-22,Inactive,198830.51
+ACC001421,CUST01421,Current,Chandigarh Edappally,2023-03-17,Inactive,284553.13
+ACC001422,CUST01422,Savings,Kanpur Residency Road,2026-06-13,Active,153091.73
+ACC001423,CUST01423,Current,Vadodara Marine Drive,2023-12-28,Active,269606.59
+ACC001424,CUST01424,Savings,Coimbatore T Nagar,2024-11-08,Active,282806.08
+ACC001425,CUST01425,Savings,Mangaluru Andheri West,2024-03-08,Active,19641.72
+ACC001426,CUST01426,Savings,Coimbatore T Nagar,2023-03-06,Active,19272.77
+ACC001427,CUST01427,Savings,Mangaluru Andheri West,2020-05-10,Active,134675.18
+ACC001428,CUST01428,Savings,Chandigarh Edappally,2022-10-26,Active,306375.45
+ACC001429,CUST01429,Current,Thiruvananthapuram Connaught Place,2021-05-17,Active,355135.26
+ACC001430,CUST01430,Current,Pune MG Road,2021-07-17,Active,141706.87
+ACC001431,CUST01431,Savings,Chennai Anna Nagar,2021-12-28,Active,56757.88
+ACC001432,CUST01432,Savings,Madurai Salt Lake,2026-05-12,Active,6353.6
+ACC001433,CUST01433,Current,Lucknow Station Road,2023-10-26,Active,72906.7
+ACC001434,CUST01434,Savings,Siliguri Navrangpura,2021-10-25,Active,58719.3
+ACC001435,CUST01435,Savings,Surat Malviya Nagar,2023-11-12,Active,159321.11
+ACC001436,CUST01436,Savings,Kanpur Residency Road,2022-01-25,Active,48240.55
+ACC001437,CUST01437,Savings,Kolkata Park Street,2026-06-18,Active,160620.41
+ACC001438,CUST01438,Savings,Bengaluru Jubilee Hills,2023-04-10,Active,32095.73
+ACC001439,CUST01439,Savings,Coimbatore T Nagar,2026-05-09,Active,62788.61
+ACC001440,CUST01440,Current,Warangal Indiranagar,2023-07-19,Active,391971.41
+ACC001441,CUST01441,Current,Chennai Anna Nagar,2026-04-30,Active,160689.3
+ACC001442,CUST01442,Savings,Hyderabad Koramangala,2020-06-27,Inactive,27056.19
+ACC001443,CUST01443,Savings,Thiruvananthapuram Connaught Place,2026-06-20,Active,25300.14
+ACC001444,CUST01444,Current,Chandigarh Edappally,2023-07-07,Active,88085.97
+ACC001445,CUST01445,Savings,Hyderabad Koramangala,2021-06-10,Active,63358.26
+ACC001446,CUST01446,Current,Jaipur Koregaon Park,2024-07-05,Active,245476.49
+ACC001447,CUST01447,Savings,Nagpur Tech Park,2026-04-10,Active,126400.98
+ACC001448,CUST01448,Savings,Kochi Sector 18,2025-10-26,Blocked,48677.8
+ACC001449,CUST01449,Current,Mysuru Banjara Hills,2024-05-01,Active,137277.26
+ACC001450,CUST01450,Current,Chennai Anna Nagar,2024-10-30,Active,110553.99
+ACC001451,CUST01451,Savings,Jaipur Koregaon Park,2020-09-19,Active,20464.95
+ACC001452,CUST01452,Savings,Kanpur Residency Road,2021-04-13,Active,21553.39
+ACC001453,CUST01453,Current,Hyderabad Koramangala,2021-09-01,Active,16611.79
+ACC001454,CUST01454,Savings,Pune MG Road,2025-02-17,Active,19668.78
+ACC001455,CUST01455,Current,Kolkata Park Street,2026-06-17,Active,161467.99
+ACC001456,CUST01456,Savings,Kanpur Residency Road,2022-12-04,Active,10462.91
+ACC001457,CUST01457,Savings,Kochi Sector 18,2020-10-26,Active,6743.41
+ACC001458,CUST01458,Current,Hyderabad Koramangala,2025-03-14,Active,402321.78
+ACC001459,CUST01459,Savings,Kanpur Residency Road,2022-01-03,Active,16763.4
+ACC001460,CUST01460,Current,Warangal Indiranagar,2024-01-12,Active,199205.92
+ACC001461,CUST01461,Savings,Vadodara Marine Drive,2021-02-05,Active,66496.45
+ACC001462,CUST01462,Current,Thiruvananthapuram Connaught Place,2020-11-11,Active,438595.37
+ACC001463,CUST01463,Current,Surat Malviya Nagar,2022-02-10,Active,238656.31
+ACC001464,CUST01464,Savings,Madurai Salt Lake,2026-02-13,Active,24988.63
+ACC001465,CUST01465,Savings,Nagpur Tech Park,2022-08-29,Active,59548.33
+ACC001466,CUST01466,Savings,Bengaluru Jubilee Hills,2021-01-21,Inactive,36771.37
+ACC001467,CUST01467,Current,Surat Malviya Nagar,2025-06-12,Active,256354.06
+ACC001468,CUST01468,Savings,Jaipur Koregaon Park,2021-03-27,Active,36821.56
+ACC001469,CUST01469,Savings,Kolkata Park Street,2026-05-24,Inactive,14704.32
+ACC001470,CUST01470,Savings,Ahmedabad SG Highway,2020-06-18,Active,65421.37
+ACC001471,CUST01471,Current,Thiruvananthapuram Connaught Place,2022-05-17,Active,32993.88
+ACC001472,CUST01472,Savings,Mangaluru Andheri West,2024-01-01,Active,299556.11
+ACC001473,CUST01473,Savings,Mumbai Main Branch,2021-11-14,Active,574645.76
+ACC001474,CUST01474,Savings,Thiruvananthapuram Connaught Place,2023-11-06,Active,105027.93
+ACC001475,CUST01475,Savings,Siliguri Navrangpura,2026-06-22,Active,69120.27
+ACC001476,CUST01476,Current,Mysuru Banjara Hills,2023-03-08,Active,96364.07
+ACC001477,CUST01477,Current,Coimbatore T Nagar,2022-05-15,Active,484155.4
+ACC001478,CUST01478,Savings,Hyderabad Koramangala,2023-12-04,Active,114427.08
+ACC001479,CUST01479,Savings,Kolkata Park Street,2022-10-09,Active,68571.2
+ACC001480,CUST01480,Savings,Surat Malviya Nagar,2020-12-26,Active,16804.05
+ACC001481,CUST01481,Savings,Chennai Anna Nagar,2022-08-27,Active,56494.03
+ACC001482,CUST01482,Savings,Chennai Anna Nagar,2023-11-24,Active,25290.93
+ACC001483,CUST01483,Savings,Mumbai Main Branch,2022-05-30,Active,21622.27
+ACC001484,CUST01484,Savings,Mumbai Main Branch,2026-01-24,Active,277700.18
+ACC001485,CUST01485,Savings,Udaipur Hitech City,2024-11-04,Active,18295.5
+ACC001486,CUST01486,Current,Udaipur Hitech City,2023-02-16,Active,892882.04
+ACC001487,CUST01487,Savings,Mysuru Banjara Hills,2021-04-28,Active,7663.82
+ACC001488,CUST01488,Savings,Chandigarh Edappally,2024-09-12,Active,9105.28
+ACC001489,CUST01489,Savings,Chandigarh Edappally,2024-09-23,Active,464746.66
+ACC001490,CUST01490,Savings,Warangal Indiranagar,2022-07-08,Active,31903.04
+ACC001491,CUST01491,Current,Pune MG Road,2026-06-29,Active,65503.34
+ACC001492,CUST01492,Savings,Kolkata Park Street,2021-08-07,Active,63700.83
+ACC001493,CUST01493,Savings,Noida Commercial Street,2025-12-07,Blocked,407190.55
+ACC001494,CUST01494,Savings,Kochi Sector 18,2022-09-20,Active,101389.97
+ACC001495,CUST01495,Current,Madurai Salt Lake,2023-08-26,Inactive,183320.23
+ACC001496,CUST01496,Savings,Kolkata Park Street,2025-09-22,Active,122075.78
+ACC001497,CUST01497,Savings,Ahmedabad SG Highway,2026-04-07,Active,69226.81
+ACC001498,CUST01498,Current,Vadodara Marine Drive,2026-06-15,Active,91646.87
+ACC001499,CUST01499,Savings,Warangal Indiranagar,2026-05-16,Active,58452.39
+ACC001500,CUST01500,Savings,Nagpur Tech Park,2024-02-04,Active,82042.14
+ACC001501,CUST01501,Savings,Mangaluru Andheri West,2025-01-30,Active,25311.36
+ACC001502,CUST01502,Savings,Pune MG Road,2025-12-04,Active,22783.31
+ACC001503,CUST01503,Savings,Bengaluru Jubilee Hills,2022-05-23,Active,25098.9
+ACC001504,CUST01504,Savings,Nagpur Tech Park,2024-09-03,Active,18296.61
+ACC001505,CUST01505,Savings,Mumbai Main Branch,2022-06-19,Active,232387.67
+ACC001506,CUST01506,Current,Kanpur Residency Road,2022-01-27,Active,188841.3
+ACC001507,CUST01507,Savings,Bengaluru Jubilee Hills,2026-04-29,Active,151785.63
+ACC001508,CUST01508,Current,Noida Commercial Street,2022-12-02,Active,18576.51
+ACC001509,CUST01509,Current,Chennai Anna Nagar,2025-06-13,Inactive,69725.81
+ACC001510,CUST01510,Savings,Lucknow Station Road,2025-10-29,Active,6636.0
+ACC001511,CUST01511,Savings,Noida Commercial Street,2026-06-19,Active,129343.04
+ACC001512,CUST01512,Savings,Noida Commercial Street,2022-09-20,Active,36914.55
+ACC001513,CUST01513,Current,Bengaluru Jubilee Hills,2023-09-15,Active,1174712.36
+ACC001514,CUST01514,Savings,Mangaluru Andheri West,2025-05-31,Active,76107.73
+ACC001515,CUST01515,Savings,Mysuru Banjara Hills,2026-03-16,Active,28820.34
+ACC001516,CUST01516,Savings,Vadodara Marine Drive,2024-07-28,Active,61669.48
+ACC001517,CUST01517,Savings,Coimbatore T Nagar,2025-02-04,Active,35701.1
+ACC001518,CUST01518,Savings,Madurai Salt Lake,2026-06-01,Active,28155.33
+ACC001519,CUST01519,Savings,Siliguri Navrangpura,2025-12-28,Active,28157.53
+ACC001520,CUST01520,Savings,Siliguri Navrangpura,2024-06-18,Active,40410.98
+ACC001521,CUST01521,Savings,Mumbai Main Branch,2020-10-29,Active,82169.53
+ACC001522,CUST01522,Current,Udaipur Hitech City,2022-10-27,Active,149795.53
+ACC001523,CUST01523,Savings,Ahmedabad SG Highway,2025-08-25,Active,20209.56
+ACC001524,CUST01524,Savings,Mangaluru Andheri West,2026-02-27,Active,102128.18
+ACC001525,CUST01525,Current,Kolkata Park Street,2024-12-02,Active,128079.17
+ACC001526,CUST01526,Savings,Kochi Sector 18,2023-12-30,Active,64095.84
+ACC001527,CUST01527,Savings,Kanpur Residency Road,2025-08-09,Active,38929.48
+ACC001528,CUST01528,Savings,Thiruvananthapuram Connaught Place,2025-03-22,Active,108800.3
+ACC001529,CUST01529,Savings,Mysuru Banjara Hills,2026-06-22,Inactive,64485.42
+ACC001530,CUST01530,Savings,Chandigarh Edappally,2020-08-02,Active,35609.24
+ACC001531,CUST01531,Savings,Mangaluru Andheri West,2022-11-27,Active,19533.61
+ACC001532,CUST01532,Current,Bengaluru Jubilee Hills,2023-11-20,Inactive,157485.37
+ACC001533,CUST01533,Savings,Kochi Sector 18,2021-07-30,Active,17770.74
+ACC001534,CUST01534,Savings,Hyderabad Koramangala,2021-12-18,Active,106172.48
+ACC001535,CUST01535,Current,Kochi Sector 18,2022-04-26,Active,129074.57
+ACC001536,CUST01536,Current,Lucknow Station Road,2025-07-02,Active,354302.22
+ACC001537,CUST01537,Savings,Delhi Civil Lines,2026-05-14,Active,77903.44
+ACC001538,CUST01538,Savings,Warangal Indiranagar,2026-06-28,Active,25051.0
+ACC001539,CUST01539,Savings,Ahmedabad SG Highway,2026-05-08,Active,13733.61
+ACC001540,CUST01540,Savings,Chandigarh Edappally,2024-09-15,Inactive,13544.09
+ACC001541,CUST01541,Current,Chennai Anna Nagar,2022-12-17,Active,159008.94
+ACC001542,CUST01542,Savings,Coimbatore T Nagar,2021-10-22,Active,4507.28
+ACC001543,CUST01543,Savings,Pune MG Road,2026-06-27,Active,33850.89
+ACC001544,CUST01544,Savings,Chandigarh Edappally,2022-01-10,Active,22130.21
+ACC001545,CUST01545,Savings,Madurai Salt Lake,2022-01-12,Active,81667.57
+ACC001546,CUST01546,Savings,Siliguri Navrangpura,2024-08-14,Active,30731.05
+ACC001547,CUST01547,Current,Siliguri Navrangpura,2025-02-04,Active,283354.77
+ACC001548,CUST01548,Savings,Kolkata Park Street,2022-01-23,Active,8962.26
+ACC001549,CUST01549,Savings,Mysuru Banjara Hills,2020-12-20,Inactive,60879.33
+ACC001550,CUST01550,Current,Delhi Civil Lines,2025-02-21,Active,78873.19
+ACC001551,CUST01551,Savings,Noida Commercial Street,2025-09-12,Active,63480.44
+ACC001552,CUST01552,Current,Nagpur Tech Park,2022-09-29,Active,322362.75
+ACC001553,CUST01553,Savings,Thiruvananthapuram Connaught Place,2021-09-15,Active,12591.78
+ACC001554,CUST01554,Current,Nagpur Tech Park,2020-10-24,Active,237670.31
+ACC001555,CUST01555,Savings,Kochi Sector 18,2020-10-20,Active,23732.06
+ACC001556,CUST01556,Current,Hyderabad Koramangala,2020-05-29,Active,1396034.17
+ACC001557,CUST01557,Savings,Chandigarh Edappally,2021-05-12,Active,14522.88
+ACC001558,CUST01558,Savings,Kochi Sector 18,2026-01-25,Inactive,29660.55
+ACC001559,CUST01559,Current,Delhi Civil Lines,2026-06-26,Active,1251308.24
+ACC001560,CUST01560,Savings,Mangaluru Andheri West,2022-02-16,Active,19248.29
+ACC001561,CUST01561,Current,Vadodara Marine Drive,2023-07-22,Active,145875.77
+ACC001562,CUST01562,Savings,Mysuru Banjara Hills,2024-02-07,Active,39224.68
+ACC001563,CUST01563,Savings,Vadodara Marine Drive,2025-05-12,Active,10843.59
+ACC001564,CUST01564,Savings,Siliguri Navrangpura,2020-08-15,Active,111631.58
+ACC001565,CUST01565,Savings,Bengaluru Jubilee Hills,2026-05-19,Active,25178.98
+ACC001566,CUST01566,Savings,Noida Commercial Street,2024-08-07,Active,184144.05
+ACC001567,CUST01567,Savings,Kanpur Residency Road,2023-08-26,Inactive,7014.11
+ACC001568,CUST01568,Savings,Nagpur Tech Park,2026-05-22,Active,59265.4
+ACC001569,CUST01569,Savings,Vadodara Marine Drive,2025-12-27,Active,42914.75
+ACC001570,CUST01570,Savings,Kolkata Park Street,2026-02-06,Active,66191.09
+ACC001571,CUST01571,Current,Coimbatore T Nagar,2022-10-06,Active,166694.6
+ACC001572,CUST01572,Savings,Mumbai Main Branch,2021-05-25,Active,71634.47
+ACC001573,CUST01573,Savings,Coimbatore T Nagar,2024-03-23,Active,141382.38
+ACC001574,CUST01574,Savings,Noida Commercial Street,2025-04-06,Active,31843.23
+ACC001575,CUST01575,Current,Kochi Sector 18,2021-11-25,Active,168379.95
+ACC001576,CUST01576,Savings,Udaipur Hitech City,2022-02-05,Active,22407.13
+ACC001577,CUST01577,Savings,Siliguri Navrangpura,2022-12-10,Active,609063.07
+ACC001578,CUST01578,Savings,Thiruvananthapuram Connaught Place,2022-08-20,Active,24270.04
+ACC001579,CUST01579,Savings,Delhi Civil Lines,2026-02-03,Active,145797.7
+ACC001580,CUST01580,Current,Noida Commercial Street,2025-07-11,Active,128239.96
+ACC001581,CUST01581,Savings,Jaipur Koregaon Park,2020-12-08,Active,17812.14
+ACC001582,CUST01582,Current,Kolkata Park Street,2020-03-20,Active,780778.31
+ACC001583,CUST01583,Current,Chennai Anna Nagar,2026-04-20,Active,154792.84
+ACC001584,CUST01584,Savings,Warangal Indiranagar,2024-10-03,Active,66473.07
+ACC001585,CUST01585,Savings,Mangaluru Andheri West,2022-01-09,Active,55528.17
+ACC001586,CUST01586,Savings,Lucknow Station Road,2024-10-01,Active,28330.36
+ACC001587,CUST01587,Savings,Ahmedabad SG Highway,2024-01-19,Active,93796.73
+ACC001588,CUST01588,Current,Jaipur Koregaon Park,2026-02-04,Active,91065.21
+ACC001589,CUST01589,Savings,Madurai Salt Lake,2026-06-26,Active,20987.49
+ACC001590,CUST01590,Savings,Mumbai Main Branch,2026-06-06,Active,23300.9
+ACC001591,CUST01591,Current,Madurai Salt Lake,2023-12-23,Active,199962.89
+ACC001592,CUST01592,Savings,Pune MG Road,2023-05-26,Active,6825.53
+ACC001593,CUST01593,Savings,Coimbatore T Nagar,2024-03-10,Active,22237.9
+ACC001594,CUST01594,Savings,Mysuru Banjara Hills,2026-06-10,Active,55707.06
+ACC001595,CUST01595,Savings,Mysuru Banjara Hills,2022-11-02,Active,273706.85
+ACC001596,CUST01596,Savings,Mumbai Main Branch,2026-06-08,Active,55312.92
+ACC001597,CUST01597,Current,Nagpur Tech Park,2020-08-03,Active,62307.38
+ACC001598,CUST01598,Savings,Mysuru Banjara Hills,2026-05-12,Active,311202.27
+ACC001599,CUST01599,Savings,Chennai Anna Nagar,2024-10-27,Active,68065.65
+ACC001600,CUST01600,Savings,Nagpur Tech Park,2021-05-28,Active,42157.27
+ACC001601,CUST01601,Savings,Surat Malviya Nagar,2026-01-31,Active,20766.01
+ACC001602,CUST01602,Savings,Kanpur Residency Road,2025-07-10,Active,82323.0
+ACC001603,CUST01603,Savings,Mysuru Banjara Hills,2022-03-06,Active,66366.09
+ACC001604,CUST01604,Savings,Warangal Indiranagar,2022-02-10,Active,19604.52
+ACC001605,CUST01605,Savings,Udaipur Hitech City,2026-04-24,Active,14758.74
+ACC001606,CUST01606,Savings,Kochi Sector 18,2025-02-15,Active,76191.11
+ACC001607,CUST01607,Savings,Delhi Civil Lines,2021-07-13,Active,46216.96
+ACC001608,CUST01608,Savings,Bengaluru Jubilee Hills,2024-08-04,Inactive,132152.98
+ACC001609,CUST01609,Savings,Coimbatore T Nagar,2024-03-16,Active,42217.38
+ACC001610,CUST01610,Savings,Siliguri Navrangpura,2021-11-25,Active,53331.6
+ACC001611,CUST01611,Current,Madurai Salt Lake,2023-11-02,Active,283355.8
+ACC001612,CUST01612,Savings,Mumbai Main Branch,2023-12-18,Active,220838.19
+ACC001613,CUST01613,Savings,Thiruvananthapuram Connaught Place,2023-09-22,Active,25952.56
+ACC001614,CUST01614,Current,Lucknow Station Road,2026-05-07,Active,68380.4
+ACC001615,CUST01615,Savings,Nagpur Tech Park,2021-07-23,Active,39974.25
+ACC001616,CUST01616,Savings,Kochi Sector 18,2020-12-06,Active,56646.37
+ACC001617,CUST01617,Savings,Jaipur Koregaon Park,2025-11-15,Active,53920.02
+ACC001618,CUST01618,Savings,Nagpur Tech Park,2025-10-10,Active,289919.23
+ACC001619,CUST01619,Current,Nagpur Tech Park,2023-02-04,Active,51710.31
+ACC001620,CUST01620,Savings,Noida Commercial Street,2024-05-29,Active,89137.16
+ACC001621,CUST01621,Savings,Mangaluru Andheri West,2026-06-20,Active,71313.6
+ACC001622,CUST01622,Savings,Lucknow Station Road,2024-02-25,Active,266143.0
+ACC001623,CUST01623,Current,Coimbatore T Nagar,2020-09-03,Active,118134.52
+ACC001624,CUST01624,Current,Nagpur Tech Park,2024-05-14,Active,260641.86
+ACC001625,CUST01625,Savings,Madurai Salt Lake,2024-04-25,Active,269676.4
+ACC001626,CUST01626,Current,Mysuru Banjara Hills,2021-06-05,Active,46089.84
+ACC001627,CUST01627,Savings,Kochi Sector 18,2026-06-16,Active,70633.52
+ACC001628,CUST01628,Savings,Surat Malviya Nagar,2026-06-01,Active,46274.41
+ACC001629,CUST01629,Savings,Bengaluru Jubilee Hills,2025-01-02,Active,67204.43
+ACC001630,CUST01630,Savings,Coimbatore T Nagar,2023-01-27,Inactive,17374.3
+ACC001631,CUST01631,Savings,Vadodara Marine Drive,2026-05-16,Active,12327.59
+ACC001632,CUST01632,Current,Pune MG Road,2025-05-08,Active,147350.59
+ACC001633,CUST01633,Savings,Lucknow Station Road,2021-01-03,Inactive,54463.3
+ACC001634,CUST01634,Current,Surat Malviya Nagar,2023-07-07,Active,36859.37
+ACC001635,CUST01635,Current,Udaipur Hitech City,2025-12-03,Active,318445.71
+ACC001636,CUST01636,Current,Delhi Civil Lines,2024-08-06,Active,407660.87
+ACC001637,CUST01637,Current,Hyderabad Koramangala,2025-12-26,Active,250315.17
+ACC001638,CUST01638,Current,Madurai Salt Lake,2022-01-25,Active,252196.59
+ACC001639,CUST01639,Current,Pune MG Road,2024-10-24,Active,300511.56
+ACC001640,CUST01640,Current,Warangal Indiranagar,2020-10-10,Active,147403.41
+ACC001641,CUST01641,Savings,Vadodara Marine Drive,2026-01-03,Active,184487.49
+ACC001642,CUST01642,Current,Mumbai Main Branch,2026-06-26,Active,69778.02
+ACC001643,CUST01643,Savings,Kochi Sector 18,2026-01-30,Active,66926.68
+ACC001644,CUST01644,Savings,Udaipur Hitech City,2026-02-22,Active,20507.52
+ACC001645,CUST01645,Current,Noida Commercial Street,2023-05-18,Active,264113.42
+ACC001646,CUST01646,Savings,Vadodara Marine Drive,2024-05-02,Active,137626.96
+ACC001647,CUST01647,Savings,Kolkata Park Street,2022-05-15,Active,31414.51
+ACC001648,CUST01648,Savings,Kochi Sector 18,2020-11-02,Active,40221.39
+ACC001649,CUST01649,Savings,Udaipur Hitech City,2024-12-01,Active,164603.33
+ACC001650,CUST01650,Current,Surat Malviya Nagar,2026-01-08,Active,50819.53
+ACC001651,CUST01651,Savings,Hyderabad Koramangala,2022-09-13,Active,11013.96
+ACC001652,CUST01652,Current,Madurai Salt Lake,2025-03-08,Active,129853.22
+ACC001653,CUST01653,Current,Noida Commercial Street,2023-12-01,Active,180354.05
+ACC001654,CUST01654,Savings,Kolkata Park Street,2025-10-07,Active,17250.81
+ACC001655,CUST01655,Savings,Mangaluru Andheri West,2023-02-23,Active,111353.56
+ACC001656,CUST01656,Current,Mysuru Banjara Hills,2026-05-11,Active,118522.54
+ACC001657,CUST01657,Savings,Lucknow Station Road,2021-11-30,Active,199317.35
+ACC001658,CUST01658,Current,Vadodara Marine Drive,2023-11-06,Active,963771.24
+ACC001659,CUST01659,Current,Thiruvananthapuram Connaught Place,2025-09-18,Active,143273.23
+ACC001660,CUST01660,Current,Jaipur Koregaon Park,2026-06-19,Active,270561.26
+ACC001661,CUST01661,Savings,Bengaluru Jubilee Hills,2023-08-27,Active,18548.18
+ACC001662,CUST01662,Savings,Warangal Indiranagar,2023-12-12,Active,32030.42
+ACC001663,CUST01663,Savings,Kochi Sector 18,2024-05-25,Active,54733.27
+ACC001664,CUST01664,Savings,Warangal Indiranagar,2024-08-02,Active,12036.9
+ACC001665,CUST01665,Savings,Delhi Civil Lines,2021-07-14,Active,119057.93
+ACC001666,CUST01666,Current,Siliguri Navrangpura,2022-01-23,Active,180984.99
+ACC001667,CUST01667,Savings,Noida Commercial Street,2021-05-24,Active,51739.78
+ACC001668,CUST01668,Savings,Mumbai Main Branch,2024-09-06,Inactive,121864.42
+ACC001669,CUST01669,Savings,Kanpur Residency Road,2023-05-25,Inactive,25908.49
+ACC001670,CUST01670,Savings,Nagpur Tech Park,2020-10-31,Blocked,23729.28
+ACC001671,CUST01671,Savings,Mumbai Main Branch,2026-05-19,Active,76870.51
+ACC001672,CUST01672,Savings,Mangaluru Andheri West,2023-12-17,Active,27011.81
+ACC001673,CUST01673,Savings,Thiruvananthapuram Connaught Place,2022-05-29,Active,73209.62
+ACC001674,CUST01674,Savings,Noida Commercial Street,2020-09-21,Active,33517.28
+ACC001675,CUST01675,Savings,Siliguri Navrangpura,2025-12-13,Active,62865.79
+ACC001676,CUST01676,Savings,Siliguri Navrangpura,2024-03-07,Active,121716.82
+ACC001677,CUST01677,Current,Thiruvananthapuram Connaught Place,2025-04-09,Blocked,561687.43
+ACC001678,CUST01678,Savings,Ahmedabad SG Highway,2021-12-27,Active,196654.03
+ACC001679,CUST01679,Savings,Thiruvananthapuram Connaught Place,2026-06-17,Active,48500.75
+ACC001680,CUST01680,Current,Kolkata Park Street,2023-04-29,Active,2146039.43
+ACC001681,CUST01681,Savings,Mangaluru Andheri West,2022-11-09,Active,183832.1
+ACC001682,CUST01682,Savings,Udaipur Hitech City,2025-12-05,Active,20654.11
+ACC001683,CUST01683,Current,Mangaluru Andheri West,2024-11-28,Active,1782460.59
+ACC001684,CUST01684,Savings,Nagpur Tech Park,2022-02-27,Active,34892.1
+ACC001685,CUST01685,Savings,Warangal Indiranagar,2024-07-30,Active,60831.25
+ACC001686,CUST01686,Savings,Surat Malviya Nagar,2024-04-14,Active,127128.82
+ACC001687,CUST01687,Current,Pune MG Road,2023-08-08,Active,149057.87
+ACC001688,CUST01688,Current,Kolkata Park Street,2022-11-10,Active,386505.18
+ACC001689,CUST01689,Savings,Coimbatore T Nagar,2023-10-18,Active,92329.3
+ACC001690,CUST01690,Savings,Mumbai Main Branch,2024-04-01,Inactive,67212.47
+ACC001691,CUST01691,Current,Udaipur Hitech City,2022-04-30,Active,70764.28
+ACC001692,CUST01692,Current,Jaipur Koregaon Park,2023-05-21,Active,1486889.55
+ACC001693,CUST01693,Savings,Bengaluru Jubilee Hills,2020-12-22,Active,27440.68
+ACC001694,CUST01694,Savings,Surat Malviya Nagar,2025-11-24,Inactive,553369.65
+ACC001695,CUST01695,Savings,Siliguri Navrangpura,2023-07-28,Active,194175.01
+ACC001696,CUST01696,Savings,Jaipur Koregaon Park,2024-12-03,Active,49737.69
+ACC001697,CUST01697,Savings,Vadodara Marine Drive,2026-06-25,Active,20257.27
+ACC001698,CUST01698,Current,Kolkata Park Street,2022-09-10,Active,466299.58
+ACC001699,CUST01699,Current,Chandigarh Edappally,2022-12-20,Active,250544.21
+ACC001700,CUST01700,Savings,Lucknow Station Road,2021-02-28,Active,173060.35
+ACC001701,CUST01701,Savings,Hyderabad Koramangala,2026-05-11,Active,151223.17
+ACC001702,CUST01702,Savings,Chennai Anna Nagar,2026-02-06,Active,36323.64
+ACC001703,CUST01703,Savings,Coimbatore T Nagar,2020-08-30,Active,266632.99
+ACC001704,CUST01704,Savings,Kolkata Park Street,2020-11-30,Active,40726.24
+ACC001705,CUST01705,Savings,Mangaluru Andheri West,2022-10-07,Active,4080.96
+ACC001706,CUST01706,Savings,Madurai Salt Lake,2024-11-19,Active,58560.5
+ACC001707,CUST01707,Savings,Delhi Civil Lines,2025-01-28,Active,16985.73
+ACC001708,CUST01708,Savings,Kolkata Park Street,2025-10-20,Active,34901.43
+ACC001709,CUST01709,Savings,Thiruvananthapuram Connaught Place,2025-01-24,Active,133007.65
+ACC001710,CUST01710,Savings,Delhi Civil Lines,2026-02-20,Active,15294.62
+ACC001711,CUST01711,Savings,Kanpur Residency Road,2021-12-15,Active,43430.52
+ACC001712,CUST01712,Savings,Bengaluru Jubilee Hills,2020-11-17,Active,33346.1
+ACC001713,CUST01713,Savings,Chandigarh Edappally,2023-07-06,Active,78957.94
+ACC001714,CUST01714,Savings,Chandigarh Edappally,2023-09-22,Active,23314.87
+ACC001715,CUST01715,Current,Nagpur Tech Park,2025-06-05,Active,190168.42
+ACC001716,CUST01716,Savings,Chandigarh Edappally,2023-04-27,Active,281736.5
+ACC001717,CUST01717,Savings,Bengaluru Jubilee Hills,2024-09-02,Active,86237.39
+ACC001718,CUST01718,Savings,Thiruvananthapuram Connaught Place,2022-02-22,Active,48733.26
+ACC001719,CUST01719,Savings,Siliguri Navrangpura,2024-08-10,Active,122184.84
+ACC001720,CUST01720,Current,Kochi Sector 18,2024-05-08,Active,271801.23
+ACC001721,CUST01721,Savings,Mysuru Banjara Hills,2025-05-26,Active,23138.78
+ACC001722,CUST01722,Savings,Thiruvananthapuram Connaught Place,2022-04-19,Active,6244.18
+ACC001723,CUST01723,Savings,Kanpur Residency Road,2020-09-28,Active,79311.93
+ACC001724,CUST01724,Savings,Nagpur Tech Park,2026-02-01,Active,80007.31
+ACC001725,CUST01725,Savings,Hyderabad Koramangala,2025-11-29,Active,17471.4
+ACC001726,CUST01726,Savings,Mangaluru Andheri West,2020-10-12,Active,7355.05
+ACC001727,CUST01727,Savings,Kanpur Residency Road,2025-02-19,Active,734087.76
+ACC001728,CUST01728,Savings,Ahmedabad SG Highway,2022-07-10,Active,13343.72
+ACC001729,CUST01729,Savings,Delhi Civil Lines,2020-06-20,Active,138646.68
+ACC001730,CUST01730,Savings,Udaipur Hitech City,2022-11-25,Active,45759.23
+ACC001731,CUST01731,Savings,Vadodara Marine Drive,2022-12-28,Active,32273.08
+ACC001732,CUST01732,Savings,Surat Malviya Nagar,2026-04-15,Active,53888.02
+ACC001733,CUST01733,Savings,Nagpur Tech Park,2022-01-15,Inactive,164934.74
+ACC001734,CUST01734,Savings,Chandigarh Edappally,2024-11-01,Active,37908.49
+ACC001735,CUST01735,Current,Bengaluru Jubilee Hills,2021-10-08,Active,492606.88
+ACC001736,CUST01736,Savings,Madurai Salt Lake,2023-01-10,Active,48098.13
+ACC001737,CUST01737,Savings,Ahmedabad SG Highway,2022-04-08,Active,6091.65
+ACC001738,CUST01738,Savings,Lucknow Station Road,2022-05-29,Active,87272.03
+ACC001739,CUST01739,Current,Bengaluru Jubilee Hills,2026-05-29,Active,450975.45
+ACC001740,CUST01740,Savings,Delhi Civil Lines,2022-07-02,Active,28958.99
+ACC001741,CUST01741,Current,Bengaluru Jubilee Hills,2022-01-04,Active,241301.76
+ACC001742,CUST01742,Current,Vadodara Marine Drive,2021-11-18,Active,79332.22
+ACC001743,CUST01743,Savings,Lucknow Station Road,2025-03-10,Active,95425.74
+ACC001744,CUST01744,Savings,Bengaluru Jubilee Hills,2024-04-30,Active,11307.11
+ACC001745,CUST01745,Savings,Mysuru Banjara Hills,2025-08-23,Active,73774.0
+ACC001746,CUST01746,Savings,Mysuru Banjara Hills,2025-02-04,Active,90817.64
+ACC001747,CUST01747,Savings,Warangal Indiranagar,2021-10-11,Blocked,31849.91
+ACC001748,CUST01748,Current,Coimbatore T Nagar,2020-09-17,Active,541316.42
+ACC001749,CUST01749,Savings,Siliguri Navrangpura,2026-06-07,Active,27258.42
+ACC001750,CUST01750,Savings,Chandigarh Edappally,2024-06-26,Active,17211.09
+ACC001751,CUST01751,Current,Hyderabad Koramangala,2020-08-17,Active,110684.92
+ACC001752,CUST01752,Savings,Siliguri Navrangpura,2023-04-14,Active,69196.52
+ACC001753,CUST01753,Savings,Siliguri Navrangpura,2023-11-13,Inactive,87130.75
+ACC001754,CUST01754,Savings,Bengaluru Jubilee Hills,2023-09-12,Active,32438.93
+ACC001755,CUST01755,Savings,Chandigarh Edappally,2024-12-13,Active,18145.03
+ACC001756,CUST01756,Savings,Mumbai Main Branch,2025-04-15,Active,18933.74
+ACC001757,CUST01757,Savings,Surat Malviya Nagar,2020-07-15,Active,10543.51
+ACC001758,CUST01758,Savings,Siliguri Navrangpura,2023-10-29,Active,44505.39
+ACC001759,CUST01759,Savings,Thiruvananthapuram Connaught Place,2024-04-22,Active,16542.53
+ACC001760,CUST01760,Savings,Kolkata Park Street,2023-05-07,Active,5748.73
+ACC001761,CUST01761,Current,Lucknow Station Road,2022-08-05,Active,142023.46
+ACC001762,CUST01762,Savings,Nagpur Tech Park,2022-09-13,Active,216920.58
+ACC001763,CUST01763,Savings,Chennai Anna Nagar,2023-09-08,Active,88886.72
+ACC001764,CUST01764,Savings,Pune MG Road,2022-03-10,Active,10311.46
+ACC001765,CUST01765,Savings,Jaipur Koregaon Park,2022-08-17,Active,49036.73
+ACC001766,CUST01766,Savings,Nagpur Tech Park,2021-12-14,Active,39924.85
+ACC001767,CUST01767,Savings,Kolkata Park Street,2024-07-10,Active,495244.09
+ACC001768,CUST01768,Savings,Kanpur Residency Road,2023-09-21,Active,10330.82
+ACC001769,CUST01769,Savings,Madurai Salt Lake,2026-04-06,Active,22513.66
+ACC001770,CUST01770,Savings,Nagpur Tech Park,2021-05-06,Active,57645.68
+ACC001771,CUST01771,Savings,Hyderabad Koramangala,2023-06-24,Active,35079.66
+ACC001772,CUST01772,Savings,Chennai Anna Nagar,2020-10-20,Active,48847.88
+ACC001773,CUST01773,Current,Nagpur Tech Park,2021-10-27,Active,140590.35
+ACC001774,CUST01774,Savings,Bengaluru Jubilee Hills,2022-09-01,Active,83725.64
+ACC001775,CUST01775,Savings,Chennai Anna Nagar,2022-10-24,Active,24484.11
+ACC001776,CUST01776,Savings,Kolkata Park Street,2024-10-17,Active,54672.34
+ACC001777,CUST01777,Current,Coimbatore T Nagar,2020-11-04,Active,84429.11
+ACC001778,CUST01778,Savings,Coimbatore T Nagar,2025-04-16,Active,10559.38
+ACC001779,CUST01779,Savings,Delhi Civil Lines,2021-02-28,Active,72948.94
+ACC001780,CUST01780,Savings,Chandigarh Edappally,2023-10-01,Active,293426.72
+ACC001781,CUST01781,Savings,Mumbai Main Branch,2021-01-24,Active,5180.94
+ACC001782,CUST01782,Current,Vadodara Marine Drive,2024-10-16,Inactive,99641.86
+ACC001783,CUST01783,Current,Thiruvananthapuram Connaught Place,2025-04-17,Active,127455.78
+ACC001784,CUST01784,Savings,Madurai Salt Lake,2026-06-03,Active,154267.88
+ACC001785,CUST01785,Current,Jaipur Koregaon Park,2021-10-21,Active,221743.53
+ACC001786,CUST01786,Savings,Delhi Civil Lines,2026-02-08,Active,36800.44
+ACC001787,CUST01787,Current,Mangaluru Andheri West,2021-05-20,Active,289692.29
+ACC001788,CUST01788,Current,Kochi Sector 18,2022-05-27,Inactive,55760.52
+ACC001789,CUST01789,Savings,Bengaluru Jubilee Hills,2026-02-25,Active,24818.45
+ACC001790,CUST01790,Current,Nagpur Tech Park,2021-04-05,Active,236037.51
+ACC001791,CUST01791,Savings,Hyderabad Koramangala,2021-02-10,Active,34374.54
+ACC001792,CUST01792,Current,Pune MG Road,2026-04-03,Active,698853.26
+ACC001793,CUST01793,Savings,Jaipur Koregaon Park,2020-12-30,Active,156628.93
+ACC001794,CUST01794,Savings,Vadodara Marine Drive,2024-03-15,Active,303413.07
+ACC001795,CUST01795,Savings,Delhi Civil Lines,2021-11-26,Active,4792.9
+ACC001796,CUST01796,Savings,Pune MG Road,2026-05-10,Active,12627.12
+ACC001797,CUST01797,Current,Kanpur Residency Road,2023-02-27,Active,235798.69
+ACC001798,CUST01798,Current,Kanpur Residency Road,2023-06-19,Active,134193.99
+ACC001799,CUST01799,Savings,Thiruvananthapuram Connaught Place,2024-06-10,Active,28999.0
+ACC001800,CUST01800,Savings,Kolkata Park Street,2026-03-11,Active,43157.97
+ACC001801,CUST01801,Savings,Coimbatore T Nagar,2023-03-25,Active,25991.14
+ACC001802,CUST01802,Savings,Chennai Anna Nagar,2025-01-25,Active,106844.2
+ACC001803,CUST01803,Savings,Thiruvananthapuram Connaught Place,2024-05-23,Active,41891.72
+ACC001804,CUST01804,Savings,Thiruvananthapuram Connaught Place,2022-01-16,Active,26359.13
+ACC001805,CUST01805,Current,Ahmedabad SG Highway,2021-04-25,Active,201788.46
+ACC001806,CUST01806,Savings,Noida Commercial Street,2024-07-14,Active,162165.31
+ACC001807,CUST01807,Savings,Siliguri Navrangpura,2026-06-20,Active,94448.92
+ACC001808,CUST01808,Savings,Warangal Indiranagar,2023-11-10,Active,314667.47
+ACC001809,CUST01809,Savings,Pune MG Road,2022-11-15,Active,34555.99
+ACC001810,CUST01810,Savings,Vadodara Marine Drive,2021-06-28,Active,12698.41
+ACC001811,CUST01811,Savings,Chennai Anna Nagar,2025-05-12,Active,25192.51
+ACC001812,CUST01812,Savings,Hyderabad Koramangala,2024-12-27,Active,22528.12
+ACC001813,CUST01813,Savings,Nagpur Tech Park,2023-05-18,Active,196735.89
+ACC001814,CUST01814,Savings,Warangal Indiranagar,2021-11-07,Active,19083.2
+ACC001815,CUST01815,Current,Mangaluru Andheri West,2022-04-09,Active,84184.68
+ACC001816,CUST01816,Savings,Coimbatore T Nagar,2025-11-18,Blocked,28395.03
+ACC001817,CUST01817,Current,Chandigarh Edappally,2025-12-14,Active,133587.1
+ACC001818,CUST01818,Savings,Coimbatore T Nagar,2023-09-22,Active,111089.92
+ACC001819,CUST01819,Savings,Warangal Indiranagar,2021-05-03,Active,46462.09
+ACC001820,CUST01820,Savings,Chennai Anna Nagar,2020-09-15,Active,19126.95
+ACC001821,CUST01821,Savings,Vadodara Marine Drive,2023-06-03,Active,43902.93
+ACC001822,CUST01822,Current,Mumbai Main Branch,2021-06-06,Active,100474.5
+ACC001823,CUST01823,Savings,Hyderabad Koramangala,2024-09-21,Inactive,190973.42
+ACC001824,CUST01824,Savings,Bengaluru Jubilee Hills,2020-07-17,Inactive,25706.55
+ACC001825,CUST01825,Savings,Chandigarh Edappally,2021-05-23,Inactive,71739.31
+ACC001826,CUST01826,Current,Ahmedabad SG Highway,2023-04-16,Active,52670.12
+ACC001827,CUST01827,Savings,Delhi Civil Lines,2024-08-01,Blocked,56416.86
+ACC001828,CUST01828,Savings,Hyderabad Koramangala,2025-12-31,Active,41518.8
+ACC001829,CUST01829,Current,Mysuru Banjara Hills,2024-04-20,Inactive,791803.9
+ACC001830,CUST01830,Savings,Surat Malviya Nagar,2021-08-24,Active,17056.87
+ACC001831,CUST01831,Savings,Kanpur Residency Road,2022-05-24,Active,36034.41
+ACC001832,CUST01832,Current,Coimbatore T Nagar,2023-11-12,Active,275849.37
+ACC001833,CUST01833,Savings,Kochi Sector 18,2024-11-19,Active,45057.43
+ACC001834,CUST01834,Savings,Nagpur Tech Park,2024-10-12,Active,25203.96
+ACC001835,CUST01835,Savings,Udaipur Hitech City,2025-05-04,Active,43115.58
+ACC001836,CUST01836,Savings,Mumbai Main Branch,2022-07-26,Active,49495.03
+ACC001837,CUST01837,Savings,Mumbai Main Branch,2025-05-09,Active,128480.12
+ACC001838,CUST01838,Current,Jaipur Koregaon Park,2024-07-21,Active,291049.5
+ACC001839,CUST01839,Savings,Kanpur Residency Road,2022-01-23,Active,67658.64
+ACC001840,CUST01840,Savings,Lucknow Station Road,2025-09-03,Active,23882.96
+ACC001841,CUST01841,Current,Nagpur Tech Park,2020-12-19,Active,72073.98
+ACC001842,CUST01842,Savings,Mumbai Main Branch,2024-12-18,Active,11094.68
+ACC001843,CUST01843,Savings,Bengaluru Jubilee Hills,2024-05-08,Active,137914.92
+ACC001844,CUST01844,Savings,Mangaluru Andheri West,2026-05-25,Active,49465.6
+ACC001845,CUST01845,Savings,Madurai Salt Lake,2021-06-09,Active,61124.26
+ACC001846,CUST01846,Savings,Lucknow Station Road,2022-04-27,Active,27062.87
+ACC001847,CUST01847,Savings,Thiruvananthapuram Connaught Place,2021-11-09,Active,106346.02
+ACC001848,CUST01848,Savings,Jaipur Koregaon Park,2024-03-26,Active,290603.05
+ACC001849,CUST01849,Savings,Delhi Civil Lines,2025-09-11,Active,35812.53
+ACC001850,CUST01850,Savings,Mumbai Main Branch,2023-05-25,Active,33899.15
+ACC001851,CUST01851,Savings,Kanpur Residency Road,2023-02-11,Active,47659.41
+ACC001852,CUST01852,Savings,Warangal Indiranagar,2020-08-14,Blocked,44186.58
+ACC001853,CUST01853,Savings,Pune MG Road,2021-06-19,Active,43329.05
+ACC001854,CUST01854,Savings,Ahmedabad SG Highway,2020-10-12,Active,158601.43
+ACC001855,CUST01855,Savings,Madurai Salt Lake,2025-05-01,Active,31384.44
+ACC001856,CUST01856,Savings,Nagpur Tech Park,2021-09-25,Active,25255.79
+ACC001857,CUST01857,Savings,Kochi Sector 18,2022-02-10,Active,42753.96
+ACC001858,CUST01858,Current,Warangal Indiranagar,2023-08-10,Active,503237.64
+ACC001859,CUST01859,Savings,Pune MG Road,2020-12-07,Active,61502.18
+ACC001860,CUST01860,Savings,Mysuru Banjara Hills,2026-03-30,Active,112407.73
+ACC001861,CUST01861,Current,Nagpur Tech Park,2026-02-18,Inactive,124712.95
+ACC001862,CUST01862,Current,Surat Malviya Nagar,2021-03-21,Blocked,182970.46
+ACC001863,CUST01863,Savings,Jaipur Koregaon Park,2023-06-12,Active,112515.61
+ACC001864,CUST01864,Savings,Jaipur Koregaon Park,2023-07-15,Active,38948.69
+ACC001865,CUST01865,Savings,Lucknow Station Road,2024-07-17,Active,34007.3
+ACC001866,CUST01866,Current,Mumbai Main Branch,2023-12-13,Active,55848.46
+ACC001867,CUST01867,Current,Bengaluru Jubilee Hills,2022-03-14,Active,333069.94
+ACC001868,CUST01868,Savings,Chennai Anna Nagar,2026-06-25,Active,297505.18
+ACC001869,CUST01869,Current,Surat Malviya Nagar,2024-12-03,Active,82918.33
+ACC001870,CUST01870,Savings,Kochi Sector 18,2022-05-16,Inactive,72781.41
+ACC001871,CUST01871,Current,Mysuru Banjara Hills,2022-06-19,Active,262595.96
+ACC001872,CUST01872,Savings,Chennai Anna Nagar,2023-02-07,Active,23113.27
+ACC001873,CUST01873,Savings,Hyderabad Koramangala,2025-11-25,Active,148953.5
+ACC001874,CUST01874,Savings,Warangal Indiranagar,2023-12-03,Active,325240.77
+ACC001875,CUST01875,Current,Warangal Indiranagar,2021-05-15,Active,214845.96
+ACC001876,CUST01876,Savings,Bengaluru Jubilee Hills,2021-05-11,Blocked,35480.75
+ACC001877,CUST01877,Savings,Kanpur Residency Road,2025-03-25,Active,74227.38
+ACC001878,CUST01878,Savings,Bengaluru Jubilee Hills,2022-01-27,Active,158072.22
+ACC001879,CUST01879,Savings,Lucknow Station Road,2026-03-14,Active,75735.52
+ACC001880,CUST01880,Savings,Surat Malviya Nagar,2023-02-08,Active,75870.64
+ACC001881,CUST01881,Current,Bengaluru Jubilee Hills,2020-02-07,Active,54781.32
+ACC001882,CUST01882,Current,Noida Commercial Street,2023-03-16,Active,313557.44
+ACC001883,CUST01883,Savings,Surat Malviya Nagar,2020-07-28,Active,44501.09
+ACC001884,CUST01884,Savings,Thiruvananthapuram Connaught Place,2023-07-20,Active,29609.77
+ACC001885,CUST01885,Current,Mangaluru Andheri West,2025-10-31,Active,844700.5
+ACC001886,CUST01886,Current,Chandigarh Edappally,2024-01-21,Active,309621.3
+ACC001887,CUST01887,Savings,Nagpur Tech Park,2021-08-09,Blocked,208982.8
+ACC001888,CUST01888,Savings,Noida Commercial Street,2022-02-07,Active,142962.01
+ACC001889,CUST01889,Savings,Surat Malviya Nagar,2024-06-08,Active,49363.68
+ACC001890,CUST01890,Savings,Warangal Indiranagar,2020-12-08,Active,42409.31
+ACC001891,CUST01891,Current,Jaipur Koregaon Park,2023-05-31,Active,14394.37
+ACC001892,CUST01892,Savings,Noida Commercial Street,2025-07-16,Active,2571.02
+ACC001893,CUST01893,Current,Thiruvananthapuram Connaught Place,2026-02-23,Active,724082.52
+ACC001894,CUST01894,Savings,Thiruvananthapuram Connaught Place,2020-04-30,Active,18621.69
+ACC001895,CUST01895,Savings,Madurai Salt Lake,2022-11-22,Active,23130.44
+ACC001896,CUST01896,Current,Warangal Indiranagar,2026-06-25,Active,282240.33
+ACC001897,CUST01897,Savings,Ahmedabad SG Highway,2024-12-05,Inactive,80637.28
+ACC001898,CUST01898,Savings,Chandigarh Edappally,2024-04-28,Blocked,64621.58
+ACC001899,CUST01899,Savings,Chandigarh Edappally,2025-12-28,Active,9162.33
+ACC001900,CUST01900,Savings,Coimbatore T Nagar,2025-08-01,Active,73023.65
+ACC001901,CUST01901,Savings,Warangal Indiranagar,2023-04-06,Inactive,14697.31
+ACC001902,CUST01902,Savings,Delhi Civil Lines,2023-10-03,Active,49873.4
+ACC001903,CUST01903,Savings,Mysuru Banjara Hills,2024-07-17,Active,58025.7
+ACC001904,CUST01904,Savings,Coimbatore T Nagar,2026-04-14,Active,76187.91
+ACC001905,CUST01905,Savings,Ahmedabad SG Highway,2024-02-18,Active,96007.52
+ACC001906,CUST01906,Current,Jaipur Koregaon Park,2026-01-09,Active,298946.35
+ACC001907,CUST01907,Savings,Kochi Sector 18,2026-02-04,Active,270599.69
+ACC001908,CUST01908,Savings,Noida Commercial Street,2022-10-13,Active,117294.6
+ACC001909,CUST01909,Savings,Chennai Anna Nagar,2023-04-11,Active,58423.31
+ACC001910,CUST01910,Savings,Warangal Indiranagar,2022-12-12,Active,43567.89
+ACC001911,CUST01911,Current,Nagpur Tech Park,2024-07-05,Active,612663.74
+ACC001912,CUST01912,Savings,Ahmedabad SG Highway,2021-11-23,Active,10387.44
+ACC001913,CUST01913,Current,Delhi Civil Lines,2020-05-18,Active,51900.0
+ACC001914,CUST01914,Savings,Nagpur Tech Park,2022-11-17,Active,26990.4
+ACC001915,CUST01915,Current,Kanpur Residency Road,2020-09-11,Blocked,220520.56
+ACC001916,CUST01916,Savings,Surat Malviya Nagar,2021-07-18,Active,58858.25
+ACC001917,CUST01917,Current,Lucknow Station Road,2020-03-30,Blocked,279578.7
+ACC001918,CUST01918,Savings,Pune MG Road,2023-12-06,Active,19795.75
+ACC001919,CUST01919,Savings,Mysuru Banjara Hills,2026-02-05,Active,49318.85
+ACC001920,CUST01920,Savings,Pune MG Road,2022-05-16,Active,25158.38
+ACC001921,CUST01921,Savings,Vadodara Marine Drive,2022-04-30,Inactive,199984.27
+ACC001922,CUST01922,Savings,Madurai Salt Lake,2023-08-02,Active,94523.14
+ACC001923,CUST01923,Current,Ahmedabad SG Highway,2023-12-13,Active,369094.06
+ACC001924,CUST01924,Current,Kolkata Park Street,2023-12-13,Active,349697.99
+ACC001925,CUST01925,Current,Hyderabad Koramangala,2023-10-01,Active,890490.82
+ACC001926,CUST01926,Savings,Ahmedabad SG Highway,2025-01-01,Active,32720.86
+ACC001927,CUST01927,Savings,Kolkata Park Street,2020-10-24,Active,25942.98
+ACC001928,CUST01928,Savings,Bengaluru Jubilee Hills,2025-08-20,Active,45457.88
+ACC001929,CUST01929,Savings,Vadodara Marine Drive,2025-01-28,Active,152572.43
+ACC001930,CUST01930,Savings,Delhi Civil Lines,2025-07-07,Active,40692.15
+ACC001931,CUST01931,Savings,Noida Commercial Street,2023-04-09,Active,34036.71
+ACC001932,CUST01932,Savings,Mumbai Main Branch,2022-10-26,Blocked,88545.81
+ACC001933,CUST01933,Savings,Kolkata Park Street,2021-05-24,Active,46389.6
+ACC001934,CUST01934,Savings,Kochi Sector 18,2021-07-06,Active,44381.38
+ACC001935,CUST01935,Current,Delhi Civil Lines,2025-06-25,Active,250553.11
+ACC001936,CUST01936,Savings,Ahmedabad SG Highway,2021-11-08,Active,48742.6
+ACC001937,CUST01937,Savings,Vadodara Marine Drive,2026-05-19,Active,36672.93
+ACC001938,CUST01938,Current,Thiruvananthapuram Connaught Place,2024-02-21,Active,246955.74
+ACC001939,CUST01939,Savings,Siliguri Navrangpura,2025-01-24,Active,12628.9
+ACC001940,CUST01940,Savings,Pune MG Road,2024-01-26,Active,22475.35
+ACC001941,CUST01941,Savings,Chennai Anna Nagar,2025-12-28,Active,195110.86
+ACC001942,CUST01942,Current,Pune MG Road,2026-06-09,Blocked,721542.89
+ACC001943,CUST01943,Savings,Kanpur Residency Road,2021-01-13,Active,64174.32
+ACC001944,CUST01944,Savings,Thiruvananthapuram Connaught Place,2020-10-17,Active,28306.64
+ACC001945,CUST01945,Savings,Kanpur Residency Road,2023-02-12,Active,50482.62
+ACC001946,CUST01946,Savings,Ahmedabad SG Highway,2024-11-27,Active,31076.94
+ACC001947,CUST01947,Current,Hyderabad Koramangala,2025-10-19,Active,543052.5
+ACC001948,CUST01948,Savings,Kanpur Residency Road,2021-05-19,Blocked,104970.44
+ACC001949,CUST01949,Savings,Nagpur Tech Park,2021-05-23,Active,69405.13
+ACC001950,CUST01950,Savings,Mysuru Banjara Hills,2024-01-26,Active,49925.73
+ACC001951,CUST01951,Savings,Ahmedabad SG Highway,2024-04-24,Active,10224.91
+ACC001952,CUST01952,Savings,Chandigarh Edappally,2022-10-03,Active,29478.84
+ACC001953,CUST01953,Current,Mumbai Main Branch,2026-01-31,Active,137712.21
+ACC001954,CUST01954,Savings,Jaipur Koregaon Park,2020-06-25,Active,38933.68
+ACC001955,CUST01955,Current,Nagpur Tech Park,2025-04-07,Active,88170.78
+ACC001956,CUST01956,Savings,Lucknow Station Road,2022-06-16,Active,25354.42
+ACC001957,CUST01957,Savings,Kochi Sector 18,2023-12-02,Active,23011.34
+ACC001958,CUST01958,Current,Kanpur Residency Road,2021-02-23,Blocked,678465.43
+ACC001959,CUST01959,Savings,Mumbai Main Branch,2026-06-09,Active,13661.61
+ACC001960,CUST01960,Savings,Vadodara Marine Drive,2023-10-23,Active,25535.84
+ACC001961,CUST01961,Savings,Jaipur Koregaon Park,2024-04-16,Active,159530.14
+ACC001962,CUST01962,Current,Jaipur Koregaon Park,2026-06-10,Blocked,175427.88
+ACC001963,CUST01963,Savings,Surat Malviya Nagar,2024-05-03,Active,177673.95
+ACC001964,CUST01964,Savings,Chandigarh Edappally,2026-01-10,Active,58801.69
+ACC001965,CUST01965,Current,Mysuru Banjara Hills,2024-10-25,Active,295861.01
+ACC001966,CUST01966,Savings,Coimbatore T Nagar,2023-03-04,Active,66268.86
+ACC001967,CUST01967,Savings,Lucknow Station Road,2022-10-23,Active,42076.07
+ACC001968,CUST01968,Savings,Nagpur Tech Park,2026-06-03,Active,160199.84
+ACC001969,CUST01969,Savings,Ahmedabad SG Highway,2021-11-17,Active,113156.17
+ACC001970,CUST01970,Savings,Thiruvananthapuram Connaught Place,2025-11-30,Active,42780.69
+ACC001971,CUST01971,Savings,Mysuru Banjara Hills,2022-06-03,Active,26665.37
+ACC001972,CUST01972,Savings,Pune MG Road,2024-05-12,Active,38052.16
+ACC001973,CUST01973,Savings,Kochi Sector 18,2026-05-16,Active,5356.4
+ACC001974,CUST01974,Savings,Mangaluru Andheri West,2024-09-17,Active,38111.33
+ACC001975,CUST01975,Savings,Surat Malviya Nagar,2023-02-14,Active,114430.13
+ACC001976,CUST01976,Savings,Madurai Salt Lake,2023-10-19,Active,65770.31
+ACC001977,CUST01977,Current,Chennai Anna Nagar,2022-04-03,Active,272999.28
+ACC001978,CUST01978,Savings,Jaipur Koregaon Park,2020-10-21,Active,79818.78
+ACC001979,CUST01979,Savings,Surat Malviya Nagar,2023-12-16,Active,60846.48
+ACC001980,CUST01980,Current,Siliguri Navrangpura,2022-12-02,Active,74332.22
+ACC001981,CUST01981,Savings,Siliguri Navrangpura,2025-05-23,Active,131147.84
+ACC001982,CUST01982,Savings,Kochi Sector 18,2025-04-27,Active,37762.55
+ACC001983,CUST01983,Current,Warangal Indiranagar,2024-01-26,Active,30891.04
+ACC001984,CUST01984,Savings,Mumbai Main Branch,2024-05-25,Blocked,26017.98
+ACC001985,CUST01985,Savings,Surat Malviya Nagar,2024-06-08,Active,72007.69
+ACC001986,CUST01986,Savings,Kochi Sector 18,2026-04-26,Active,129285.78
+ACC001987,CUST01987,Current,Warangal Indiranagar,2026-03-29,Active,647535.91
+ACC001988,CUST01988,Savings,Kolkata Park Street,2025-09-08,Active,109841.3
+ACC001989,CUST01989,Savings,Ahmedabad SG Highway,2021-11-08,Active,228911.22
+ACC001990,CUST01990,Savings,Mangaluru Andheri West,2025-05-22,Active,20305.4
+ACC001991,CUST01991,Current,Kolkata Park Street,2024-03-25,Active,113820.35
+ACC001992,CUST01992,Savings,Warangal Indiranagar,2025-07-17,Active,32878.55
+ACC001993,CUST01993,Savings,Warangal Indiranagar,2024-01-29,Active,666004.76
+ACC001994,CUST01994,Savings,Kolkata Park Street,2026-06-06,Active,37686.96
+ACC001995,CUST01995,Savings,Madurai Salt Lake,2023-12-12,Blocked,132167.75
+ACC001996,CUST01996,Savings,Nagpur Tech Park,2022-01-11,Active,17057.59
+ACC001997,CUST01997,Savings,Mumbai Main Branch,2024-01-05,Active,15945.9
+ACC001998,CUST01998,Savings,Siliguri Navrangpura,2022-01-26,Active,60425.0
+ACC001999,CUST01999,Current,Kochi Sector 18,2022-08-29,Active,141682.05
+ACC002000,CUST02000,Savings,Mumbai Main Branch,2022-02-27,Active,22952.05
+ACC002001,CUST01198,Current,Surat Malviya Nagar,2026-03-22,Active,233527.56
+ACC002002,CUST01362,Savings,Coimbatore T Nagar,2023-06-15,Active,65143.14
+ACC002003,CUST00162,Current,Surat Malviya Nagar,2022-02-08,Active,214547.37
+ACC002004,CUST00443,Current,Nagpur Tech Park,2025-10-26,Active,156924.45
+ACC002005,CUST01086,Savings,Madurai Salt Lake,2021-12-27,Active,25434.06
+ACC002006,CUST00720,Current,Siliguri Navrangpura,2024-02-19,Active,63591.29
+ACC002007,CUST00374,Savings,Siliguri Navrangpura,2026-04-18,Active,31152.85
+ACC002008,CUST00737,Current,Hyderabad Koramangala,2022-07-20,Active,118993.51
+ACC002009,CUST01950,Current,Mysuru Banjara Hills,2023-07-15,Active,39800.23
+ACC002010,CUST01036,Savings,Jaipur Koregaon Park,2026-05-31,Active,165576.76
+ACC002011,CUST01604,Savings,Ahmedabad SG Highway,2021-08-26,Active,18606.53
+ACC002012,CUST00705,Savings,Kanpur Residency Road,2025-10-24,Active,34336.72
+ACC002013,CUST00182,Savings,Nagpur Tech Park,2021-05-18,Active,158249.49
+ACC002014,CUST01102,Savings,Bengaluru Jubilee Hills,2023-12-14,Active,78398.64
+ACC002015,CUST01632,Savings,Chandigarh Edappally,2025-02-10,Active,120727.54
+ACC002016,CUST01919,Savings,Mysuru Banjara Hills,2025-12-16,Active,59675.04
+ACC002017,CUST00774,Current,Siliguri Navrangpura,2021-07-19,Inactive,49307.56
+ACC002018,CUST01884,Current,Ahmedabad SG Highway,2023-07-28,Active,526166.42
+ACC002019,CUST00659,Savings,Siliguri Navrangpura,2026-04-28,Active,85194.44
+ACC002020,CUST01959,Savings,Mumbai Main Branch,2026-02-15,Active,37909.44
+ACC002021,CUST00381,Savings,Surat Malviya Nagar,2024-10-22,Active,51104.32
+ACC002022,CUST01714,Savings,Chandigarh Edappally,2023-05-15,Active,60288.25
+ACC002023,CUST01814,Current,Warangal Indiranagar,2021-11-15,Inactive,1797774.51
+ACC002024,CUST01807,Savings,Mumbai Main Branch,2026-05-05,Active,68089.53
+ACC002025,CUST00634,Current,Ahmedabad SG Highway,2021-12-23,Active,480567.61
+ACC002026,CUST00638,Current,Coimbatore T Nagar,2021-02-06,Active,257298.78
+ACC002027,CUST00857,Savings,Thiruvananthapuram Connaught Place,2022-07-18,Active,31419.39
+ACC002028,CUST01344,Savings,Hyderabad Koramangala,2021-09-16,Active,70045.26
+ACC002029,CUST00619,Current,Mumbai Main Branch,2020-11-04,Active,321540.35
+ACC002030,CUST00889,Savings,Siliguri Navrangpura,2021-04-06,Active,8868.34
+ACC002031,CUST00042,Savings,Kolkata Park Street,2026-04-22,Active,24615.11
+ACC002032,CUST00771,Savings,Kochi Sector 18,2025-12-22,Active,55253.02
+ACC002033,CUST01185,Current,Thiruvananthapuram Connaught Place,2021-05-31,Active,75678.57
+ACC002034,CUST01246,Current,Pune MG Road,2024-05-13,Active,547179.32
+ACC002035,CUST00653,Savings,Udaipur Hitech City,2022-04-09,Active,37170.01
+ACC002036,CUST01597,Savings,Noida Commercial Street,2021-04-24,Active,51355.62
+ACC002037,CUST00330,Savings,Delhi Civil Lines,2025-08-14,Active,41345.29
+ACC002038,CUST00995,Savings,Warangal Indiranagar,2025-12-25,Active,51239.42
+ACC002039,CUST00622,Current,Chennai Anna Nagar,2023-09-03,Active,271533.09
+ACC002040,CUST01680,Savings,Hyderabad Koramangala,2023-04-30,Active,28374.91
+ACC002041,CUST01976,Savings,Thiruvananthapuram Connaught Place,2024-05-20,Active,47199.25
+ACC002042,CUST01504,Savings,Nagpur Tech Park,2024-05-11,Active,91963.49
+ACC002043,CUST00242,Savings,Hyderabad Koramangala,2026-06-02,Active,41771.59
+ACC002044,CUST01645,Savings,Kolkata Park Street,2024-02-26,Active,18268.02
+ACC002045,CUST00369,Current,Vadodara Marine Drive,2025-06-14,Active,845684.82
+ACC002046,CUST00180,Savings,Kolkata Park Street,2022-05-07,Active,24003.26
+ACC002047,CUST00530,Savings,Ahmedabad SG Highway,2025-07-16,Active,109053.54
+ACC002048,CUST01032,Savings,Coimbatore T Nagar,2021-04-08,Active,112154.35
+ACC002049,CUST01601,Savings,Surat Malviya Nagar,2025-10-04,Active,598340.82
+ACC002050,CUST00037,Savings,Mangaluru Andheri West,2021-08-04,Active,52273.88
+ACC002051,CUST00781,Savings,Kanpur Residency Road,2024-08-24,Active,140862.01
+ACC002052,CUST01570,Savings,Kolkata Park Street,2025-08-04,Active,61576.94
+ACC002053,CUST00585,Current,Kochi Sector 18,2021-08-23,Active,200348.72
+ACC002054,CUST00222,Savings,Madurai Salt Lake,2021-10-26,Active,186822.42
+ACC002055,CUST01575,Savings,Chandigarh Edappally,2022-10-05,Active,14821.83
+ACC002056,CUST00686,Savings,Coimbatore T Nagar,2025-01-13,Active,37255.58
+ACC002057,CUST00652,Current,Warangal Indiranagar,2022-07-21,Active,183484.36
+ACC002058,CUST00292,Savings,Kanpur Residency Road,2024-12-27,Active,19212.6
+ACC002059,CUST01739,Savings,Noida Commercial Street,2026-06-28,Inactive,38089.51
+ACC002060,CUST01020,Savings,Mumbai Main Branch,2024-03-30,Active,171591.09
+ACC002061,CUST01332,Savings,Chennai Anna Nagar,2022-08-19,Active,39021.13
+ACC002062,CUST00821,Savings,Kolkata Park Street,2024-12-20,Active,19955.72
+ACC002063,CUST00693,Savings,Nagpur Tech Park,2020-10-03,Active,36443.81
+ACC002064,CUST01805,Savings,Thiruvananthapuram Connaught Place,2020-09-14,Active,291261.23
+ACC002065,CUST01392,Current,Lucknow Station Road,2021-04-18,Active,268370.52
+ACC002066,CUST01585,Savings,Udaipur Hitech City,2022-01-26,Active,81965.34
+ACC002067,CUST01395,Current,Jaipur Koregaon Park,2024-04-11,Active,200587.13
+ACC002068,CUST01701,Savings,Nagpur Tech Park,2026-06-16,Active,63452.18
+ACC002069,CUST00866,Savings,Noida Commercial Street,2022-07-17,Inactive,60529.17
+ACC002070,CUST01202,Savings,Vadodara Marine Drive,2026-06-14,Active,25962.69
+ACC002071,CUST00703,Current,Delhi Civil Lines,2021-06-10,Active,64386.85
+ACC002072,CUST00998,Savings,Lucknow Station Road,2023-05-06,Active,90116.37
+ACC002073,CUST01761,Savings,Chennai Anna Nagar,2022-04-01,Active,24916.23
+ACC002074,CUST00377,Savings,Hyderabad Koramangala,2023-07-24,Active,17319.73
+ACC002075,CUST00488,Current,Kochi Sector 18,2025-12-13,Active,411227.92
+ACC002076,CUST00205,Savings,Noida Commercial Street,2020-02-01,Active,19989.35
+ACC002077,CUST01979,Current,Lucknow Station Road,2024-05-10,Active,98815.52
+ACC002078,CUST00406,Savings,Vadodara Marine Drive,2024-11-15,Active,118171.89
+ACC002079,CUST01214,Savings,Chandigarh Edappally,2025-12-30,Active,5623.08
+ACC002080,CUST01318,Savings,Lucknow Station Road,2021-11-18,Active,31935.37
+ACC002081,CUST01792,Savings,Pune MG Road,2026-03-09,Active,182954.81
+ACC002082,CUST01339,Current,Kochi Sector 18,2021-09-03,Active,103748.98
+ACC002083,CUST00886,Savings,Pune MG Road,2020-10-19,Active,62791.2
+ACC002084,CUST01496,Savings,Chandigarh Edappally,2025-12-22,Active,46634.65
+ACC002085,CUST01462,Savings,Delhi Civil Lines,2020-11-09,Blocked,12370.5
+ACC002086,CUST00394,Current,Mysuru Banjara Hills,2022-03-26,Active,273455.61
+ACC002087,CUST01152,Savings,Thiruvananthapuram Connaught Place,2024-04-13,Active,164064.77
+ACC002088,CUST00237,Current,Siliguri Navrangpura,2023-06-15,Active,1013759.77
+ACC002089,CUST00541,Savings,Udaipur Hitech City,2025-07-30,Active,35658.33
+ACC002090,CUST00039,Savings,Surat Malviya Nagar,2026-04-25,Active,14760.85
+ACC002091,CUST01023,Savings,Surat Malviya Nagar,2020-02-12,Active,35364.2
+ACC002092,CUST00938,Savings,Mysuru Banjara Hills,2024-02-04,Active,34845.38
+ACC002093,CUST01108,Current,Kolkata Park Street,2020-12-25,Active,73213.39
+ACC002094,CUST01464,Current,Madurai Salt Lake,2026-06-18,Active,251227.11
+ACC002095,CUST01004,Savings,Chennai Anna Nagar,2023-08-09,Active,64063.33
+ACC002096,CUST01181,Savings,Delhi Civil Lines,2023-06-29,Active,221957.98
+ACC002097,CUST00555,Savings,Chennai Anna Nagar,2021-09-14,Inactive,25357.18
+ACC002098,CUST00233,Savings,Vadodara Marine Drive,2026-02-26,Active,52341.08
+ACC002099,CUST01507,Current,Bengaluru Jubilee Hills,2026-06-21,Active,117550.18
+ACC002100,CUST01184,Savings,Hyderabad Koramangala,2026-05-03,Active,38222.65
+ACC002101,CUST01890,Current,Warangal Indiranagar,2020-12-05,Active,234880.14
+ACC002102,CUST01684,Current,Nagpur Tech Park,2022-04-04,Active,33523.68
+ACC002103,CUST00767,Savings,Kanpur Residency Road,2022-12-10,Active,53922.34
+ACC002104,CUST01737,Savings,Mysuru Banjara Hills,2021-09-12,Inactive,201325.45
+ACC002105,CUST00994,Savings,Noida Commercial Street,2024-11-09,Active,125888.61
+ACC002106,CUST00773,Savings,Siliguri Navrangpura,2021-04-17,Active,21109.4
+ACC002107,CUST01488,Savings,Pune MG Road,2025-01-31,Active,257172.79
+ACC002108,CUST00960,Savings,Jaipur Koregaon Park,2022-06-30,Active,197384.07
+ACC002109,CUST00762,Savings,Mangaluru Andheri West,2022-12-02,Blocked,52041.94
+ACC002110,CUST01654,Savings,Warangal Indiranagar,2026-02-09,Active,33192.49
+ACC002111,CUST01228,Savings,Delhi Civil Lines,2022-07-11,Active,17336.41
+ACC002112,CUST00593,Savings,Noida Commercial Street,2025-05-17,Active,31680.9
+ACC002113,CUST01801,Savings,Coimbatore T Nagar,2022-11-26,Active,48008.01
+ACC002114,CUST01068,Savings,Vadodara Marine Drive,2026-04-23,Active,9188.84
+ACC002115,CUST00896,Savings,Kolkata Park Street,2021-08-20,Active,177425.95
+ACC002116,CUST01657,Savings,Lucknow Station Road,2022-01-30,Active,68584.67
+ACC002117,CUST01080,Savings,Bengaluru Jubilee Hills,2023-10-18,Active,37384.52
+ACC002118,CUST00996,Savings,Nagpur Tech Park,2024-02-21,Active,21238.66
+ACC002119,CUST00409,Savings,Delhi Civil Lines,2026-06-04,Active,44154.55
+ACC002120,CUST01850,Savings,Mumbai Main Branch,2023-06-10,Active,21071.11
+ACC002121,CUST00459,Current,Hyderabad Koramangala,2026-05-23,Active,39778.63
+ACC002122,CUST00731,Current,Coimbatore T Nagar,2021-01-26,Inactive,55677.66
+ACC002123,CUST00578,Savings,Coimbatore T Nagar,2020-09-17,Active,228257.14
+ACC002124,CUST01605,Current,Udaipur Hitech City,2026-05-23,Active,149323.39
+ACC002125,CUST00106,Savings,Udaipur Hitech City,2025-10-04,Active,21234.92
+ACC002126,CUST00962,Current,Madurai Salt Lake,2024-08-09,Active,38997.86
+ACC002127,CUST01463,Current,Ahmedabad SG Highway,2022-08-08,Active,159374.69
+ACC002128,CUST00583,Savings,Udaipur Hitech City,2025-08-23,Active,5077.31
+ACC002129,CUST00625,Savings,Ahmedabad SG Highway,2026-06-19,Active,86422.6
+ACC002130,CUST01037,Savings,Jaipur Koregaon Park,2023-04-13,Active,53043.12
+ACC002131,CUST00623,Current,Mysuru Banjara Hills,2026-06-29,Active,483146.51
+ACC002132,CUST00888,Savings,Pune MG Road,2022-12-03,Active,113574.52
+ACC002133,CUST00467,Savings,Coimbatore T Nagar,2025-05-29,Active,11794.75
+ACC002134,CUST01899,Savings,Chandigarh Edappally,2025-10-30,Active,76269.35
+ACC002135,CUST01372,Current,Nagpur Tech Park,2022-08-13,Active,723170.91
+ACC002136,CUST01627,Savings,Kochi Sector 18,2026-02-17,Inactive,169508.16
+ACC002137,CUST01723,Savings,Kolkata Park Street,2021-01-21,Active,22316.15
+ACC002138,CUST00300,Current,Siliguri Navrangpura,2024-08-08,Active,471287.38
+ACC002139,CUST00721,Savings,Kolkata Park Street,2022-10-16,Active,64306.71
+ACC002140,CUST01885,Savings,Mangaluru Andheri West,2025-09-11,Active,45451.83
+ACC002141,CUST00700,Current,Warangal Indiranagar,2024-04-09,Active,240833.52
+ACC002142,CUST00265,Savings,Mysuru Banjara Hills,2021-11-14,Active,140910.5
+ACC002143,CUST00011,Current,Mangaluru Andheri West,2021-06-22,Inactive,100591.84
+ACC002144,CUST01765,Current,Jaipur Koregaon Park,2022-10-05,Active,477870.82
+ACC002145,CUST00768,Current,Chennai Anna Nagar,2023-12-29,Active,558225.92
+ACC002146,CUST00108,Savings,Kochi Sector 18,2021-09-06,Active,9552.45
+ACC002147,CUST00335,Savings,Bengaluru Jubilee Hills,2024-10-15,Active,93757.75
+ACC002148,CUST00637,Savings,Udaipur Hitech City,2023-01-20,Active,28321.06
+ACC002149,CUST01958,Savings,Delhi Civil Lines,2021-07-25,Active,103018.81
+ACC002150,CUST00129,Savings,Chennai Anna Nagar,2025-02-15,Active,184166.14
+ACC002151,CUST01718,Savings,Thiruvananthapuram Connaught Place,2021-08-26,Active,42699.37
+ACC002152,CUST01234,Savings,Vadodara Marine Drive,2024-05-21,Active,49401.21
+ACC002153,CUST00608,Savings,Mysuru Banjara Hills,2026-05-29,Active,217617.96
+ACC002154,CUST00171,Savings,Coimbatore T Nagar,2022-08-24,Active,121901.38
+ACC002155,CUST00598,Savings,Mysuru Banjara Hills,2022-09-23,Active,38131.43
+ACC002156,CUST01446,Current,Nagpur Tech Park,2024-03-11,Active,137092.03
+ACC002157,CUST00729,Savings,Mumbai Main Branch,2022-07-09,Active,138775.61
+ACC002158,CUST00950,Savings,Warangal Indiranagar,2026-06-02,Active,285081.31
+ACC002159,CUST00197,Savings,Thiruvananthapuram Connaught Place,2023-04-14,Inactive,24137.79
+ACC002160,CUST01179,Savings,Vadodara Marine Drive,2023-11-20,Active,82770.91
+ACC002161,CUST00604,Savings,Bengaluru Jubilee Hills,2025-07-05,Active,92535.22
+ACC002162,CUST01257,Savings,Delhi Civil Lines,2022-12-27,Active,151271.59
+ACC002163,CUST01953,Current,Mumbai Main Branch,2026-06-06,Active,146748.63
+ACC002164,CUST00295,Savings,Siliguri Navrangpura,2024-08-01,Active,283294.08
+ACC002165,CUST01964,Savings,Bengaluru Jubilee Hills,2026-06-11,Active,121431.14
+ACC002166,CUST01220,Savings,Hyderabad Koramangala,2025-06-13,Active,73226.11
+ACC002167,CUST00757,Savings,Hyderabad Koramangala,2023-10-31,Active,99038.17
+ACC002168,CUST01062,Savings,Ahmedabad SG Highway,2022-01-17,Active,69971.7
+ACC002169,CUST00247,Savings,Pune MG Road,2022-03-24,Active,69638.89
+ACC002170,CUST01824,Savings,Bengaluru Jubilee Hills,2021-05-19,Active,97038.9
+ACC002171,CUST00440,Current,Udaipur Hitech City,2020-04-12,Active,278969.42
+ACC002172,CUST01454,Current,Pune MG Road,2024-12-01,Active,470815.03
+ACC002173,CUST00289,Current,Coimbatore T Nagar,2023-02-04,Active,338918.0
+ACC002174,CUST01116,Savings,Madurai Salt Lake,2025-11-21,Active,28679.46
+ACC002175,CUST00815,Savings,Mangaluru Andheri West,2023-05-17,Inactive,259927.07
+ACC002176,CUST00677,Savings,Siliguri Navrangpura,2024-07-20,Active,48909.92
+ACC002177,CUST00057,Current,Kolkata Park Street,2021-12-15,Active,104353.46
+ACC002178,CUST00639,Savings,Udaipur Hitech City,2025-01-30,Active,31532.01
+ACC002179,CUST01864,Savings,Ahmedabad SG Highway,2023-08-17,Active,37307.28
+ACC002180,CUST01644,Savings,Mumbai Main Branch,2026-03-29,Active,470557.79
+ACC002181,CUST00015,Savings,Mysuru Banjara Hills,2023-08-20,Active,17098.17
+ACC002182,CUST01354,Savings,Coimbatore T Nagar,2026-03-21,Active,29621.73
+ACC002183,CUST00782,Current,Chandigarh Edappally,2026-03-09,Active,244707.0
+ACC002184,CUST00161,Savings,Lucknow Station Road,2021-12-14,Active,290669.07
+ACC002185,CUST01978,Savings,Jaipur Koregaon Park,2021-07-17,Inactive,12508.89
+ACC002186,CUST00829,Savings,Siliguri Navrangpura,2025-06-27,Active,12200.75
+ACC002187,CUST00268,Current,Delhi Civil Lines,2021-10-29,Active,83901.64
+ACC002188,CUST00345,Savings,Mumbai Main Branch,2021-06-28,Active,33954.15
+ACC002189,CUST00358,Savings,Ahmedabad SG Highway,2024-05-10,Active,33951.89
+ACC002190,CUST00317,Savings,Mysuru Banjara Hills,2023-08-05,Active,58413.0
+ACC002191,CUST01382,Current,Hyderabad Koramangala,2024-10-12,Active,490055.4
+ACC002192,CUST00717,Current,Kolkata Park Street,2022-06-22,Active,206216.97
+ACC002193,CUST00584,Current,Bengaluru Jubilee Hills,2026-03-28,Active,130754.02
+ACC002194,CUST00360,Current,Nagpur Tech Park,2025-03-13,Active,101648.72
+ACC002195,CUST00577,Savings,Thiruvananthapuram Connaught Place,2022-09-17,Active,22093.34
+ACC002196,CUST01155,Savings,Coimbatore T Nagar,2024-05-28,Active,458675.69
+ACC002197,CUST00954,Savings,Warangal Indiranagar,2023-07-16,Active,46179.27
+ACC002198,CUST01473,Current,Delhi Civil Lines,2021-04-11,Active,109731.16
+ACC002199,CUST00794,Current,Mumbai Main Branch,2020-12-06,Active,1561032.5
+ACC002200,CUST01994,Savings,Kolkata Park Street,2026-06-21,Active,136899.83
+ACC002201,CUST00363,Savings,Mangaluru Andheri West,2021-03-17,Active,432003.09
+ACC002202,CUST00967,Savings,Jaipur Koregaon Park,2020-06-03,Active,30129.72
+ACC002203,CUST01679,Savings,Udaipur Hitech City,2026-01-14,Active,26012.65
+ACC002204,CUST01817,Current,Jaipur Koregaon Park,2025-10-01,Active,255684.05
+ACC002205,CUST01143,Savings,Kanpur Residency Road,2023-08-15,Active,35366.07
+ACC002206,CUST01160,Savings,Lucknow Station Road,2021-02-02,Inactive,37849.36
+ACC002207,CUST00195,Savings,Thiruvananthapuram Connaught Place,2024-10-11,Active,12198.26
+ACC002208,CUST00075,Savings,Mumbai Main Branch,2022-08-30,Active,47562.32
+ACC002209,CUST00448,Savings,Mumbai Main Branch,2024-10-29,Active,46180.4
+ACC002210,CUST00919,Savings,Chandigarh Edappally,2024-01-04,Active,70083.6
+ACC002211,CUST00504,Savings,Pune MG Road,2021-08-10,Active,30692.89
+ACC002212,CUST01012,Current,Mysuru Banjara Hills,2022-03-10,Active,242702.61
+ACC002213,CUST01781,Current,Chandigarh Edappally,2020-09-09,Active,99384.44
+ACC002214,CUST00433,Savings,Vadodara Marine Drive,2021-05-18,Active,118966.11
+ACC002215,CUST00687,Savings,Chandigarh Edappally,2021-04-15,Active,68139.91
+ACC002216,CUST00826,Savings,Udaipur Hitech City,2021-01-30,Active,90990.72
+ACC002217,CUST01311,Savings,Vadodara Marine Drive,2026-06-09,Active,65552.64
+ACC002218,CUST01827,Savings,Coimbatore T Nagar,2024-04-07,Active,131488.46
+ACC002219,CUST01266,Savings,Lucknow Station Road,2026-01-18,Active,144540.05
+ACC002220,CUST01863,Savings,Coimbatore T Nagar,2023-06-14,Active,13268.41
+ACC002221,CUST01621,Savings,Mangaluru Andheri West,2026-05-27,Active,37938.02
+ACC002222,CUST00073,Savings,Siliguri Navrangpura,2020-08-15,Active,60322.14
+ACC002223,CUST01804,Savings,Thiruvananthapuram Connaught Place,2022-04-20,Active,18096.44
+ACC002224,CUST01725,Savings,Hyderabad Koramangala,2025-12-31,Inactive,38249.17
+ACC002225,CUST00581,Savings,Siliguri Navrangpura,2021-03-11,Active,64040.29
+ACC002226,CUST01396,Savings,Surat Malviya Nagar,2021-04-28,Active,40813.41
+ACC002227,CUST01525,Current,Kolkata Park Street,2025-03-14,Active,740292.45
+ACC002228,CUST00711,Current,Chennai Anna Nagar,2026-06-24,Active,594276.96
+ACC002229,CUST01377,Savings,Nagpur Tech Park,2021-04-26,Active,40385.82
+ACC002230,CUST00710,Savings,Mangaluru Andheri West,2025-09-23,Active,18165.12
+ACC002231,CUST01481,Savings,Udaipur Hitech City,2023-01-17,Active,19571.09
+ACC002232,CUST00485,Savings,Pune MG Road,2023-06-13,Active,243747.85
+ACC002233,CUST01876,Savings,Noida Commercial Street,2020-10-01,Active,72131.11
+ACC002234,CUST00881,Savings,Coimbatore T Nagar,2023-05-28,Inactive,275225.68
+ACC002235,CUST00462,Savings,Lucknow Station Road,2022-11-01,Active,63845.1
+ACC002236,CUST00679,Savings,Warangal Indiranagar,2025-11-01,Active,13445.5
+ACC002237,CUST00550,Savings,Lucknow Station Road,2026-01-25,Active,78482.02
+ACC002238,CUST01992,Current,Warangal Indiranagar,2024-11-03,Active,268837.47
+ACC002239,CUST01095,Savings,Siliguri Navrangpura,2022-06-02,Active,10750.94
+ACC002240,CUST01364,Current,Coimbatore T Nagar,2023-01-13,Active,121051.03
+ACC002241,CUST00777,Savings,Chandigarh Edappally,2020-06-20,Active,51803.22
+ACC002242,CUST00398,Savings,Mangaluru Andheri West,2023-10-10,Active,42963.89
+ACC002243,CUST00191,Savings,Mangaluru Andheri West,2026-03-28,Active,94524.1
+ACC002244,CUST01829,Current,Madurai Salt Lake,2024-10-11,Active,812897.88
+ACC002245,CUST01871,Current,Hyderabad Koramangala,2022-03-22,Active,91513.3
+ACC002246,CUST01153,Savings,Kanpur Residency Road,2021-08-19,Active,52902.47
+ACC002247,CUST01149,Savings,Bengaluru Jubilee Hills,2022-09-26,Active,40235.3
+ACC002248,CUST00511,Savings,Chennai Anna Nagar,2026-04-16,Active,19557.66
+ACC002249,CUST01209,Savings,Udaipur Hitech City,2023-06-11,Active,37088.72
+ACC002250,CUST00484,Current,Kanpur Residency Road,2024-12-26,Active,144248.84
+ACC002251,CUST01854,Savings,Kolkata Park Street,2020-12-19,Active,21516.55
+ACC002252,CUST00127,Current,Kolkata Park Street,2025-06-24,Active,261206.11
+ACC002253,CUST01712,Current,Jaipur Koregaon Park,2021-05-27,Active,28261.59
+ACC002254,CUST01595,Savings,Mysuru Banjara Hills,2022-07-01,Active,76981.62
+ACC002255,CUST01665,Savings,Udaipur Hitech City,2021-09-12,Active,132052.32
+ACC002256,CUST00012,Savings,Noida Commercial Street,2023-11-05,Active,48736.59
+ACC002257,CUST01957,Savings,Surat Malviya Nagar,2023-04-25,Active,67048.55
+ACC002258,CUST00422,Savings,Surat Malviya Nagar,2026-04-02,Active,178299.32
+ACC002259,CUST00061,Savings,Jaipur Koregaon Park,2020-09-03,Active,34954.49
+ACC002260,CUST00230,Current,Surat Malviya Nagar,2021-12-02,Active,81809.68
+ACC002261,CUST00457,Current,Bengaluru Jubilee Hills,2021-09-15,Active,21665.7
+ACC002262,CUST01277,Savings,Coimbatore T Nagar,2020-02-21,Active,10729.2
+ACC002263,CUST01000,Savings,Lucknow Station Road,2023-09-18,Active,9907.31
+ACC002264,CUST01055,Current,Noida Commercial Street,2025-01-23,Active,110220.97
+ACC002265,CUST00121,Savings,Pune MG Road,2020-06-15,Active,42507.26
+ACC002266,CUST00924,Current,Noida Commercial Street,2023-11-21,Active,1009567.87
+ACC002267,CUST00662,Savings,Udaipur Hitech City,2025-10-05,Inactive,31944.21
+ACC002268,CUST00742,Savings,Hyderabad Koramangala,2022-10-03,Active,50969.8
+ACC002269,CUST00486,Savings,Mysuru Banjara Hills,2022-10-27,Active,87483.21
+ACC002270,CUST00683,Current,Delhi Civil Lines,2021-02-11,Active,125367.53
+ACC002271,CUST01760,Current,Pune MG Road,2024-01-22,Inactive,444210.07
+ACC002272,CUST01449,Savings,Noida Commercial Street,2023-12-01,Active,20293.11
+ACC002273,CUST00349,Current,Chandigarh Edappally,2026-01-29,Active,229658.89
+ACC002274,CUST01721,Current,Mangaluru Andheri West,2026-02-20,Active,188053.15
+ACC002275,CUST00364,Current,Kanpur Residency Road,2025-01-25,Active,138749.95
+ACC002276,CUST00475,Savings,Chandigarh Edappally,2025-07-11,Active,28106.96
+ACC002277,CUST01896,Current,Coimbatore T Nagar,2026-06-22,Active,162348.24
+ACC002278,CUST01237,Current,Chandigarh Edappally,2026-05-13,Active,146141.12
+ACC002279,CUST01923,Savings,Nagpur Tech Park,2024-06-01,Inactive,217280.33
+ACC002280,CUST01255,Savings,Siliguri Navrangpura,2021-08-05,Active,41244.49
+ACC002281,CUST01755,Savings,Chandigarh Edappally,2024-08-26,Active,485252.57
+ACC002282,CUST01145,Savings,Delhi Civil Lines,2023-09-11,Active,7864.98
+ACC002283,CUST01438,Current,Surat Malviya Nagar,2024-01-07,Active,383179.16
+ACC002284,CUST00633,Current,Lucknow Station Road,2021-07-29,Inactive,255679.87
+ACC002285,CUST01840,Savings,Jaipur Koregaon Park,2025-08-02,Inactive,39215.32
+ACC002286,CUST01800,Current,Kolkata Park Street,2026-06-28,Active,298793.17
+ACC002287,CUST01734,Savings,Surat Malviya Nagar,2024-05-11,Active,20571.71
+ACC002288,CUST00314,Savings,Pune MG Road,2022-05-31,Active,116169.61
+ACC002289,CUST00186,Current,Thiruvananthapuram Connaught Place,2026-03-23,Blocked,56218.51
+ACC002290,CUST00957,Current,Nagpur Tech Park,2026-03-04,Active,132664.91
+ACC002291,CUST01598,Savings,Lucknow Station Road,2026-06-07,Active,50008.28
+ACC002292,CUST00552,Savings,Madurai Salt Lake,2022-10-05,Active,110632.37
+ACC002293,CUST00570,Savings,Coimbatore T Nagar,2022-05-20,Active,120801.64
+ACC002294,CUST01230,Savings,Kolkata Park Street,2024-10-08,Active,6835.08
+ACC002295,CUST00551,Current,Lucknow Station Road,2020-11-08,Active,665060.11
+ACC002296,CUST00444,Current,Pune MG Road,2022-06-30,Active,103533.7
+ACC002297,CUST01264,Savings,Mangaluru Andheri West,2022-05-26,Active,68725.17
+ACC002298,CUST00725,Current,Hyderabad Koramangala,2023-03-05,Active,1355844.78
+ACC002299,CUST00535,Current,Mumbai Main Branch,2020-02-26,Active,318169.33
+ACC002300,CUST01113,Savings,Noida Commercial Street,2021-05-20,Active,104316.06
+ACC002301,CUST00149,Savings,Warangal Indiranagar,2022-05-12,Active,6311.6
+ACC002302,CUST01447,Savings,Siliguri Navrangpura,2026-01-10,Active,58362.49
+ACC002303,CUST01966,Current,Ahmedabad SG Highway,2023-08-27,Active,273907.87
+ACC002304,CUST01852,Savings,Hyderabad Koramangala,2020-11-17,Active,10276.01
+ACC002305,CUST01279,Savings,Ahmedabad SG Highway,2025-12-24,Active,114850.88
+ACC002306,CUST01848,Savings,Jaipur Koregaon Park,2024-08-22,Active,44258.89
+ACC002307,CUST00107,Current,Coimbatore T Nagar,2020-04-10,Active,348810.96
+ACC002308,CUST01478,Savings,Surat Malviya Nagar,2023-10-12,Active,140806.52
+ACC002309,CUST00019,Current,Noida Commercial Street,2024-02-26,Active,26546.99
+ACC002310,CUST00301,Current,Chandigarh Edappally,2022-06-13,Active,314700.87
+ACC002311,CUST01110,Current,Siliguri Navrangpura,2022-12-31,Inactive,94376.09
+ACC002312,CUST01600,Current,Pune MG Road,2021-06-18,Active,263003.68
+ACC002313,CUST00730,Savings,Lucknow Station Road,2023-02-23,Active,39718.55
+ACC002314,CUST00629,Savings,Ahmedabad SG Highway,2024-11-19,Active,37814.35
+ACC002315,CUST00263,Current,Pune MG Road,2025-01-10,Active,119179.61
+ACC002316,CUST01626,Savings,Mysuru Banjara Hills,2021-07-25,Active,189456.71
+ACC002317,CUST00337,Savings,Lucknow Station Road,2024-07-29,Active,216382.3
+ACC002318,CUST01855,Current,Udaipur Hitech City,2025-08-01,Active,728707.23
+ACC002319,CUST00999,Savings,Coimbatore T Nagar,2026-05-04,Active,283426.25
+ACC002320,CUST01303,Savings,Kanpur Residency Road,2021-08-30,Active,421109.53
+ACC002321,CUST00058,Savings,Siliguri Navrangpura,2021-04-12,Active,43893.61
+ACC002322,CUST00572,Current,Kolkata Park Street,2025-05-19,Active,377729.24
+ACC002323,CUST00017,Savings,Madurai Salt Lake,2022-10-28,Active,99975.02
+ACC002324,CUST01635,Savings,Bengaluru Jubilee Hills,2026-01-06,Active,14599.36
+ACC002325,CUST00380,Current,Kolkata Park Street,2023-10-31,Active,95881.56
+ACC002326,CUST01001,Current,Vadodara Marine Drive,2024-04-03,Active,222952.81
+ACC002327,CUST00736,Savings,Coimbatore T Nagar,2024-11-07,Active,23428.93
+ACC002328,CUST00959,Current,Warangal Indiranagar,2023-10-27,Active,99720.97
+ACC002329,CUST01505,Current,Kolkata Park Street,2023-02-08,Active,200124.62
+ACC002330,CUST00165,Current,Chandigarh Edappally,2024-01-22,Active,96009.03
+ACC002331,CUST00114,Savings,Kolkata Park Street,2024-11-11,Active,51937.64
+ACC002332,CUST00811,Savings,Pune MG Road,2025-08-21,Active,22357.29
+ACC002333,CUST01368,Savings,Vadodara Marine Drive,2022-11-19,Active,77853.48
+ACC002334,CUST01275,Savings,Madurai Salt Lake,2020-08-31,Active,65317.25
+ACC002335,CUST01468,Current,Mangaluru Andheri West,2021-04-06,Active,60618.95
+ACC002336,CUST00859,Savings,Mumbai Main Branch,2022-11-21,Active,31839.28
+ACC002337,CUST00461,Savings,Chandigarh Edappally,2021-06-21,Active,124789.76
+ACC002338,CUST00655,Savings,Chennai Anna Nagar,2025-10-25,Active,17223.74
+ACC002339,CUST00987,Current,Nagpur Tech Park,2022-06-20,Active,121598.93
+ACC002340,CUST00630,Current,Kochi Sector 18,2022-09-03,Active,191234.03
+ACC002341,CUST00690,Current,Kanpur Residency Road,2024-05-18,Active,192453.3
+ACC002342,CUST01216,Savings,Surat Malviya Nagar,2022-02-12,Active,61795.05
+ACC002343,CUST01105,Savings,Vadodara Marine Drive,2021-11-10,Active,43876.15
+ACC002344,CUST01340,Savings,Thiruvananthapuram Connaught Place,2020-07-03,Active,72793.3
+ACC002345,CUST01727,Current,Nagpur Tech Park,2025-01-12,Active,148058.27
+ACC002346,CUST01422,Savings,Kanpur Residency Road,2026-06-06,Active,25976.07
+ACC002347,CUST00682,Savings,Jaipur Koregaon Park,2023-11-21,Active,42288.55
+ACC002348,CUST01466,Savings,Bengaluru Jubilee Hills,2021-07-06,Active,59255.49
+ACC002349,CUST01637,Savings,Hyderabad Koramangala,2026-05-01,Active,29845.31
+ACC002350,CUST00543,Savings,Coimbatore T Nagar,2023-10-14,Active,104905.03
+ACC002351,CUST00456,Savings,Coimbatore T Nagar,2021-04-22,Active,19602.54
+ACC002352,CUST01058,Savings,Udaipur Hitech City,2026-06-06,Active,82812.01
+ACC002353,CUST01533,Savings,Kochi Sector 18,2021-03-22,Active,59606.79
+ACC002354,CUST01904,Savings,Coimbatore T Nagar,2026-06-27,Active,192461.58
+ACC002355,CUST01248,Savings,Kochi Sector 18,2024-03-04,Active,18008.69
+ACC002356,CUST00632,Savings,Nagpur Tech Park,2023-03-10,Active,16264.29
+ACC002357,CUST00293,Savings,Warangal Indiranagar,2022-08-22,Active,9427.26
+ACC002358,CUST01555,Current,Kochi Sector 18,2021-01-11,Blocked,118836.34
+ACC002359,CUST00983,Savings,Siliguri Navrangpura,2023-01-20,Active,161655.0
+ACC002360,CUST00313,Savings,Udaipur Hitech City,2026-03-20,Active,181997.34
+ACC002361,CUST01495,Savings,Madurai Salt Lake,2023-04-15,Active,8688.6
+ACC002362,CUST01762,Savings,Nagpur Tech Park,2022-02-25,Active,13825.11
+ACC002363,CUST01426,Savings,Coimbatore T Nagar,2023-03-26,Blocked,17824.33
+ACC002364,CUST00253,Savings,Mumbai Main Branch,2026-03-26,Active,33499.51
+ACC002365,CUST01740,Savings,Delhi Civil Lines,2022-06-18,Active,67837.0
+ACC002366,CUST00928,Savings,Delhi Civil Lines,2024-03-11,Active,212734.74
+ACC002367,CUST00264,Current,Hyderabad Koramangala,2023-07-21,Active,605624.99
+ACC002368,CUST01480,Savings,Mangaluru Andheri West,2020-09-23,Active,15676.87
+ACC002369,CUST00545,Savings,Madurai Salt Lake,2024-06-12,Active,73808.47
+ACC002370,CUST01140,Savings,Mangaluru Andheri West,2023-06-27,Active,74016.13
+ACC002371,CUST00333,Current,Lucknow Station Road,2026-03-22,Active,191880.47
+ACC002372,CUST01729,Savings,Delhi Civil Lines,2020-10-11,Active,11773.98
+ACC002373,CUST00874,Savings,Warangal Indiranagar,2026-05-03,Active,39025.53
+ACC002374,CUST00319,Savings,Pune MG Road,2025-12-24,Active,70670.36
+ACC002375,CUST00610,Savings,Chandigarh Edappally,2021-05-08,Active,115408.98
+ACC002376,CUST00096,Savings,Siliguri Navrangpura,2021-08-06,Active,21454.02
+ACC002377,CUST00361,Savings,Mumbai Main Branch,2023-06-22,Active,73852.87
+ACC002378,CUST01146,Savings,Kochi Sector 18,2024-01-08,Active,39449.34
+ACC002379,CUST01490,Current,Warangal Indiranagar,2022-03-11,Active,1360094.07
+ACC002380,CUST01888,Savings,Jaipur Koregaon Park,2021-02-21,Active,111850.25
+ACC002381,CUST00095,Current,Thiruvananthapuram Connaught Place,2023-07-29,Active,153832.81
+ACC002382,CUST00612,Savings,Mysuru Banjara Hills,2022-11-08,Active,41573.02
+ACC002383,CUST01972,Savings,Chandigarh Edappally,2024-03-31,Active,299604.45
+ACC002384,CUST00216,Savings,Ahmedabad SG Highway,2024-06-02,Active,35864.34
+ACC002385,CUST00810,Savings,Madurai Salt Lake,2022-09-05,Active,56510.4
+ACC002386,CUST00102,Savings,Delhi Civil Lines,2025-03-02,Active,25383.01
+ACC002387,CUST00795,Savings,Pune MG Road,2022-12-20,Active,41839.47
+ACC002388,CUST00139,Current,Siliguri Navrangpura,2025-09-26,Active,210706.3
+ACC002389,CUST00522,Savings,Hyderabad Koramangala,2026-06-28,Active,125656.58
+ACC002390,CUST00914,Savings,Lucknow Station Road,2023-09-14,Active,60471.45
+ACC002391,CUST00259,Current,Kochi Sector 18,2022-09-22,Active,84833.76
+ACC002392,CUST01452,Current,Lucknow Station Road,2020-05-14,Active,381996.25
+ACC002393,CUST00599,Savings,Pune MG Road,2022-05-25,Active,67763.5
+ACC002394,CUST00068,Savings,Mysuru Banjara Hills,2026-05-29,Inactive,219831.02
+ACC002395,CUST01296,Savings,Kochi Sector 18,2022-09-21,Active,53753.65
+ACC002396,CUST00103,Savings,Coimbatore T Nagar,2020-02-08,Active,24219.06
+ACC002397,CUST00353,Savings,Pune MG Road,2022-07-27,Active,37590.47
+ACC002398,CUST00524,Savings,Bengaluru Jubilee Hills,2026-06-26,Active,43875.88
+ACC002399,CUST01662,Savings,Mumbai Main Branch,2023-11-26,Active,3189.35
+ACC002400,CUST00941,Savings,Kanpur Residency Road,2026-01-10,Active,34335.49
+ACC002401,CUST01265,Savings,Warangal Indiranagar,2023-05-03,Active,35443.57
+ACC002402,CUST00272,Savings,Lucknow Station Road,2023-09-20,Active,58134.74
+ACC002403,CUST01528,Savings,Thiruvananthapuram Connaught Place,2024-04-22,Active,33726.65
+ACC002404,CUST01471,Savings,Bengaluru Jubilee Hills,2022-07-02,Active,8070.08
+ACC002405,CUST01231,Savings,Jaipur Koregaon Park,2023-09-20,Active,79940.64
+ACC002406,CUST01772,Savings,Siliguri Navrangpura,2020-08-24,Active,145520.53
+ACC002407,CUST00664,Savings,Thiruvananthapuram Connaught Place,2023-05-05,Active,86849.73
+ACC002408,CUST00631,Current,Chennai Anna Nagar,2023-01-16,Active,289862.55
+ACC002409,CUST01212,Savings,Surat Malviya Nagar,2023-06-05,Active,40485.72
+ACC002410,CUST01081,Savings,Warangal Indiranagar,2026-06-09,Active,122179.11
+ACC002411,CUST01784,Current,Kolkata Park Street,2025-08-11,Active,363279.49
+ACC002412,CUST01258,Savings,Chandigarh Edappally,2022-07-29,Active,87801.61
+ACC002413,CUST01921,Savings,Vadodara Marine Drive,2022-04-19,Active,84092.03
+ACC002414,CUST01886,Current,Chandigarh Edappally,2024-07-25,Active,361476.44
+ACC002415,CUST01589,Savings,Madurai Salt Lake,2026-05-24,Active,103498.9
+ACC002416,CUST00218,Savings,Siliguri Navrangpura,2021-06-12,Active,203720.85
+ACC002417,CUST01042,Savings,Jaipur Koregaon Park,2020-08-20,Active,181726.88
+ACC002418,CUST00415,Savings,Madurai Salt Lake,2026-05-15,Active,235177.38
+ACC002419,CUST01735,Savings,Bengaluru Jubilee Hills,2021-08-19,Active,54425.75
+ACC002420,CUST01289,Savings,Mysuru Banjara Hills,2025-05-22,Active,80629.05
+ACC002421,CUST01873,Savings,Hyderabad Koramangala,2026-01-06,Active,96213.76
+ACC002422,CUST01971,Savings,Nagpur Tech Park,2021-11-18,Blocked,55809.29
+ACC002423,CUST01186,Savings,Lucknow Station Road,2026-04-29,Active,17290.52
+ACC002424,CUST00596,Savings,Pune MG Road,2024-04-29,Active,36755.14
+ACC002425,CUST00220,Savings,Hyderabad Koramangala,2022-10-25,Active,68205.68
+ACC002426,CUST01771,Savings,Surat Malviya Nagar,2023-05-15,Active,97330.3
+ACC002427,CUST01308,Savings,Nagpur Tech Park,2025-03-08,Active,23840.44
+ACC002428,CUST00956,Current,Siliguri Navrangpura,2023-12-14,Blocked,36524.63
+ACC002429,CUST01965,Savings,Mysuru Banjara Hills,2025-04-11,Active,39357.8
+ACC002430,CUST01666,Savings,Siliguri Navrangpura,2022-03-21,Active,66481.77
+ACC002431,CUST01026,Current,Noida Commercial Street,2025-06-07,Active,148466.17
+ACC002432,CUST00373,Savings,Kanpur Residency Road,2023-08-08,Active,13391.51
+ACC002433,CUST01652,Savings,Mysuru Banjara Hills,2025-07-25,Active,12407.18
+ACC002434,CUST00288,Savings,Lucknow Station Road,2021-11-28,Active,20115.01
+ACC002435,CUST01434,Savings,Vadodara Marine Drive,2022-02-21,Active,94372.02
+ACC002436,CUST00469,Savings,Noida Commercial Street,2025-09-25,Active,9345.37
+ACC002437,CUST01337,Current,Kolkata Park Street,2023-03-16,Active,296801.61
+ACC002438,CUST01176,Current,Delhi Civil Lines,2026-05-31,Active,38417.48
+ACC002439,CUST01412,Current,Kolkata Park Street,2021-08-01,Active,128012.43
+ACC002440,CUST01249,Savings,Ahmedabad SG Highway,2023-12-19,Active,31075.64
+ACC002441,CUST01587,Savings,Ahmedabad SG Highway,2024-08-07,Active,125402.85
+ACC002442,CUST01822,Savings,Bengaluru Jubilee Hills,2021-07-07,Active,40036.96
+ACC002443,CUST00562,Current,Mysuru Banjara Hills,2023-12-26,Active,113749.96
+ACC002444,CUST01591,Current,Pune MG Road,2024-02-01,Active,204143.67
+ACC002445,CUST01328,Savings,Thiruvananthapuram Connaught Place,2025-08-11,Active,13392.47
+ACC002446,CUST00947,Savings,Chandigarh Edappally,2025-05-24,Active,15763.2
+ACC002447,CUST01351,Savings,Surat Malviya Nagar,2025-11-07,Active,77285.88
+ACC002448,CUST00495,Savings,Mangaluru Andheri West,2026-01-07,Active,23780.38
+ACC002449,CUST00099,Savings,Mangaluru Andheri West,2025-08-11,Active,28569.69
+ACC002450,CUST00493,Savings,Chandigarh Edappally,2020-08-23,Active,38768.03
+ACC002451,CUST01559,Savings,Coimbatore T Nagar,2025-09-18,Active,172851.31
+ACC002452,CUST01802,Current,Chennai Anna Nagar,2024-10-04,Active,433691.12
+ACC002453,CUST00401,Savings,Mangaluru Andheri West,2026-05-26,Active,24463.66
+ACC002454,CUST01477,Savings,Pune MG Road,2022-10-26,Active,44657.51
+ACC002455,CUST01642,Savings,Ahmedabad SG Highway,2026-05-04,Inactive,19761.34
+ACC002456,CUST00982,Savings,Thiruvananthapuram Connaught Place,2026-06-21,Active,21777.86
+ACC002457,CUST00667,Savings,Coimbatore T Nagar,2025-12-23,Active,23054.93
+ACC002458,CUST00087,Savings,Noida Commercial Street,2022-04-12,Active,9739.78
+ACC002459,CUST00044,Savings,Jaipur Koregaon Park,2020-12-04,Active,27345.85
+ACC002460,CUST00145,Savings,Warangal Indiranagar,2026-01-05,Active,62336.92
+ACC002461,CUST01046,Savings,Thiruvananthapuram Connaught Place,2024-02-29,Active,56363.05
+ACC002462,CUST01759,Savings,Thiruvananthapuram Connaught Place,2024-11-21,Active,97688.64
+ACC002463,CUST01119,Current,Hyderabad Koramangala,2022-09-23,Active,60254.62
+ACC002464,CUST00424,Savings,Warangal Indiranagar,2021-12-20,Active,28385.55
+ACC002465,CUST00712,Savings,Chandigarh Edappally,2023-05-05,Active,108671.94
+ACC002466,CUST01326,Savings,Kanpur Residency Road,2021-06-23,Active,17932.77
+ACC002467,CUST00339,Savings,Noida Commercial Street,2022-09-05,Active,18815.51
+ACC002468,CUST00976,Current,Bengaluru Jubilee Hills,2022-09-15,Active,535071.49
+ACC002469,CUST01870,Savings,Thiruvananthapuram Connaught Place,2022-07-11,Active,14659.06
+ACC002470,CUST00371,Savings,Noida Commercial Street,2025-09-22,Active,67283.44
+ACC002471,CUST00471,Savings,Delhi Civil Lines,2024-12-08,Active,70403.32
+ACC002472,CUST00735,Savings,Thiruvananthapuram Connaught Place,2025-02-26,Active,43483.82
+ACC002473,CUST00527,Current,Mumbai Main Branch,2023-01-03,Active,79946.77
+ACC002474,CUST00418,Savings,Udaipur Hitech City,2020-07-13,Active,61707.65
+ACC002475,CUST00861,Savings,Kolkata Park Street,2021-06-12,Active,96701.33
+ACC002476,CUST01663,Savings,Surat Malviya Nagar,2024-03-23,Active,31999.9
+ACC002477,CUST01287,Current,Madurai Salt Lake,2021-06-14,Active,65814.99
+ACC002478,CUST01944,Savings,Thiruvananthapuram Connaught Place,2020-07-10,Active,39470.73
+ACC002479,CUST01641,Savings,Delhi Civil Lines,2026-01-27,Active,14203.67
+ACC002480,CUST00024,Savings,Nagpur Tech Park,2021-02-07,Active,153485.94
+ACC002481,CUST00681,Savings,Siliguri Navrangpura,2026-06-03,Active,38272.16
+ACC002482,CUST01479,Savings,Surat Malviya Nagar,2022-11-10,Active,19576.48
+ACC002483,CUST00051,Current,Coimbatore T Nagar,2021-06-18,Active,139013.66
+ACC002484,CUST01341,Current,Jaipur Koregaon Park,2020-08-28,Active,140689.71
+ACC002485,CUST01602,Savings,Kanpur Residency Road,2025-10-10,Active,73577.16
+ACC002486,CUST01206,Savings,Ahmedabad SG Highway,2025-02-09,Active,14466.72
+ACC002487,CUST00408,Savings,Delhi Civil Lines,2020-10-20,Active,367839.07
+ACC002488,CUST00119,Savings,Noida Commercial Street,2025-05-08,Active,23528.28
+ACC002489,CUST01335,Savings,Nagpur Tech Park,2023-07-03,Active,22650.66
+ACC002490,CUST01487,Savings,Ahmedabad SG Highway,2021-01-22,Active,37225.72
+ACC002491,CUST00946,Savings,Nagpur Tech Park,2022-02-20,Active,23142.72
+ACC002492,CUST01816,Savings,Coimbatore T Nagar,2026-02-20,Active,42376.4

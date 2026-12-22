@@ -1,0 +1,20 @@
+dataset,issue_code,record_count,pct_of_dataset,severity,handling_action
+transactions,INVALID_NEGATIVE_AMOUNT,20,0.04,HIGH,Quarantined in invalid_transactions.csv (Incident 03)
+transactions,EXACT_DUPLICATE_TRANSACTION_ID,17,0.034,HIGH,First kept; duplicates quarantined in duplicate_transactions.csv (Incident 01)
+transactions,MISSING_AMOUNT,15,0.03,HIGH,Quarantined in incomplete_transactions.csv
+transactions,ORPHAN_ACCOUNT_REF,13,0.026,HIGH,Quarantined in invalid_transactions.csv (Incident 02)
+transactions,INVALID_TRANSACTION_TYPE,12,0.024,MEDIUM,Quarantined in invalid_transactions.csv
+transactions,MISSING_ACCOUNT_REF,12,0.024,HIGH,Quarantined in incomplete_transactions.csv (Incident 02)
+transactions,MISSING_TRANSACTION_MODE,10,0.02,MEDIUM,Quarantined for review
+transactions,MISSING_DATE,10,0.02,MEDIUM,Quarantined in incomplete_transactions.csv
+transactions,INVALID_TRANSACTION_STATUS,10,0.02,MEDIUM,Quarantined in invalid_transactions.csv
+transactions,MISSING_TIME,10,0.02,MEDIUM,Quarantined in incomplete_transactions.csv
+transactions,INVALID_TRANSACTION_MODE,10,0.02,MEDIUM,Quarantined in invalid_transactions.csv
+transactions,INVALID_DATE_FORMAT,10,0.02,MEDIUM,Quarantined in invalid_transactions.csv
+transactions,ID_COLLISION_DIFF_PAYLOAD,1,0.002,CRITICAL,Conflicting payload quarantined for manual review (Incident 01)
+transactions,LOCATION_MISSING_R04_NOT_EVALUABLE,20,0.04,INFO,Retained in cleaned_transactions.csv with flag (not silently dropped)
+transactions,VALID_REFUND_OR_REVERSAL,18,0.036,INFO,Retained in cleaned_transactions.csv with flag (not silently dropped)
+transactions,DATE_FORMAT_STANDARDIZED,15,0.03,INFO,Retained in cleaned_transactions.csv with flag (not silently dropped)
+transactions,LOCATION_UNMAPPED_R04_NOT_EVALUABLE,5,0.01,INFO,Retained in cleaned_transactions.csv with flag (not silently dropped)
+accounts,MISSING_CUSTOMER_REF,4,0.16,HIGH,Quarantined in invalid_accounts.csv
+accounts,ORPHAN_CUSTOMER_REF,4,0.16,HIGH,Quarantined in invalid_accounts.csv
