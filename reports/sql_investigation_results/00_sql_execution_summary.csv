@@ -1,0 +1,16 @@
+query_name,dialect_executed,row_count,columns,output_file
+q01_total_transactions_by_account,sqlite,2492,"account_id, customer_id, branch_name, account_status, total_transactions, total_debit, total_credit",q01_total_transactions_by_account.csv
+q02_top10_accounts_by_txn_count,sqlite,10,"account_id, customer_name, branch_name, account_type, transaction_count, total_volume_inr, activity_rank",q02_top10_accounts_by_txn_count.csv
+q03_total_debit_by_customer,sqlite,1874,"customer_id, customer_name, city, debit_count, total_debit_inr",q03_total_debit_by_customer.csv
+q04_total_credit_by_customer,sqlite,1858,"customer_id, customer_name, city, credit_count, total_credit_inr",q04_total_credit_by_customer.csv
+q05_activity_by_payment_mode,sqlite,5,"transaction_mode, total_transactions, successful_txns, failed_txns, pending_txns, total_volume_inr, avg_amount_inr, failure_rate_pct",q05_activity_by_payment_mode.csv
+q06_branch_wise_activity,sqlite,25,"branch_id, branch_name, city, state, active_account_count, total_transactions, total_debit_inr, total_credit_inr, failed_txns",q06_branch_wise_activity.csv
+q07_failed_transactions_by_account,sqlite,1756,"account_id, customer_name, branch_name, failed_count, failed_amount_inr, first_failed_date, latest_failed_date",q07_failed_transactions_by_account.csv
+q08_high_daily_debit_accounts,sqlite,781,"account_id, transaction_date, debit_txn_count, daily_debit_total, avg_daily_debit, z_score",q08_high_daily_debit_accounts.csv
+q09_accounts_without_transactions,sqlite,183,"account_id, customer_name, branch_name, account_type, account_status, account_open_date, available_balance",q09_accounts_without_transactions.csv
+q10_daily_transaction_trends,sqlite,173,"transaction_date, total_transactions, debit_total_inr, credit_total_inr, failed_txns, rolling_7d_avg_count",q10_daily_transaction_trends.csv
+q11_monthly_transaction_trends,sqlite,6,"txn_month, total_transactions, debit_total_inr, credit_total_inr, success_count, failed_count, pending_count",q11_monthly_transaction_trends.csv
+q12_top_customers_by_activity,sqlite,20,"customer_id, customer_name, city, account_count, total_transactions, total_volume_inr, customer_rank",q12_top_customers_by_activity.csv
+q13_transactions_different_locations,sqlite,1340,"account_id, distinct_locations, locations_visited, total_transactions",q13_transactions_different_locations.csv
+q14_accounts_repeated_failures,sqlite,452,"account_id, customer_name, branch_name, failed_txn_count, failed_volume_inr, first_failure_ts, last_failure_ts",q14_accounts_repeated_failures.csv
+q15_mom_activity_increase,sqlite,50,"account_id, txn_month, prev_month_count, monthly_txn_count, count_increase, pct_increase",q15_mom_activity_increase.csv

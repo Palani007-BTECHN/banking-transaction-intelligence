@@ -1,0 +1,3 @@
+scenario,database_count,dashboard_count,difference,status,diagnosis
+Actual Pipeline DB vs Processed CSV,49797,49797,0,MATCH,Counts fully reconciled.
+"Incident 06 Demo (25,000 vs 23,800)",25000,23800,1200,MISMATCH,Default date-range filter excluded older records: 750 | Pending/cached batch not refreshed: 320 | Branch filter applied in UI: 130

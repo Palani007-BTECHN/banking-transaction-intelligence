@@ -1,0 +1,21 @@
+customer_id,customer_name,city,account_count,total_transactions,total_volume_inr,customer_rank
+CUST00631,Bhavana Bose,Bhubaneswar,2,71,372272.91,1
+CUST00095,Swati Pillai,Thiruvananthapuram,2,69,403898.14,2
+CUST00888,Ashish Krishnan,Pune,2,64,448543.98,3
+CUST00272,Soundarya Agarwal,Chennai,2,60,463332.74,4
+CUST00301,Priya Banerjee,Chandigarh,2,60,450544.68,4
+CUST00886,Harini Nair,Siliguri,2,60,413838.83,4
+CUST00896,Shreya Patel,Pune,2,60,401589.78,4
+CUST00205,Krishna Sharma,Noida,2,59,226162.04,8
+CUST01679,Lakshmi Kumar,Thiruvananthapuram,2,59,353760.42,8
+CUST00954,Saanvi Iyer,Bhopal,2,58,404431.09,10
+CUST01644,Reyansh Kapoor,Delhi,2,58,411224.32,10
+CUST00012,Rajesh Krishnan,Nagpur,2,57,836588.96,12
+CUST00319,Harsh Kulkarni,Patna,2,57,470679.06,12
+CUST00967,Meera Joshi,Surat,2,57,522871.91,12
+CUST01086,Aadhya Agarwal,Madurai,2,57,281131.86,12
+CUST01772,Divya Yadav,Chennai,2,57,332528.37,12
+CUST00073,Sneha Hegde,Siliguri,2,56,348670.67,17
+CUST00114,Aditya Sharma,Chandigarh,2,56,743289.15,17
+CUST00705,Nandini Pillai,Kanpur,2,56,320207.51,17
+CUST01202,Kavya Subramanian,Thiruvananthapuram,2,56,353708.63,17

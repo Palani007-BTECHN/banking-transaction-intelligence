@@ -1,0 +1,11 @@
+account_id,customer_name,branch_name,account_type,transaction_count,total_volume_inr,activity_rank
+ACC000030,Pranav Malhotra,Lucknow Station Road,Savings,45,86413.82,1
+ACC002408,Bhavana Bose,Chennai Anna Nagar,Current,40,217339.22,2
+ACC000095,Swati Pillai,Thiruvananthapuram Connaught Place,Savings,39,208706.12,3
+ACC000301,Priya Banerjee,Mysuru Banjara Hills,Savings,39,171857.17,3
+ACC000886,Harini Nair,Siliguri Navrangpura,Savings,39,298758.9,3
+ACC001299,Gaurav Bose,Chandigarh Edappally,Savings,39,284649.78,3
+ACC001989,Saanvi Hegde,Ahmedabad SG Highway,Savings,39,179712.72,3
+ACC000302,Saanvi Chauhan,Warangal Indiranagar,Savings,38,143747.83,4
+ACC000305,Nandini Bansal,Coimbatore T Nagar,Savings,37,158597.09,5
+ACC001531,Kavya Nair,Mangaluru Andheri West,Savings,37,140837.87,5
