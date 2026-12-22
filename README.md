@@ -21,7 +21,7 @@
 ## Technology Stack
 - **Backend & Data Engineering:** Python 3.11+, Pandas, NumPy, SQLAlchemy, PyMySQL, python-dotenv
 - **Database:** MySQL 8+ (plus automatic offline SQLite demonstration mirror)
-- **Frontend & Visualization:** Streamlit, Plotly, Matplotlib
+- **Visualization:** Streamlit,excel  dashboard
 - **Testing:** Pytest
 - **Version Control:** Git & GitHub
 
