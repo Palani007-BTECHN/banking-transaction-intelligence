@@ -1,0 +1,9 @@
+metric,value
+total_transactions,49797.0
+total_debit_amount,146334996.72
+total_credit_amount,213044444.93
+successful_transactions,44666.0
+failed_transactions,3440.0
+pending_transactions,1691.0
+failure_rate_pct,6.91
+avg_transaction_amount,7219.26

@@ -1,0 +1,6 @@
+transaction_mode,total_transactions,successful_txns,failed_txns,pending_txns,total_volume_inr,avg_amount_inr,failure_rate_pct
+UPI,22967,20639,1560,768,157458667.64,6855.87,6.79
+Card,8116,7252,581,283,63528155.53,7827.52,7.16
+ATM,6798,6104,455,239,47573363.31,6998.14,6.69
+NEFT,6472,5804,456,212,48975998.89,7567.37,7.05
+IMPS,5444,4867,388,189,41961527.76,7707.85,7.13

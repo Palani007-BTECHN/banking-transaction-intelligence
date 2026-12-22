@@ -1,0 +1,26 @@
+branch_id,branch_name,city,state,active_account_count,total_transactions,total_debit_inr,total_credit_inr,failed_txns
+BR003,Nagpur Tech Park,Nagpur,Maharashtra,122,2423,6525147.19,10772456.26,195
+BR016,Kolkata Park Street,Kolkata,West Bengal,119,2355,6249654.62,10411212.71,162
+BR014,Coimbatore T Nagar,Coimbatore,Tamil Nadu,115,2327,6274682.66,10107542.23,172
+BR025,Chandigarh Edappally,Chandigarh,Chandigarh,111,2276,6004255.18,9845669.2,124
+BR024,Thiruvananthapuram Connaught Place,Thiruvananthapuram,Kerala,113,2247,6465166.98,9602596.05,170
+BR017,Siliguri Navrangpura,Siliguri,West Bengal,112,2246,7700466.32,9681962.06,142
+BR009,Mysuru Banjara Hills,Mysuru,Karnataka,110,2146,7503780.21,9180058.92,156
+BR010,Mangaluru Andheri West,Mangaluru,Karnataka,103,2074,5880425.38,9670289.72,143
+BR021,Jaipur Koregaon Park,Jaipur,Rajasthan,97,1990,5487087.83,8318902.37,144
+BR005,Noida Commercial Street,Noida,Uttar Pradesh,101,1981,5530391.16,8814363.14,147
+BR002,Pune MG Road,Pune,Maharashtra,98,1975,6330762.32,8161172.7,132
+BR011,Hyderabad Koramangala,Hyderabad,Telangana,99,1972,6359094.29,8245807.32,115
+BR006,Lucknow Station Road,Lucknow,Uttar Pradesh,101,1941,5345740.21,9036219.82,148
+BR013,Chennai Anna Nagar,Chennai,Tamil Nadu,87,1910,5740564.53,7803638.07,122
+BR001,Mumbai Main Branch,Mumbai,Maharashtra,94,1891,5768547.64,8160089.34,129
+BR007,Kanpur Residency Road,Kanpur,Uttar Pradesh,97,1885,4894421.37,6361978.89,133
+BR020,Vadodara Marine Drive,Vadodara,Gujarat,93,1876,4804509.06,8279388.43,123
+BR012,Warangal Indiranagar,Warangal,Telangana,92,1855,5964074.83,8073015.59,124
+BR004,Delhi Civil Lines,Delhi,Delhi,89,1851,5031540.94,8098322.51,135
+BR015,Madurai Salt Lake,Madurai,Tamil Nadu,93,1850,5582259.22,8149868.18,131
+BR019,Surat Malviya Nagar,Surat,Gujarat,94,1836,5851416.22,8151244.96,127
+BR023,Kochi Sector 18,Kochi,Kerala,96,1830,5034252.5,7061291.05,133
+BR008,Bengaluru Jubilee Hills,Bengaluru,Karnataka,91,1778,5353433.12,6994473.83,110
+BR018,Ahmedabad SG Highway,Ahmedabad,Gujarat,81,1706,5760592.11,7367343.75,115
+BR022,Udaipur Hitech City,Udaipur,Rajasthan,84,1576,4892730.83,6695537.83,108

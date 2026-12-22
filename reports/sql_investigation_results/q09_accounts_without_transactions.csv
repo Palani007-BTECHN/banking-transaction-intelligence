@@ -1,0 +1,184 @@
+account_id,customer_name,branch_name,account_type,account_status,account_open_date,available_balance
+ACC001917,Neha Shetty,Lucknow Station Road,Current,Blocked,2020-03-30,279578.7
+ACC000980,Varun Kumar,Hyderabad Koramangala,Current,Inactive,2020-04-18,99264.34
+ACC001442,Ishaan Chatterjee,Hyderabad Koramangala,Savings,Inactive,2020-06-27,27056.19
+ACC001178,Manoj Sundaram,Chandigarh Edappally,Savings,Inactive,2020-07-11,35166.8
+ACC001824,Neha Kapoor,Bengaluru Jubilee Hills,Savings,Inactive,2020-07-17,25706.55
+ACC000454,Diya Hegde,Jaipur Koregaon Park,Savings,Inactive,2020-07-22,45997.51
+ACC001852,Nikhil Patel,Warangal Indiranagar,Savings,Blocked,2020-08-14,44186.58
+ACC001915,Shreya Iyer,Kanpur Residency Road,Current,Blocked,2020-09-11,220520.56
+ACC000551,Rahul Yadav,Nagpur Tech Park,Savings,Inactive,2020-10-04,86898.45
+ACC001670,Sanjay Bhat,Nagpur Tech Park,Savings,Blocked,2020-10-31,23729.28
+ACC002085,Arjun Verma,Delhi Civil Lines,Savings,Blocked,2020-11-09,12370.5
+ACC001549,Ishaan Sharma,Mysuru Banjara Hills,Savings,Inactive,2020-12-20,60879.33
+ACC001633,Diya Joshi,Lucknow Station Road,Savings,Inactive,2021-01-03,54463.3
+ACC000079,Sanjay Bansal,Kochi Sector 18,Savings,Inactive,2021-01-08,20751.44
+ACC002358,Kavya Subramanian,Kochi Sector 18,Current,Blocked,2021-01-11,118836.34
+ACC000534,Ishaan Kumar,Jaipur Koregaon Park,Savings,Blocked,2021-01-15,15660.22
+ACC001466,Deepak Pillai,Bengaluru Jubilee Hills,Savings,Inactive,2021-01-21,36771.37
+ACC000731,Pavithra Deshmukh,Ahmedabad SG Highway,Savings,Blocked,2021-01-24,119085.71
+ACC002122,Pavithra Deshmukh,Coimbatore T Nagar,Current,Inactive,2021-01-26,55677.66
+ACC002206,Deepak Shetty,Lucknow Station Road,Savings,Inactive,2021-02-02,37849.36
+ACC000532,Neha Tiwari,Kanpur Residency Road,Savings,Blocked,2021-02-14,50997.39
+ACC000606,Isha Shetty,Vadodara Marine Drive,Savings,Blocked,2021-02-20,73058.23
+ACC001958,Pranav Verma,Kanpur Residency Road,Current,Blocked,2021-02-23,678465.43
+ACC001862,Krishna Iyer,Surat Malviya Nagar,Current,Blocked,2021-03-21,182970.46
+ACC001070,Varun Mehta,Lucknow Station Road,Savings,Inactive,2021-03-26,53037.05
+ACC001876,Gaurav Hegde,Bengaluru Jubilee Hills,Savings,Blocked,2021-05-11,35480.75
+ACC001355,Aarav Gowda,Madurai Salt Lake,Savings,Blocked,2021-05-14,42427.72
+ACC001948,Rahul Menon,Kanpur Residency Road,Savings,Blocked,2021-05-19,104970.44
+ACC001825,Soundarya Sharma,Chandigarh Edappally,Savings,Inactive,2021-05-23,71739.31
+ACC000595,Ishaan Nair,Thiruvananthapuram Connaught Place,Savings,Inactive,2021-06-20,22625.43
+ACC000325,Nandini Hegde,Udaipur Hitech City,Savings,Blocked,2021-06-21,73202.91
+ACC002143,Isha Malhotra,Mangaluru Andheri West,Current,Inactive,2021-06-22,100591.84
+ACC000839,Soundarya Subramanian,Mysuru Banjara Hills,Current,Inactive,2021-07-02,409191.2
+ACC002185,Ishaan Gowda,Jaipur Koregaon Park,Savings,Inactive,2021-07-17,12508.89
+ACC002017,Neha Kumar,Siliguri Navrangpura,Current,Inactive,2021-07-19,49307.56
+ACC002284,Ananya Subramanian,Lucknow Station Road,Current,Inactive,2021-07-29,255679.87
+ACC001887,Karthik Hegde,Nagpur Tech Park,Savings,Blocked,2021-08-09,208982.8
+ACC001407,Neha Singh,Udaipur Hitech City,Current,Inactive,2021-08-26,600034.89
+ACC002104,Tanvi Iyer,Mysuru Banjara Hills,Savings,Inactive,2021-09-12,201325.45
+ACC002097,Manoj Pillai,Chennai Anna Nagar,Savings,Inactive,2021-09-14,25357.18
+ACC000455,Riya Krishnan,Lucknow Station Road,Savings,Inactive,2021-09-20,21600.3
+ACC001747,Karthik Mehta,Warangal Indiranagar,Savings,Blocked,2021-10-11,31849.91
+ACC002023,Suresh Iyer,Warangal Indiranagar,Current,Inactive,2021-11-15,1797774.51
+ACC000161,Diya Menon,Lucknow Station Road,Savings,Blocked,2021-11-16,21478.74
+ACC002422,Bhavana Krishnan,Nagpur Tech Park,Savings,Blocked,2021-11-18,55809.29
+ACC000051,Sanjay Kulkarni,Coimbatore T Nagar,Savings,Inactive,2021-11-28,96755.35
+ACC000153,Gayathri Sundaram,Nagpur Tech Park,Current,Inactive,2021-12-14,204281.05
+ACC001733,Suresh Pandey,Nagpur Tech Park,Savings,Inactive,2022-01-15,164934.74
+ACC001040,Riya Saxena,Kochi Sector 18,Savings,Inactive,2022-02-05,32835.75
+ACC000673,Divya Sharma,Kochi Sector 18,Savings,Inactive,2022-02-07,56299.19
+ACC000081,Kavya Gowda,Bengaluru Jubilee Hills,Current,Active,2022-02-09,161784.13
+ACC000564,Vivaan Banerjee,Vadodara Marine Drive,Savings,Inactive,2022-03-01,8927.32
+ACC001306,Gayathri Mehta,Kochi Sector 18,Savings,Blocked,2022-03-11,127958.05
+ACC000866,Suresh Singh,Noida Commercial Street,Savings,Inactive,2022-03-17,14429.97
+ACC001921,Shreya Sundaram,Vadodara Marine Drive,Savings,Inactive,2022-04-30,199984.27
+ACC001870,Deepak Singh,Kochi Sector 18,Savings,Inactive,2022-05-16,72781.41
+ACC000749,Ishaan Pandey,Mangaluru Andheri West,Current,Inactive,2022-05-22,68926.71
+ACC001788,Varun Kulkarni,Kochi Sector 18,Current,Inactive,2022-05-27,55760.52
+ACC000609,Aadhya Tiwari,Coimbatore T Nagar,Savings,Blocked,2022-06-04,253566.2
+ACC002069,Suresh Singh,Noida Commercial Street,Savings,Inactive,2022-07-17,60529.17
+ACC000468,Ishaan Gupta,Lucknow Station Road,Savings,Inactive,2022-07-29,75908.65
+ACC000481,Bhavana Reddy,Surat Malviya Nagar,Current,Blocked,2022-09-01,245640.6
+ACC000214,Siddharth Sundaram,Mumbai Main Branch,Savings,Inactive,2022-10-07,55064.65
+ACC001320,Varun Mukherjee,Pune MG Road,Savings,Inactive,2022-10-07,82652.3
+ACC001932,Saanvi Kulkarni,Mumbai Main Branch,Savings,Blocked,2022-10-26,88545.81
+ACC000762,Ishaan Mishra,Vadodara Marine Drive,Savings,Blocked,2022-11-03,19787.74
+ACC000083,Rahul Deshmukh,Delhi Civil Lines,Current,Active,2022-11-04,344223.39
+ACC002109,Ishaan Mishra,Mangaluru Andheri West,Savings,Blocked,2022-12-02,52041.94
+ACC001140,Keerthi Gupta,Mangaluru Andheri West,Current,Inactive,2022-12-30,49932.11
+ACC002311,Ishaan Kulkarni,Siliguri Navrangpura,Current,Inactive,2022-12-31,94376.09
+ACC001630,Vivaan Bansal,Coimbatore T Nagar,Savings,Inactive,2023-01-27,17374.3
+ACC000730,Arjun Bhat,Surat Malviya Nagar,Savings,Blocked,2023-02-05,213132.41
+ACC000377,Divya Bansal,Kolkata Park Street,Savings,Blocked,2023-03-10,73010.22
+ACC001421,Sanjay Kapoor,Chandigarh Edappally,Current,Inactive,2023-03-17,284553.13
+ACC002363,Pranav Bansal,Coimbatore T Nagar,Savings,Blocked,2023-03-26,17824.33
+ACC001901,Vihaan Menon,Warangal Indiranagar,Savings,Inactive,2023-04-06,14697.31
+ACC002159,Amit Mishra,Thiruvananthapuram Connaught Place,Savings,Inactive,2023-04-14,24137.79
+ACC000150,Arjun Pandey,Mysuru Banjara Hills,Savings,Inactive,2023-05-17,60121.15
+ACC002175,Rohan Reddy,Mangaluru Andheri West,Savings,Inactive,2023-05-17,259927.07
+ACC001669,Gayathri Joshi,Kanpur Residency Road,Savings,Inactive,2023-05-25,25908.49
+ACC002234,Diya Bhat,Coimbatore T Nagar,Savings,Inactive,2023-05-28,275225.68
+ACC001006,Pavithra Bansal,Noida Commercial Street,Savings,Inactive,2023-06-11,22502.18
+ACC000959,Swati Yadav,Kolkata Park Street,Current,Blocked,2023-06-16,367950.0
+ACC000499,Aditya Bansal,Vadodara Marine Drive,Savings,Inactive,2023-07-04,25061.9
+ACC000964,Keerthi Verma,Chennai Anna Nagar,Current,Blocked,2023-07-10,48446.1
+ACC000485,Nikhil Krishnan,Jaipur Koregaon Park,Current,Inactive,2023-07-22,219348.17
+ACC000719,Ayaan Subramanian,Pune MG Road,Savings,Inactive,2023-08-03,92729.66
+ACC001495,Bhavana Tiwari,Madurai Salt Lake,Current,Inactive,2023-08-26,183320.23
+ACC001567,Divya Bansal,Kanpur Residency Road,Savings,Inactive,2023-08-26,7014.11
+ACC000152,Aditya Bansal,Lucknow Station Road,Savings,Inactive,2023-09-21,13165.38
+ACC001261,Reyansh Chauhan,Madurai Salt Lake,Current,Blocked,2023-09-27,260160.28
+ACC000566,Suresh Rao,Pune MG Road,Savings,Inactive,2023-10-26,76854.78
+ACC001753,Sanjay Banerjee,Siliguri Navrangpura,Savings,Inactive,2023-11-13,87130.75
+ACC001345,Vikram Bansal,Kanpur Residency Road,Savings,Inactive,2023-11-19,49081.2
+ACC001532,Vikram Deshmukh,Bengaluru Jubilee Hills,Current,Inactive,2023-11-20,157485.37
+ACC001995,Sneha Verma,Madurai Salt Lake,Savings,Blocked,2023-12-12,132167.75
+ACC002428,Manoj Chatterjee,Siliguri Navrangpura,Current,Blocked,2023-12-14,36524.63
+ACC001225,Ashish Shetty,Noida Commercial Street,Savings,Inactive,2023-12-17,29044.2
+ACC000019,Manoj Rao,Noida Commercial Street,Savings,Inactive,2023-12-20,32762.91
+ACC000765,Sneha Saxena,Vadodara Marine Drive,Savings,Inactive,2023-12-23,47460.44
+ACC001126,Riya Iyer,Vadodara Marine Drive,Savings,Inactive,2024-01-12,57488.64
+ACC001128,Swati Bose,Nagpur Tech Park,Savings,Blocked,2024-01-19,96654.35
+ACC002271,Krishna Verma,Pune MG Road,Current,Inactive,2024-01-22,444210.07
+ACC000082,Vihaan Iyer,Kolkata Park Street,Savings,Active,2024-01-29,6885.43
+ACC000159,Diya Deshmukh,Kolkata Park Street,Savings,Inactive,2024-02-08,73451.5
+ACC001335,Amit Iyer,Nagpur Tech Park,Savings,Blocked,2024-03-18,24283.84
+ACC001690,Kavya Pandey,Mumbai Main Branch,Savings,Inactive,2024-04-01,67212.47
+ACC000942,Harini Chatterjee,Kochi Sector 18,Savings,Inactive,2024-04-13,58641.85
+ACC001829,Rahul Sundaram,Mysuru Banjara Hills,Current,Inactive,2024-04-20,791803.9
+ACC001898,Ayaan Saxena,Chandigarh Edappally,Savings,Blocked,2024-04-28,64621.58
+ACC000748,Bhavana Deshmukh,Mumbai Main Branch,Savings,Inactive,2024-05-08,81188.72
+ACC001984,Suresh Shah,Mumbai Main Branch,Savings,Blocked,2024-05-25,26017.98
+ACC002279,Kunal Kumar,Nagpur Tech Park,Savings,Inactive,2024-06-01,217280.33
+ACC001230,Amit Sharma,Kolkata Park Street,Current,Inactive,2024-06-10,293801.48
+ACC001162,Pranav Kapoor,Mysuru Banjara Hills,Current,Blocked,2024-07-27,963444.49
+ACC001827,Nikhil Nair,Delhi Civil Lines,Savings,Blocked,2024-08-01,56416.86
+ACC001608,Aditya Gupta,Bengaluru Jubilee Hills,Savings,Inactive,2024-08-04,132152.98
+ACC000628,Pavithra Kumar,Ahmedabad SG Highway,Savings,Inactive,2024-08-21,24783.61
+ACC000089,Pavithra Chauhan,Nagpur Tech Park,Savings,Inactive,2024-08-29,37463.21
+ACC000669,Harsh Pillai,Mangaluru Andheri West,Savings,Blocked,2024-08-30,41287.99
+ACC001668,Meera Subramanian,Mumbai Main Branch,Savings,Inactive,2024-09-06,121864.42
+ACC001540,Ayaan Bansal,Chandigarh Edappally,Savings,Inactive,2024-09-15,13544.09
+ACC001823,Reyansh Saxena,Hyderabad Koramangala,Savings,Inactive,2024-09-21,190973.42
+ACC001782,Vivaan Shah,Vadodara Marine Drive,Current,Inactive,2024-10-16,99641.86
+ACC000706,Kunal Kapoor,Surat Malviya Nagar,Savings,Inactive,2024-12-02,78411.0
+ACC001897,Bhavana Bansal,Ahmedabad SG Highway,Savings,Inactive,2024-12-05,80637.28
+ACC000381,Kavya Banerjee,Surat Malviya Nagar,Savings,Inactive,2024-12-09,206332.11
+ACC000626,Nandini Thakur,Hyderabad Koramangala,Savings,Inactive,2024-12-16,100937.7
+ACC001056,Varun Tiwari,Siliguri Navrangpura,Savings,Inactive,2025-01-20,16464.36
+ACC000154,Rahul Pandey,Siliguri Navrangpura,Savings,Inactive,2025-02-06,3127.08
+ACC001420,Lakshmi Rao,Siliguri Navrangpura,Current,Inactive,2025-03-22,198830.51
+ACC001677,Ayaan Agarwal,Thiruvananthapuram Connaught Place,Current,Blocked,2025-04-09,561687.43
+ACC000196,Isha Tiwari,Ahmedabad SG Highway,Current,Inactive,2025-05-06,91798.74
+ACC001509,Pooja Verma,Chennai Anna Nagar,Current,Inactive,2025-06-13,69725.81
+ACC001238,Gayathri Hegde,Siliguri Navrangpura,Savings,Inactive,2025-07-13,21808.12
+ACC001200,Swati Verma,Thiruvananthapuram Connaught Place,Savings,Blocked,2025-07-17,57330.18
+ACC002285,Aadhya Bose,Jaipur Koregaon Park,Savings,Inactive,2025-08-02,39215.32
+ACC000746,Gaurav Shah,Nagpur Tech Park,Savings,Inactive,2025-08-04,12297.51
+ACC000691,Vihaan Verma,Udaipur Hitech City,Current,Blocked,2025-08-13,81515.93
+ACC000756,Riya Singh,Thiruvananthapuram Connaught Place,Savings,Blocked,2025-08-22,41769.52
+ACC001324,Saanvi Bansal,Warangal Indiranagar,Current,Inactive,2025-09-22,289175.72
+ACC002267,Manoj Sharma,Udaipur Hitech City,Savings,Inactive,2025-10-05,31944.21
+ACC000659,Deepak Banerjee,Mysuru Banjara Hills,Savings,Inactive,2025-10-22,16677.35
+ACC001448,Vikram Kapoor,Kochi Sector 18,Savings,Blocked,2025-10-26,48677.8
+ACC000685,Harini Hegde,Jaipur Koregaon Park,Savings,Blocked,2025-10-31,35950.85
+ACC001014,Deepak Rao,Surat Malviya Nagar,Savings,Blocked,2025-11-05,36116.95
+ACC001816,Ayaan Shah,Coimbatore T Nagar,Savings,Blocked,2025-11-18,28395.03
+ACC001694,Sanjay Iyer,Surat Malviya Nagar,Savings,Inactive,2025-11-24,553369.65
+ACC001493,Gayathri Malhotra,Noida Commercial Street,Savings,Blocked,2025-12-07,407190.55
+ACC000947,Sai Kapoor,Chandigarh Edappally,Savings,Inactive,2025-12-17,2500000.0
+ACC000775,Vikram Pandey,Hyderabad Koramangala,Savings,Inactive,2025-12-19,133813.36
+ACC002224,Reyansh Pillai,Hyderabad Koramangala,Savings,Inactive,2025-12-31,38249.17
+ACC000084,Isha Shah,Mysuru Banjara Hills,Savings,Active,2026-01-11,19833.23
+ACC000080,Gaurav Subramanian,Ahmedabad SG Highway,Savings,Active,2026-01-13,25191.12
+ACC001558,Lakshmi Chatterjee,Kochi Sector 18,Savings,Inactive,2026-01-25,29660.55
+ACC000467,Vivaan Reddy,Thiruvananthapuram Connaught Place,Current,Inactive,2026-01-29,75991.71
+ACC000351,Reyansh Mukherjee,Lucknow Station Road,Savings,Inactive,2026-02-11,12743.68
+ACC002136,Suresh Sundaram,Kochi Sector 18,Savings,Inactive,2026-02-17,169508.16
+ACC001861,Harsh Singh,Nagpur Tech Park,Current,Inactive,2026-02-18,124712.95
+ACC000145,Sanjay Kapoor,Warangal Indiranagar,Savings,Blocked,2026-03-02,53859.73
+ACC001137,Anjali Joshi,Lucknow Station Road,Savings,Blocked,2026-03-21,15290.65
+ACC002289,Rekha Hegde,Thiruvananthapuram Connaught Place,Current,Blocked,2026-03-23,56218.51
+ACC000937,Shreya Kulkarni,Udaipur Hitech City,Current,Inactive,2026-04-10,672870.82
+ACC000147,Meera Rao,Udaipur Hitech City,Savings,Inactive,2026-04-22,21869.34
+ACC000548,Gaurav Krishnan,Surat Malviya Nagar,Savings,Inactive,2026-05-03,68247.4
+ACC000747,Gayathri Krishnan,Bengaluru Jubilee Hills,Savings,Inactive,2026-05-04,27399.78
+ACC002455,Neha Singh,Ahmedabad SG Highway,Savings,Inactive,2026-05-04,19761.34
+ACC000389,Aditya Gupta,Kolkata Park Street,Savings,Inactive,2026-05-08,57009.29
+ACC000421,Vikram Deshmukh,Jaipur Koregaon Park,Savings,Blocked,2026-05-23,47953.41
+ACC001469,Rahul Menon,Kolkata Park Street,Savings,Inactive,2026-05-24,14704.32
+ACC001060,Isha Bansal,Lucknow Station Road,Savings,Inactive,2026-05-25,229309.08
+ACC002394,Ananya Iyer,Mysuru Banjara Hills,Savings,Inactive,2026-05-29,219831.02
+ACC001058,Riya Malhotra,Udaipur Hitech City,Savings,Inactive,2026-05-31,375774.63
+ACC001240,Bhavana Nair,Kanpur Residency Road,Savings,Blocked,2026-05-31,26792.61
+ACC000740,Pavithra Krishnan,Hyderabad Koramangala,Savings,Inactive,2026-06-09,14454.76
+ACC001942,Ishaan Kumar,Pune MG Road,Current,Blocked,2026-06-09,721542.89
+ACC001962,Kunal Kumar,Jaipur Koregaon Park,Current,Blocked,2026-06-10,175427.88
+ACC000665,Suresh Gowda,Noida Commercial Street,Savings,Inactive,2026-06-13,169340.28
+ACC000713,Sanjay Bansal,Noida Commercial Street,Savings,Inactive,2026-06-18,14319.1
+ACC001188,Aishwarya Bose,Udaipur Hitech City,Savings,Inactive,2026-06-21,19899.73
+ACC001529,Arjun Menon,Mysuru Banjara Hills,Savings,Inactive,2026-06-22,64485.42
+ACC001325,Swati Kumar,Pune MG Road,Savings,Blocked,2026-06-26,169165.94
+ACC002059,Gayathri Patel,Noida Commercial Street,Savings,Inactive,2026-06-28,38089.51
